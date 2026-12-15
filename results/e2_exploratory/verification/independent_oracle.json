@@ -1,0 +1,149 @@
+{
+  "cohort_count": 112,
+  "comparison_checks": {
+    "saved_EMIT_Cost_all_matches_independent_exact_sum": true,
+    "stage1_cost_matches_export_float": true,
+    "stage1_lex_allocation_matches": true,
+    "stage3_cost_matches_export_float": true,
+    "stage3_lex_allocation_matches": true,
+    "stage3_load_matches_exact": true,
+    "stage3_objective_matches_export_float": true
+  },
+  "export_float_tolerance": {
+    "absolute": 1e-06,
+    "relative": 0
+  },
+  "flight_count": 144,
+  "groups_lex_order": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+  ],
+  "independence": "Raw CSV/JSON and stdlib only; manual Fraction slot assignment and cost; no tsn_sim imports, DP, search_candidates, PaperObjectiveAdapter or scheduler calls",
+  "limitations": [
+    "Validates the declared restricted procedure only; no unrestricted Eq6 search or global-optimum claim",
+    "E2 timing, aircraft rotation, cohort and integerization remain engineering choices pending researcher approval"
+  ],
+  "mismatches": [],
+  "oracle_script_sha256": "a54d9663ebcce259673de798e7959391599128ab718bd32c21f1ec38b44b0c52",
+  "preexisting_preservation_after": {
+    "all_96_original_files_unchanged": true,
+    "file_count": 96,
+    "mismatches": []
+  },
+  "preexisting_preservation_before": {
+    "all_96_original_files_unchanged": true,
+    "file_count": 96,
+    "mismatches": []
+  },
+  "provenance_sha256": {
+    "config/E2_SKEW_EXPLORATORY.json": "e409331a4787d3133159859a1030dcf00015e4308a79b45fb11bdec0523cf5bc",
+    "data/e2/INPUT_MANIFEST.json": "7768a1817d13e03868fe7115738d7951369f2601f70bc123cdf71024e7ec5cdb",
+    "data/e2/control_cohort_E2_EXPLORATORY.csv": "b6dc963e11cb359a3ea7a919dac27c735e96cf3c12e08cbf41caaa4cee43fa94",
+    "data/e2/costs_E2_EXPLORATORY.csv": "34e7a144f3b1cef7ecda25b06de5010230206bda29502eba8410882a9f5ca124",
+    "data/e2/flights_E2_EXPLORATORY.csv": "d916988417d9fa70a612f169193b34cbaa285c59de0ccf27cef413546e6e2189",
+    "results/e2_exploratory/E2_RESULTS_EXPLORATORY.json": "399d5a53fb7609624f855d884285c21eb69dbd77f56eb2e3843b5ffe2257dd6f"
+  },
+  "research_status": "EXPLORATORY_NOT_FINAL",
+  "scope": "EXHAUSTIVE_STAGE1_THEN_STAGE3_FIXED_STAGE1_TOTALS_ONLY_NOT_GLOBAL_EQ6_OPTIMUM",
+  "slot_rule": "start+k*duration/quota, k=0..quota-1; FSFS request<=slot, unused slots expire; all 144 flights scheduled, only frozen112 charged",
+  "stage1": {
+    "all_exact_minimizers_lex_order": [
+      [
+        8,
+        8,
+        8,
+        0,
+        0
+      ]
+    ],
+    "bounded_vectors_examined": 107811,
+    "exact_minimizer_count": 1,
+    "exact_minimum_Cost_ctl": "1650355/3",
+    "grid": "single [120,240) grid with A_i slots; nominal group grids before120 and from240 through720",
+    "lex_selected_aggregate_totals": {
+      "G1": 8,
+      "G2": 8,
+      "G3": 8,
+      "G4": 0,
+      "G5": 0
+    },
+    "minimum_as_float": 550118.3333333334,
+    "vectors_satisfying_sum24": 6258
+  },
+  "stage3": {
+    "J_as_float": 547986.3333333334,
+    "all_exact_minimizers_lex_order": [
+      [
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    ],
+    "bounded_combinations_examined": 27,
+    "bounded_pair_counts_by_group": {
+      "G1": 3,
+      "G2": 3,
+      "G3": 3,
+      "G4": 1,
+      "G5": 1
+    },
+    "constraints": "q>=0, q<=K; each reduced-period sum=12; G4+G5<=8; each group total fixed at selected Stage1 value",
+    "exact_Cost_all_at_selected_minimum": "1765043/3",
+    "exact_Cost_ctl_at_selected_minimum": "1643824/3",
+    "exact_L_at_selected_minimum": "45",
+    "exact_minimizer_count": 1,
+    "exact_minimum_J": "1643959/3",
+    "fixed_aggregate_totals": {
+      "G1": 8,
+      "G2": 8,
+      "G3": 8,
+      "G4": 0,
+      "G5": 0
+    },
+    "lex_selected_allocation": {
+      "G1": [
+        5,
+        3
+      ],
+      "G2": [
+        3,
+        5
+      ],
+      "G3": [
+        4,
+        4
+      ],
+      "G4": [
+        0,
+        0
+      ],
+      "G5": [
+        0,
+        0
+      ]
+    },
+    "load_formula": "sum_g[(q_g3-q_g2)^2+(K_g-q_g3)^2], zero-based periods; q_g4=K_g; no onset term",
+    "sector_and_shared_feasible_combinations": 7
+  },
+  "status": "PASS"
+}

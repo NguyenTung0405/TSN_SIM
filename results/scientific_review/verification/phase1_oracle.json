@@ -1,0 +1,1985 @@
+{
+  "TEST_ONLY_manual_checks": [
+    {
+      "aggregate_A1_admission": "2",
+      "aggregate_A1_slots": [
+        "0"
+      ],
+      "fixture_kind": "TEST_ONLY",
+      "implication": "An aggregate total does not define the later per-period schedule cost; v(0) must be scheduled.",
+      "manual_expected_costs": {
+        "aggregate_A0": "30",
+        "aggregate_A1": "30",
+        "per_period_0_1": "0"
+      },
+      "manual_setup": "One request at1; two degraded periods length1; normal recovery K2 starts2; cost rate30 per generic time unit. A1 aggregate slot0 expires before request1.",
+      "name": "TEST_ONLY_AGGREGATE_PROXY_DIFFERS_FROM_PERIOD_SCHEDULE_AND_ZERO_RESOURCE_IS_NOT_ZERO",
+      "observed_costs": {
+        "aggregate_A0": "30",
+        "aggregate_A1": "30",
+        "per_period_0_1": "0"
+      },
+      "per_period_admission": "1",
+      "per_period_quotas": [
+        0,
+        1
+      ],
+      "research_status": "EXPLORATORY_NOT_FINAL"
+    },
+    {
+      "fixture_kind": "TEST_ONLY",
+      "incorrect_filter_before_schedule_cost": "5",
+      "manual_expected_cohort_cost": "15",
+      "manual_setup": "Slots0,1,2; noncohort request1/4 occupies1; cohort request1/2 occupies2; rate10.",
+      "name": "TEST_ONLY_SCHEDULE_ALL_FLIGHTS_BEFORE_COST_COHORT_FILTER",
+      "observed_cohort_cost": "15",
+      "research_status": "EXPLORATORY_NOT_FINAL"
+    }
+  ],
+  "arithmetic": "Exact Fraction from decimal CSV text; hourly aircraft plus passengers converted by /60.",
+  "checks": 1146,
+  "comparison_sources_sha256": {
+    "results/e1_e2_audit/AUDIT_RESULTS_EXPLORATORY.json": "087f3e5869328b54848ad338982ae08faab5199da517e0f9e8e8178be194d905",
+    "results/e1_e2_audit/STAGE1_COSTS_EXPLORATORY.csv": "098154f5eafea783deb744a41f34900f87d294354f89b1f66e362fb246ce3edc",
+    "results/scientific_review/verification/PRE_SCIENTIFIC_MANIFEST.json": "42356962c9ba8ad9cb0723debe628a98b3625c156203caa3ecac3dfbed3ec301"
+  },
+  "failure_count": 0,
+  "failures": [],
+  "limits": [
+    "No research lock or method ranking follows from this verification.",
+    "No alternative operational optimizer, global J search, fairness/minimum-service rule, or source change was made.",
+    "The sole write is this adjacent JSON, with linked/reparse/hard-linked output rejection."
+  ],
+  "oracle": "INDEPENDENT_STDLIB_RAW_CSV_FRACTION_PHASE1_EXHAUSTIVE",
+  "paper_scope": {
+    "local_crosschecks": [
+      "docs/E1_E2_AUDIT_REPORT.md",
+      "docs/HUANG_STEP02_DISCREPANCIES.md"
+    ],
+    "mathematical_completions": [
+      "Algorithm1 does not give numerical V_i(0) initial values; v_i(0) is recovery-only cost here.",
+      "A complete DP would use V_0(0)=0, positive V_0(j)=infinity and V_i(0)=sum of real v_k(0). This oracle avoids those DP states by exhaustively enumerating allocations.",
+      "Printed Eq7 strict q<K conflicts with Algorithm1 aggregate guard allowing A<=T_imb*K. Oracle uses frozen TSN bounds0..2K.",
+      "Eq8 exact spacing differs from the paper's illustrated60/8=7; oracle uses exact rational spacing.",
+      "Algorithm1 updates on strict improvement and traversal can retain one tie; this oracle records all exact ties and compares a documented lex representative with the frozen selected vector.",
+      "Stable IDs, half-open windows, fixed normal prefix, fixed cohort and horizon720 are TSN engineering conventions.",
+      "Neither exact phase1 optimality nor checking every tied aggregate establishes global Eq6 Cost+beta*L optimality."
+    ],
+    "source": "references/Huang_et_al_2019.pdf, printed pp5-7, Eq8-13 and Algorithm1",
+    "source_sha256": "a584e9b387920e97b5d12830bc31a53b86267cafb0c76c8bfcce2e7b4375be89",
+    "source_supported": "Sec4.1 pools SC and uses uniform T_imb*tau/A slots in the entire imbalance window, normal tau/K slots thereafter, and minimizes summed delay-cost proxies."
+  },
+  "preservation_after": {
+    "all_preserved": true,
+    "mismatches": [],
+    "protected_count": 185
+  },
+  "preservation_before": {
+    "all_preserved": true,
+    "mismatches": [],
+    "protected_count": 185
+  },
+  "rerun": "python -B results/scientific_review/verification/phase1_oracle.py",
+  "research_status": "EXPLORATORY_NOT_FINAL",
+  "scenarios": {
+    "E1": {
+      "ATR72_by_group": {
+        "G1": 4,
+        "G2": 3,
+        "G3": 3,
+        "G4": 3,
+        "G5": 3
+      },
+      "aircraft_counts": {
+        "A320": 128,
+        "ATR72": 16
+      },
+      "all_flights": 144,
+      "cost_cohort_count": 113,
+      "enumeration": {
+        "all_bounded_vector_order_sha256": "b645f958318b9205cd2d9a9a0b3c44558930231e77de7996a5638cce1e9627a0",
+        "all_bounded_vectors_enumerated": 107811,
+        "all_minimizing_vectors_G1_to_G5": [
+          [
+            6,
+            5,
+            6,
+            4,
+            3
+          ],
+          [
+            6,
+            6,
+            5,
+            4,
+            3
+          ]
+        ],
+        "bounds_inclusive_G1_to_G5": [
+          10,
+          10,
+          10,
+          8,
+          8
+        ],
+        "deterministic_lex_selected_G1_to_G5": [
+          6,
+          5,
+          6,
+          4,
+          3
+        ],
+        "frozen_phase1_G1_to_G5": [
+          6,
+          5,
+          6,
+          4,
+          3
+        ],
+        "minimum_proxy_cost": {
+          "decimal": 399051.56666666665,
+          "exact": "11971547/30"
+        },
+        "number_of_minimizers": 2,
+        "resource_equality": "A1+A2+A3+A4+A5=24",
+        "saved_table_exact_rows_compared": 51,
+        "sum24_vector_and_exact_cost_sha256": "2cda700766ebe087efe7c13ec934d4de06ebb264427e1a7c8b881d86cb886c3c",
+        "sum24_vectors_evaluated": 6258,
+        "tie_rule": "first exact minimum in lexicographic ascending G1,G2,G3,G4,G5 order"
+      },
+      "fixture": "BALANCED_V2_FIXED113",
+      "input_sha256": {
+        "data/control_cohort_TSNR3_FIXED113_REVIEW.csv": "078dddca92b091f688c91acc7b65b8f3dd35cc9c8a76a7751c3d27ff5d828f37",
+        "data/flights_E1_timing_provisional_144.csv": "7e71b2ef30e2bffb1cc97473bcc19f0cf9c5605b9ea774051927a3ea07406bf6",
+        "data/research_cost_BALANCED_A320_ATR72_144_V2_REVIEW.csv": "e006df37fd539f7fe126fb0f0d49c1066c17031335bf08b7a00ba748058fc9c4",
+        "results/step03_exploratory/STEP03_EXPLORATORY_COMPARISON.json": "61117508e23819dfc5c83f7bd70011603db7eae3d9b7cd5ef10405fc05c094fa"
+      },
+      "one_unit_exchanges_from_selected": [
+        {
+          "donor_cost_increase": {
+            "decimal": 36678.13333333333,
+            "exact": "550172/15"
+          },
+          "from": "G1",
+          "receiver_cost_reduction": {
+            "decimal": 34014.4,
+            "exact": "170072/5"
+          },
+          "to": "G2",
+          "total_cost_change": {
+            "decimal": 2663.733333333333,
+            "exact": "39956/15"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 36678.13333333333,
+            "exact": "550172/15"
+          },
+          "from": "G1",
+          "receiver_cost_reduction": {
+            "decimal": 25340.0,
+            "exact": "25340"
+          },
+          "to": "G3",
+          "total_cost_change": {
+            "decimal": 11338.133333333333,
+            "exact": "170072/15"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 36678.13333333333,
+            "exact": "550172/15"
+          },
+          "from": "G1",
+          "receiver_cost_reduction": {
+            "decimal": 23863.0,
+            "exact": "23863"
+          },
+          "to": "G4",
+          "total_cost_change": {
+            "decimal": 12815.133333333333,
+            "exact": "192227/15"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 36678.13333333333,
+            "exact": "550172/15"
+          },
+          "from": "G1",
+          "receiver_cost_reduction": {
+            "decimal": 31376.333333333332,
+            "exact": "94129/3"
+          },
+          "to": "G5",
+          "total_cost_change": {
+            "decimal": 5301.8,
+            "exact": "26509/5"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 44430.4,
+            "exact": "222152/5"
+          },
+          "from": "G2",
+          "receiver_cost_reduction": {
+            "decimal": 26593.866666666665,
+            "exact": "398908/15"
+          },
+          "to": "G1",
+          "total_cost_change": {
+            "decimal": 17836.533333333333,
+            "exact": "267548/15"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 44430.4,
+            "exact": "222152/5"
+          },
+          "from": "G2",
+          "receiver_cost_reduction": {
+            "decimal": 25340.0,
+            "exact": "25340"
+          },
+          "to": "G3",
+          "total_cost_change": {
+            "decimal": 19090.4,
+            "exact": "95452/5"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 44430.4,
+            "exact": "222152/5"
+          },
+          "from": "G2",
+          "receiver_cost_reduction": {
+            "decimal": 23863.0,
+            "exact": "23863"
+          },
+          "to": "G4",
+          "total_cost_change": {
+            "decimal": 20567.4,
+            "exact": "102837/5"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 44430.4,
+            "exact": "222152/5"
+          },
+          "from": "G2",
+          "receiver_cost_reduction": {
+            "decimal": 31376.333333333332,
+            "exact": "94129/3"
+          },
+          "to": "G5",
+          "total_cost_change": {
+            "decimal": 13054.066666666668,
+            "exact": "195811/15"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 34014.4,
+            "exact": "170072/5"
+          },
+          "from": "G3",
+          "receiver_cost_reduction": {
+            "decimal": 26593.866666666665,
+            "exact": "398908/15"
+          },
+          "to": "G1",
+          "total_cost_change": {
+            "decimal": 7420.533333333334,
+            "exact": "111308/15"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 34014.4,
+            "exact": "170072/5"
+          },
+          "from": "G3",
+          "receiver_cost_reduction": {
+            "decimal": 34014.4,
+            "exact": "170072/5"
+          },
+          "to": "G2",
+          "total_cost_change": {
+            "decimal": 0.0,
+            "exact": "0"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 34014.4,
+            "exact": "170072/5"
+          },
+          "from": "G3",
+          "receiver_cost_reduction": {
+            "decimal": 23863.0,
+            "exact": "23863"
+          },
+          "to": "G4",
+          "total_cost_change": {
+            "decimal": 10151.4,
+            "exact": "50757/5"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 34014.4,
+            "exact": "170072/5"
+          },
+          "from": "G3",
+          "receiver_cost_reduction": {
+            "decimal": 31376.333333333332,
+            "exact": "94129/3"
+          },
+          "to": "G5",
+          "total_cost_change": {
+            "decimal": 2638.0666666666666,
+            "exact": "39571/15"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 34279.0,
+            "exact": "34279"
+          },
+          "from": "G4",
+          "receiver_cost_reduction": {
+            "decimal": 26593.866666666665,
+            "exact": "398908/15"
+          },
+          "to": "G1",
+          "total_cost_change": {
+            "decimal": 7685.133333333333,
+            "exact": "115277/15"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 34279.0,
+            "exact": "34279"
+          },
+          "from": "G4",
+          "receiver_cost_reduction": {
+            "decimal": 34014.4,
+            "exact": "170072/5"
+          },
+          "to": "G2",
+          "total_cost_change": {
+            "decimal": 264.6,
+            "exact": "1323/5"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 34279.0,
+            "exact": "34279"
+          },
+          "from": "G4",
+          "receiver_cost_reduction": {
+            "decimal": 25340.0,
+            "exact": "25340"
+          },
+          "to": "G3",
+          "total_cost_change": {
+            "decimal": 8939.0,
+            "exact": "8939"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 34279.0,
+            "exact": "34279"
+          },
+          "from": "G4",
+          "receiver_cost_reduction": {
+            "decimal": 31376.333333333332,
+            "exact": "94129/3"
+          },
+          "to": "G5",
+          "total_cost_change": {
+            "decimal": 2902.6666666666665,
+            "exact": "8708/3"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 36712.666666666664,
+            "exact": "110138/3"
+          },
+          "from": "G5",
+          "receiver_cost_reduction": {
+            "decimal": 26593.866666666665,
+            "exact": "398908/15"
+          },
+          "to": "G1",
+          "total_cost_change": {
+            "decimal": 10118.8,
+            "exact": "50594/5"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 36712.666666666664,
+            "exact": "110138/3"
+          },
+          "from": "G5",
+          "receiver_cost_reduction": {
+            "decimal": 34014.4,
+            "exact": "170072/5"
+          },
+          "to": "G2",
+          "total_cost_change": {
+            "decimal": 2698.266666666667,
+            "exact": "40474/15"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 36712.666666666664,
+            "exact": "110138/3"
+          },
+          "from": "G5",
+          "receiver_cost_reduction": {
+            "decimal": 25340.0,
+            "exact": "25340"
+          },
+          "to": "G3",
+          "total_cost_change": {
+            "decimal": 11372.666666666666,
+            "exact": "34118/3"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 36712.666666666664,
+            "exact": "110138/3"
+          },
+          "from": "G5",
+          "receiver_cost_reduction": {
+            "decimal": 23863.0,
+            "exact": "23863"
+          },
+          "to": "G4",
+          "total_cost_change": {
+            "decimal": 12849.666666666666,
+            "exact": "38549/3"
+          }
+        }
+      ],
+      "per_group_normal_reference_cost": {
+        "G1": {
+          "decimal": 20521.9,
+          "exact": "205219/10"
+        },
+        "G2": {
+          "decimal": 27737.733333333334,
+          "exact": "416066/15"
+        },
+        "G3": {
+          "decimal": 24558.8,
+          "exact": "122794/5"
+        },
+        "G4": {
+          "decimal": 26347.533333333333,
+          "exact": "395213/15"
+        },
+        "G5": {
+          "decimal": 22904.0,
+          "exact": "22904"
+        }
+      },
+      "real_v_i_0": {
+        "G1": {
+          "decimal": 367257.1,
+          "exact": "3672571/10"
+        },
+        "G2": {
+          "decimal": 374164.93333333335,
+          "exact": "5612474/15"
+        },
+        "G3": {
+          "decimal": 370986.0,
+          "exact": "370986"
+        },
+        "G4": {
+          "decimal": 256311.53333333333,
+          "exact": "3844673/15"
+        },
+        "G5": {
+          "decimal": 237629.0,
+          "exact": "237629"
+        }
+      },
+      "research_status": "EXPLORATORY_NOT_FINAL",
+      "scope_limit": "Exhaustive minimum of phase-1 aggregate delay-cost proxy only. No per-period strategies or alternative operational/global J optimizer evaluated.",
+      "v_i_A_tables": [
+        {
+          "aggregate_quota": 0,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G1",
+          "proxy_cost": {
+            "decimal": 367257.1,
+            "exact": "3672571/10"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 1,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G1",
+          "proxy_cost": {
+            "decimal": 301653.1,
+            "exact": "3016531/10"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 2,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G1",
+          "proxy_cost": {
+            "decimal": 248548.3,
+            "exact": "2485483/10"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 3,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G1",
+          "proxy_cost": {
+            "decimal": 201590.43333333332,
+            "exact": "6047713/30"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 4,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G1",
+          "proxy_cost": {
+            "decimal": 153813.1,
+            "exact": "1538131/10"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 5,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G1",
+          "proxy_cost": {
+            "decimal": 107299.5,
+            "exact": "214599/2"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 6,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G1",
+          "proxy_cost": {
+            "decimal": 70621.36666666667,
+            "exact": "2118641/30"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 7,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G1",
+          "proxy_cost": {
+            "decimal": 44027.5,
+            "exact": "88055/2"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 8,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G1",
+          "proxy_cost": {
+            "decimal": 25900.7,
+            "exact": "259007/10"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 9,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G1",
+          "proxy_cost": {
+            "decimal": 22912.477777777778,
+            "exact": "2062123/90"
+          },
+          "unused_aggregate_slots": 1
+        },
+        {
+          "aggregate_quota": 10,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G1",
+          "proxy_cost": {
+            "decimal": 20521.9,
+            "exact": "205219/10"
+          },
+          "unused_aggregate_slots": 2
+        },
+        {
+          "aggregate_quota": 0,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G2",
+          "proxy_cost": {
+            "decimal": 374164.93333333335,
+            "exact": "5612474/15"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 1,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G2",
+          "proxy_cost": {
+            "decimal": 306819.3333333333,
+            "exact": "920458/3"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 2,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G2",
+          "proxy_cost": {
+            "decimal": 251972.93333333332,
+            "exact": "3779594/15"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 3,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G2",
+          "proxy_cost": {
+            "decimal": 199209.73333333334,
+            "exact": "2988146/15"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 4,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G2",
+          "proxy_cost": {
+            "decimal": 148529.73333333334,
+            "exact": "2227946/15"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 5,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G2",
+          "proxy_cost": {
+            "decimal": 104099.33333333333,
+            "exact": "312298/3"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 6,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G2",
+          "proxy_cost": {
+            "decimal": 70084.93333333333,
+            "exact": "1051274/15"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 7,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G2",
+          "proxy_cost": {
+            "decimal": 44744.933333333334,
+            "exact": "671174/15"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 8,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G2",
+          "proxy_cost": {
+            "decimal": 30256.333333333332,
+            "exact": "90769/3"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 9,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G2",
+          "proxy_cost": {
+            "decimal": 26542.444444444445,
+            "exact": "238882/9"
+          },
+          "unused_aggregate_slots": 1
+        },
+        {
+          "aggregate_quota": 10,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G2",
+          "proxy_cost": {
+            "decimal": 27737.733333333334,
+            "exact": "416066/15"
+          },
+          "unused_aggregate_slots": 2
+        },
+        {
+          "aggregate_quota": 0,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G3",
+          "proxy_cost": {
+            "decimal": 370986.0,
+            "exact": "370986"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 1,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G3",
+          "proxy_cost": {
+            "decimal": 303640.4,
+            "exact": "1518202/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 2,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G3",
+          "proxy_cost": {
+            "decimal": 248794.0,
+            "exact": "248794"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 3,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G3",
+          "proxy_cost": {
+            "decimal": 196030.8,
+            "exact": "980154/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 4,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G3",
+          "proxy_cost": {
+            "decimal": 145350.8,
+            "exact": "726754/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 5,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G3",
+          "proxy_cost": {
+            "decimal": 100920.4,
+            "exact": "504602/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 6,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G3",
+          "proxy_cost": {
+            "decimal": 66906.0,
+            "exact": "66906"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 7,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G3",
+          "proxy_cost": {
+            "decimal": 41566.0,
+            "exact": "41566"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 8,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G3",
+          "proxy_cost": {
+            "decimal": 26642.0,
+            "exact": "26642"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 9,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G3",
+          "proxy_cost": {
+            "decimal": 25484.666666666668,
+            "exact": "76454/3"
+          },
+          "unused_aggregate_slots": 1
+        },
+        {
+          "aggregate_quota": 10,
+          "all_flights_scheduled": 32,
+          "cohort_flights_costed": 25,
+          "group_id": "G3",
+          "proxy_cost": {
+            "decimal": 24558.8,
+            "exact": "122794/5"
+          },
+          "unused_aggregate_slots": 2
+        },
+        {
+          "aggregate_quota": 0,
+          "all_flights_scheduled": 24,
+          "cohort_flights_costed": 19,
+          "group_id": "G4",
+          "proxy_cost": {
+            "decimal": 256311.53333333333,
+            "exact": "3844673/15"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 1,
+          "all_flights_scheduled": 24,
+          "cohort_flights_costed": 19,
+          "group_id": "G4",
+          "proxy_cost": {
+            "decimal": 192961.53333333333,
+            "exact": "2894423/15"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 2,
+          "all_flights_scheduled": 24,
+          "cohort_flights_costed": 19,
+          "group_id": "G4",
+          "proxy_cost": {
+            "decimal": 142631.53333333333,
+            "exact": "2139473/15"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 3,
+          "all_flights_scheduled": 24,
+          "cohort_flights_costed": 19,
+          "group_id": "G4",
+          "proxy_cost": {
+            "decimal": 100113.53333333334,
+            "exact": "1501703/15"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 4,
+          "all_flights_scheduled": 24,
+          "cohort_flights_costed": 19,
+          "group_id": "G4",
+          "proxy_cost": {
+            "decimal": 65834.53333333334,
+            "exact": "987518/15"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 5,
+          "all_flights_scheduled": 24,
+          "cohort_flights_costed": 19,
+          "group_id": "G4",
+          "proxy_cost": {
+            "decimal": 41971.53333333333,
+            "exact": "629573/15"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 6,
+          "all_flights_scheduled": 24,
+          "cohort_flights_costed": 19,
+          "group_id": "G4",
+          "proxy_cost": {
+            "decimal": 26347.533333333333,
+            "exact": "395213/15"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 7,
+          "all_flights_scheduled": 24,
+          "cohort_flights_costed": 19,
+          "group_id": "G4",
+          "proxy_cost": {
+            "decimal": 24859.533333333333,
+            "exact": "372893/15"
+          },
+          "unused_aggregate_slots": 1
+        },
+        {
+          "aggregate_quota": 8,
+          "all_flights_scheduled": 24,
+          "cohort_flights_costed": 19,
+          "group_id": "G4",
+          "proxy_cost": {
+            "decimal": 26347.533333333333,
+            "exact": "395213/15"
+          },
+          "unused_aggregate_slots": 2
+        },
+        {
+          "aggregate_quota": 0,
+          "all_flights_scheduled": 24,
+          "cohort_flights_costed": 19,
+          "group_id": "G5",
+          "proxy_cost": {
+            "decimal": 237629.0,
+            "exact": "237629"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 1,
+          "all_flights_scheduled": 24,
+          "cohort_flights_costed": 19,
+          "group_id": "G5",
+          "proxy_cost": {
+            "decimal": 176456.0,
+            "exact": "176456"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 2,
+          "all_flights_scheduled": 24,
+          "cohort_flights_costed": 19,
+          "group_id": "G5",
+          "proxy_cost": {
+            "decimal": 128303.0,
+            "exact": "128303"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 3,
+          "all_flights_scheduled": 24,
+          "cohort_flights_costed": 19,
+          "group_id": "G5",
+          "proxy_cost": {
+            "decimal": 91590.33333333333,
+            "exact": "274771/3"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 4,
+          "all_flights_scheduled": 24,
+          "cohort_flights_costed": 19,
+          "group_id": "G5",
+          "proxy_cost": {
+            "decimal": 60214.0,
+            "exact": "60214"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 5,
+          "all_flights_scheduled": 24,
+          "cohort_flights_costed": 19,
+          "group_id": "G5",
+          "proxy_cost": {
+            "decimal": 38092.6,
+            "exact": "190463/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 6,
+          "all_flights_scheduled": 24,
+          "cohort_flights_costed": 19,
+          "group_id": "G5",
+          "proxy_cost": {
+            "decimal": 23629.666666666668,
+            "exact": "70889/3"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 7,
+          "all_flights_scheduled": 24,
+          "cohort_flights_costed": 19,
+          "group_id": "G5",
+          "proxy_cost": {
+            "decimal": 25947.0,
+            "exact": "25947"
+          },
+          "unused_aggregate_slots": 1
+        },
+        {
+          "aggregate_quota": 8,
+          "all_flights_scheduled": 24,
+          "cohort_flights_costed": 19,
+          "group_id": "G5",
+          "proxy_cost": {
+            "decimal": 22904.0,
+            "exact": "22904"
+          },
+          "unused_aggregate_slots": 2
+        }
+      ],
+      "zero_resource_explanation": null
+    },
+    "E2": {
+      "ATR72_by_group": {
+        "G1": 5,
+        "G2": 4,
+        "G3": 4,
+        "G4": 2,
+        "G5": 1
+      },
+      "aircraft_counts": {
+        "A320": 128,
+        "ATR72": 16
+      },
+      "all_flights": 144,
+      "cost_cohort_count": 112,
+      "enumeration": {
+        "all_bounded_vector_order_sha256": "b645f958318b9205cd2d9a9a0b3c44558930231e77de7996a5638cce1e9627a0",
+        "all_bounded_vectors_enumerated": 107811,
+        "all_minimizing_vectors_G1_to_G5": [
+          [
+            8,
+            8,
+            8,
+            0,
+            0
+          ]
+        ],
+        "bounds_inclusive_G1_to_G5": [
+          10,
+          10,
+          10,
+          8,
+          8
+        ],
+        "deterministic_lex_selected_G1_to_G5": [
+          8,
+          8,
+          8,
+          0,
+          0
+        ],
+        "frozen_phase1_G1_to_G5": [
+          8,
+          8,
+          8,
+          0,
+          0
+        ],
+        "minimum_proxy_cost": {
+          "decimal": 550118.3333333334,
+          "exact": "1650355/3"
+        },
+        "number_of_minimizers": 1,
+        "resource_equality": "A1+A2+A3+A4+A5=24",
+        "saved_table_exact_rows_compared": 51,
+        "sum24_vector_and_exact_cost_sha256": "b594689e2a4af219aa37453cb3bccb0f31794ada332120432c72ed85777565f7",
+        "sum24_vectors_evaluated": 6258,
+        "tie_rule": "first exact minimum in lexicographic ascending G1,G2,G3,G4,G5 order"
+      },
+      "fixture": "FROZEN_E2_FIXED112",
+      "input_sha256": {
+        "data/e2/control_cohort_E2_EXPLORATORY.csv": "b6dc963e11cb359a3ea7a919dac27c735e96cf3c12e08cbf41caaa4cee43fa94",
+        "data/e2/costs_E2_EXPLORATORY.csv": "34e7a144f3b1cef7ecda25b06de5010230206bda29502eba8410882a9f5ca124",
+        "data/e2/flights_E2_EXPLORATORY.csv": "d916988417d9fa70a612f169193b34cbaa285c59de0ccf27cef413546e6e2189",
+        "results/e2_exploratory/E2_RESULTS_EXPLORATORY.json": "399d5a53fb7609624f855d884285c21eb69dbd77f56eb2e3843b5ffe2257dd6f"
+      },
+      "one_unit_exchanges_from_selected": [
+        {
+          "donor_cost_increase": {
+            "decimal": 53104.8,
+            "exact": "265524/5"
+          },
+          "from": "G1",
+          "receiver_cost_reduction": {
+            "decimal": 52037.53333333333,
+            "exact": "780563/15"
+          },
+          "to": "G2",
+          "total_cost_change": {
+            "decimal": 1067.2666666666667,
+            "exact": "16009/15"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 53104.8,
+            "exact": "265524/5"
+          },
+          "from": "G1",
+          "receiver_cost_reduction": {
+            "decimal": 51795.64444444444,
+            "exact": "2330804/45"
+          },
+          "to": "G3",
+          "total_cost_change": {
+            "decimal": 1309.1555555555556,
+            "exact": "58912/45"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 53104.8,
+            "exact": "265524/5"
+          },
+          "from": "G1",
+          "receiver_cost_reduction": {
+            "decimal": 36883.0,
+            "exact": "36883"
+          },
+          "to": "G4",
+          "total_cost_change": {
+            "decimal": 16221.8,
+            "exact": "81109/5"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 53104.8,
+            "exact": "265524/5"
+          },
+          "from": "G1",
+          "receiver_cost_reduction": {
+            "decimal": 0.0,
+            "exact": "0"
+          },
+          "to": "G5",
+          "total_cost_change": {
+            "decimal": 53104.8,
+            "exact": "265524/5"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 53913.4,
+            "exact": "269567/5"
+          },
+          "from": "G2",
+          "receiver_cost_reduction": {
+            "decimal": 50828.08888888889,
+            "exact": "2287264/45"
+          },
+          "to": "G1",
+          "total_cost_change": {
+            "decimal": 3085.311111111111,
+            "exact": "138839/45"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 53913.4,
+            "exact": "269567/5"
+          },
+          "from": "G2",
+          "receiver_cost_reduction": {
+            "decimal": 51795.64444444444,
+            "exact": "2330804/45"
+          },
+          "to": "G3",
+          "total_cost_change": {
+            "decimal": 2117.7555555555555,
+            "exact": "95299/45"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 53913.4,
+            "exact": "269567/5"
+          },
+          "from": "G2",
+          "receiver_cost_reduction": {
+            "decimal": 36883.0,
+            "exact": "36883"
+          },
+          "to": "G4",
+          "total_cost_change": {
+            "decimal": 17030.4,
+            "exact": "85152/5"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 53913.4,
+            "exact": "269567/5"
+          },
+          "from": "G2",
+          "receiver_cost_reduction": {
+            "decimal": 0.0,
+            "exact": "0"
+          },
+          "to": "G5",
+          "total_cost_change": {
+            "decimal": 53913.4,
+            "exact": "269567/5"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 53602.4,
+            "exact": "268012/5"
+          },
+          "from": "G3",
+          "receiver_cost_reduction": {
+            "decimal": 50828.08888888889,
+            "exact": "2287264/45"
+          },
+          "to": "G1",
+          "total_cost_change": {
+            "decimal": 2774.311111111111,
+            "exact": "124844/45"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 53602.4,
+            "exact": "268012/5"
+          },
+          "from": "G3",
+          "receiver_cost_reduction": {
+            "decimal": 52037.53333333333,
+            "exact": "780563/15"
+          },
+          "to": "G2",
+          "total_cost_change": {
+            "decimal": 1564.8666666666666,
+            "exact": "23473/15"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 53602.4,
+            "exact": "268012/5"
+          },
+          "from": "G3",
+          "receiver_cost_reduction": {
+            "decimal": 36883.0,
+            "exact": "36883"
+          },
+          "to": "G4",
+          "total_cost_change": {
+            "decimal": 16719.4,
+            "exact": "83597/5"
+          }
+        },
+        {
+          "donor_cost_increase": {
+            "decimal": 53602.4,
+            "exact": "268012/5"
+          },
+          "from": "G3",
+          "receiver_cost_reduction": {
+            "decimal": 0.0,
+            "exact": "0"
+          },
+          "to": "G5",
+          "total_cost_change": {
+            "decimal": 53602.4,
+            "exact": "268012/5"
+          }
+        }
+      ],
+      "per_group_normal_reference_cost": {
+        "G1": {
+          "decimal": 39569.6,
+          "exact": "197848/5"
+        },
+        "G2": {
+          "decimal": 34623.4,
+          "exact": "173117/5"
+        },
+        "G3": {
+          "decimal": 29677.2,
+          "exact": "148386/5"
+        },
+        "G4": {
+          "decimal": 27531.466666666667,
+          "exact": "412972/15"
+        },
+        "G5": {
+          "decimal": 11654.066666666668,
+          "exact": "174811/15"
+        }
+      },
+      "real_v_i_0": {
+        "G1": {
+          "decimal": 633113.6,
+          "exact": "3165568/5"
+        },
+        "G2": {
+          "decimal": 628167.4,
+          "exact": "3140837/5"
+        },
+        "G3": {
+          "decimal": 623221.2,
+          "exact": "3116106/5"
+        },
+        "G4": {
+          "decimal": 112567.46666666666,
+          "exact": "1688512/15"
+        },
+        "G5": {
+          "decimal": 29882.066666666666,
+          "exact": "448231/15"
+        }
+      },
+      "research_status": "EXPLORATORY_NOT_FINAL",
+      "scope_limit": "Exhaustive minimum of phase-1 aggregate delay-cost proxy only. No per-period strategies or alternative operational/global J optimizer evaluated.",
+      "v_i_A_tables": [
+        {
+          "aggregate_quota": 0,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G1",
+          "proxy_cost": {
+            "decimal": 633113.6,
+            "exact": "3165568/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 1,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G1",
+          "proxy_cost": {
+            "decimal": 555010.4,
+            "exact": "2775052/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 2,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G1",
+          "proxy_cost": {
+            "decimal": 489406.4,
+            "exact": "2447032/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 3,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G1",
+          "proxy_cost": {
+            "decimal": 425885.6,
+            "exact": "2129428/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 4,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G1",
+          "proxy_cost": {
+            "decimal": 364448.0,
+            "exact": "364448"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 5,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G1",
+          "proxy_cost": {
+            "decimal": 305093.6,
+            "exact": "1525468/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 6,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G1",
+          "proxy_cost": {
+            "decimal": 247822.4,
+            "exact": "1239112/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 7,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G1",
+          "proxy_cost": {
+            "decimal": 192634.4,
+            "exact": "963172/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 8,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G1",
+          "proxy_cost": {
+            "decimal": 139529.6,
+            "exact": "697648/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 9,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G1",
+          "proxy_cost": {
+            "decimal": 88701.51111111112,
+            "exact": "3991568/45"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 10,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G1",
+          "proxy_cost": {
+            "decimal": 39569.6,
+            "exact": "197848/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 0,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G2",
+          "proxy_cost": {
+            "decimal": 628167.4,
+            "exact": "3140837/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 1,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G2",
+          "proxy_cost": {
+            "decimal": 550064.2,
+            "exact": "2750321/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 2,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G2",
+          "proxy_cost": {
+            "decimal": 484460.2,
+            "exact": "2422301/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 3,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G2",
+          "proxy_cost": {
+            "decimal": 420939.4,
+            "exact": "2104697/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 4,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G2",
+          "proxy_cost": {
+            "decimal": 362114.2,
+            "exact": "1810571/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 5,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G2",
+          "proxy_cost": {
+            "decimal": 303630.6,
+            "exact": "1518153/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 6,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G2",
+          "proxy_cost": {
+            "decimal": 246359.4,
+            "exact": "1231797/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 7,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G2",
+          "proxy_cost": {
+            "decimal": 190673.8,
+            "exact": "953369/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 8,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G2",
+          "proxy_cost": {
+            "decimal": 136760.4,
+            "exact": "683802/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 9,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G2",
+          "proxy_cost": {
+            "decimal": 84722.86666666667,
+            "exact": "1270843/15"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 10,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G2",
+          "proxy_cost": {
+            "decimal": 34623.4,
+            "exact": "173117/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 0,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G3",
+          "proxy_cost": {
+            "decimal": 623221.2,
+            "exact": "3116106/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 1,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G3",
+          "proxy_cost": {
+            "decimal": 545118.0,
+            "exact": "545118"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 2,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G3",
+          "proxy_cost": {
+            "decimal": 479514.0,
+            "exact": "479514"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 3,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G3",
+          "proxy_cost": {
+            "decimal": 415993.2,
+            "exact": "2079966/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 4,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G3",
+          "proxy_cost": {
+            "decimal": 354555.6,
+            "exact": "1772778/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 5,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G3",
+          "proxy_cost": {
+            "decimal": 296942.8,
+            "exact": "1484714/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 6,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G3",
+          "proxy_cost": {
+            "decimal": 240252.13333333333,
+            "exact": "3603782/15"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 7,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G3",
+          "proxy_cost": {
+            "decimal": 184981.2,
+            "exact": "924906/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 8,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G3",
+          "proxy_cost": {
+            "decimal": 131378.8,
+            "exact": "656894/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 9,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G3",
+          "proxy_cost": {
+            "decimal": 79583.15555555555,
+            "exact": "3581242/45"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 10,
+          "all_flights_scheduled": 40,
+          "cohort_flights_costed": 31,
+          "group_id": "G3",
+          "proxy_cost": {
+            "decimal": 29677.2,
+            "exact": "148386/5"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 0,
+          "all_flights_scheduled": 16,
+          "cohort_flights_costed": 13,
+          "group_id": "G4",
+          "proxy_cost": {
+            "decimal": 112567.46666666666,
+            "exact": "1688512/15"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 1,
+          "all_flights_scheduled": 16,
+          "cohort_flights_costed": 13,
+          "group_id": "G4",
+          "proxy_cost": {
+            "decimal": 75684.46666666666,
+            "exact": "1135267/15"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 2,
+          "all_flights_scheduled": 16,
+          "cohort_flights_costed": 13,
+          "group_id": "G4",
+          "proxy_cost": {
+            "decimal": 54425.46666666667,
+            "exact": "816382/15"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 3,
+          "all_flights_scheduled": 16,
+          "cohort_flights_costed": 13,
+          "group_id": "G4",
+          "proxy_cost": {
+            "decimal": 38374.46666666667,
+            "exact": "575617/15"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 4,
+          "all_flights_scheduled": 16,
+          "cohort_flights_costed": 13,
+          "group_id": "G4",
+          "proxy_cost": {
+            "decimal": 27531.466666666667,
+            "exact": "412972/15"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 5,
+          "all_flights_scheduled": 16,
+          "cohort_flights_costed": 13,
+          "group_id": "G4",
+          "proxy_cost": {
+            "decimal": 25448.266666666666,
+            "exact": "381724/15"
+          },
+          "unused_aggregate_slots": 1
+        },
+        {
+          "aggregate_quota": 6,
+          "all_flights_scheduled": 16,
+          "cohort_flights_costed": 13,
+          "group_id": "G4",
+          "proxy_cost": {
+            "decimal": 24059.466666666667,
+            "exact": "360892/15"
+          },
+          "unused_aggregate_slots": 2
+        },
+        {
+          "aggregate_quota": 7,
+          "all_flights_scheduled": 16,
+          "cohort_flights_costed": 13,
+          "group_id": "G4",
+          "proxy_cost": {
+            "decimal": 23067.466666666667,
+            "exact": "346012/15"
+          },
+          "unused_aggregate_slots": 3
+        },
+        {
+          "aggregate_quota": 8,
+          "all_flights_scheduled": 16,
+          "cohort_flights_costed": 13,
+          "group_id": "G4",
+          "proxy_cost": {
+            "decimal": 27531.466666666667,
+            "exact": "412972/15"
+          },
+          "unused_aggregate_slots": 4
+        },
+        {
+          "aggregate_quota": 0,
+          "all_flights_scheduled": 8,
+          "cohort_flights_costed": 6,
+          "group_id": "G5",
+          "proxy_cost": {
+            "decimal": 29882.066666666666,
+            "exact": "448231/15"
+          },
+          "unused_aggregate_slots": 0
+        },
+        {
+          "aggregate_quota": 1,
+          "all_flights_scheduled": 8,
+          "cohort_flights_costed": 6,
+          "group_id": "G5",
+          "proxy_cost": {
+            "decimal": 29882.066666666666,
+            "exact": "448231/15"
+          },
+          "unused_aggregate_slots": 1
+        },
+        {
+          "aggregate_quota": 2,
+          "all_flights_scheduled": 8,
+          "cohort_flights_costed": 6,
+          "group_id": "G5",
+          "proxy_cost": {
+            "decimal": 16862.066666666666,
+            "exact": "252931/15"
+          },
+          "unused_aggregate_slots": 1
+        },
+        {
+          "aggregate_quota": 3,
+          "all_flights_scheduled": 8,
+          "cohort_flights_costed": 6,
+          "group_id": "G5",
+          "proxy_cost": {
+            "decimal": 13390.066666666668,
+            "exact": "200851/15"
+          },
+          "unused_aggregate_slots": 2
+        },
+        {
+          "aggregate_quota": 4,
+          "all_flights_scheduled": 8,
+          "cohort_flights_costed": 6,
+          "group_id": "G5",
+          "proxy_cost": {
+            "decimal": 16862.066666666666,
+            "exact": "252931/15"
+          },
+          "unused_aggregate_slots": 3
+        },
+        {
+          "aggregate_quota": 5,
+          "all_flights_scheduled": 8,
+          "cohort_flights_costed": 6,
+          "group_id": "G5",
+          "proxy_cost": {
+            "decimal": 10612.466666666667,
+            "exact": "159187/15"
+          },
+          "unused_aggregate_slots": 3
+        },
+        {
+          "aggregate_quota": 6,
+          "all_flights_scheduled": 8,
+          "cohort_flights_costed": 6,
+          "group_id": "G5",
+          "proxy_cost": {
+            "decimal": 9918.066666666668,
+            "exact": "148771/15"
+          },
+          "unused_aggregate_slots": 4
+        },
+        {
+          "aggregate_quota": 7,
+          "all_flights_scheduled": 8,
+          "cohort_flights_costed": 6,
+          "group_id": "G5",
+          "proxy_cost": {
+            "decimal": 9422.066666666668,
+            "exact": "141331/15"
+          },
+          "unused_aggregate_slots": 5
+        },
+        {
+          "aggregate_quota": 8,
+          "all_flights_scheduled": 8,
+          "cohort_flights_costed": 6,
+          "group_id": "G5",
+          "proxy_cost": {
+            "decimal": 11654.066666666668,
+            "exact": "174811/15"
+          },
+          "unused_aggregate_slots": 6
+        }
+      ],
+      "zero_resource_explanation": {
+        "G4_v0": {
+          "decimal": 112567.46666666666,
+          "exact": "1688512/15"
+        },
+        "G5_first_unit": "Its only aggregate start is 120, before the next waiting G5 request at 152, so it expires and v_G5(1)=v_G5(0). With 2 starts at 120 and 180 its cost falls to 252931/15.",
+        "G5_v0": {
+          "decimal": 29882.066666666666,
+          "exact": "448231/15"
+        },
+        "limitations": "Phase 1 minimizes weighted delay cost only. No minimum service, maximum wait or fairness constraint is present; beta in later phases cannot alter these frozen aggregate totals. This verifies the declared fixture and does not approve the operational delay burden.",
+        "reason": "The unique minimum assigns 8 to each high-demand group G1-G3. G4/G5 costs remain in the objective through their recovery-only schedules. Giving G4 its first unit reduces its proxy cost by 36883, less than the 53104.8, 53913.4 or 53602.4 lost by taking the eighth unit from G1, G2 or G3. The best such one-unit exchange still increases total proxy cost by 16221.8. These local exchanges explain the selected result; exhaustive enumeration of 6258 candidates proves its phase 1 minimum even when multi-unit exchanges have nonlinear benefits."
+      }
+    }
+  },
+  "scheduler_contract": {
+    "aggregate_imbalance": "[120,240), A_i starts120+k*120/A_i, k=0..A_i-1; A_i=0 gives no slots",
+    "all_flights_scheduled_before_cost_filtering": true,
+    "censor": "any unscheduled flight raises; unavailable cost cannot be zero",
+    "no_early": "request <= slot; unused starts expire; half-open windows",
+    "normal_prefix": "[0,60),[60,120), normal K slots each",
+    "normal_recovery": "[240,720), normal K slots each60-minute period",
+    "objective": "sum_i v_i(A_i), fixed cohort after scheduling; phase1 has no L, alpha or beta",
+    "ordering": "FSFS stable (requested_admission_min, flight_id)"
+  },
+  "script_sha256": "095a6ffd7452c9d80df52b4768a45acae0c809d6ca1507198464f7c3045daf4d",
+  "verification": "PASS"
+}

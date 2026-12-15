@@ -1,0 +1,14 @@
+{
+  "source_files": {
+    "TSN_DATA_01_v0_2/scenario_draft.json": "30f2f256c1db08de205e87b12193be31f56aef24df440911dce98b6a103e899f",
+    "TSN_DATA_01_v0_2/flights_core_144.csv": "beeed8404156ac4d70a7cd40d868b539c5606114d471fea3a4645f2ce8547b38",
+    "TSN_DATA_01_v0_2/capacity_demand_by_period_12.csv": "5a6f51b4fbae2ac06055914827bd1b589d47d061e71a06a291bfa90cf17f1d08",
+    "TSN_DATA_01_v0_2/groups_draft_5.csv": "414d4a97171b251e6b757164728f563b99f1e520620f353ac6fbe10b96ebd8b6",
+    "TSN_DATA_01_v0_2/active_routes_draft_5.csv": "4c497e7ddee7f24369ec2fd3aa3a59bb8bdcb11bdd94be98718954cf5050cdf4",
+    "TSN_DATA_01_v0_2/star_library_18.csv": "97f0316c4dd59fd6705aa8507d10c16c659d6dc6b2a33e477c28009fd46a5adc",
+    "TSN_TIME_04_VDTI_CTOT_AUDIT_v0_2/routes_13_user_confirmed_VDTI.csv": "2659ba2b0616af5ac6a8bb25f9fa2edf4996c7a2e49606fa3852c787c21ba4e4",
+    "code.zip": "87b9276e4143dcd9776bc99ae27e8e8aa31d35b7da4e4a1d4ece0d6c4fff2897"
+  },
+  "no_source_modification": true,
+  "code_zip_policy": "READONLY_REFERENCE_DO_NOT_MODIFY"
+}

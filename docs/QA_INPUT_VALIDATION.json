@@ -1,0 +1,161 @@
+{
+  "schema": "TSN_SIM_STATIC_QA_V03",
+  "status": "PASS_STATIC_CORE_TIMING_REVIEW_PENDING",
+  "checks": {
+    "G01": {
+      "pass": true,
+      "description": "Exactly ordered G1..G5 group records"
+    },
+    "G02": {
+      "pass": true,
+      "description": "User-approved group caps 5,5,5,4,4"
+    },
+    "G03": {
+      "pass": true,
+      "description": "User-approved group new demand 4,4,4,3,3"
+    },
+    "G04": {
+      "pass": true,
+      "description": "Research gate naming M_Gi"
+    },
+    "G05": {
+      "pass": true,
+      "description": "Only G4,G5 share B45"
+    },
+    "G06": {
+      "pass": true,
+      "description": "Group values match configuration"
+    },
+    "G07": {
+      "pass": true,
+      "description": "No doubled G4/G5 budget"
+    },
+    "T01": {
+      "pass": true,
+      "description": "60 min, demand cutoff 480, recovery at 240, evaluation 720"
+    },
+    "T02": {
+      "pass": true,
+      "description": "Twelve ordered zero-based periods"
+    },
+    "T03": {
+      "pass": true,
+      "description": "Contiguous left-closed/right-open 60-minute periods"
+    },
+    "T04": {
+      "pass": true,
+      "description": "Approved capacity by period"
+    },
+    "T05": {
+      "pass": true,
+      "description": "Reduced phase definition matches config"
+    },
+    "T06": {
+      "pass": true,
+      "description": "Approved demand counts for 8 active plus 4 empty periods"
+    },
+    "F01": {
+      "pass": true,
+      "description": "Exactly 144 unique non-empty flight IDs"
+    },
+    "F02": {
+      "pass": true,
+      "description": "VVTS and valid groups/gates only"
+    },
+    "F03": {
+      "pass": true,
+      "description": "All flights in active demand window, no NaN"
+    },
+    "F04": {
+      "pass": true,
+      "description": "Period ID agrees with requested admission [start,end)"
+    },
+    "F05": {
+      "pass": true,
+      "description": "Exact 32,32,32,24,24 flights per group"
+    },
+    "F06": {
+      "pass": true,
+      "description": "Period-by-group counts match declared demand"
+    },
+    "F07": {
+      "pass": true,
+      "description": "Timing rule explicitly marked provisional"
+    },
+    "F08": {
+      "pass": true,
+      "description": "Every requested time recomputed from disclosed synthetic timing formula"
+    },
+    "F09": {
+      "pass": true,
+      "description": "No identical requested times in the sample"
+    },
+    "F10": {
+      "pass": true,
+      "description": "No deferred travel/CTOT/aircraft-class fields used"
+    },
+    "R01": {
+      "pass": true,
+      "description": "Independent TSN_SIM scope, no CTOT requirements"
+    },
+    "R02": {
+      "pass": true,
+      "description": "Five reference STARs map to the approved library of 18"
+    }
+  },
+  "errors": [],
+  "total_checks": 25,
+  "passed_checks": 25,
+  "summary": {
+    "flights": 144,
+    "groups": {
+      "G1": 32,
+      "G2": 32,
+      "G3": 32,
+      "G4": 24,
+      "G5": 24
+    },
+    "periods": 12,
+    "total_demand": 144,
+    "capacity_by_period": [
+      23,
+      23,
+      12,
+      12,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23
+    ],
+    "nominal_cap_by_group": {
+      "G1": 5,
+      "G2": 5,
+      "G3": 5,
+      "G4": 4,
+      "G5": 4
+    },
+    "demand_by_group_per_active_period": {
+      "G1": 4,
+      "G2": 4,
+      "G3": 4,
+      "G4": 3,
+      "G5": 3
+    },
+    "aggregated_overflow_at_reduction_if_full_usage_each_period": 12
+  },
+  "not_checked": [
+    "E-MIT quota/scheduler/MIT",
+    "all-served or backlog by period",
+    "Cost/L/J metric definitions",
+    "aircraft data",
+    "route operational validity",
+    "flight plan realism",
+    "CTOT feasibility"
+  ],
+  "technical_gate": "STATIC_INPUT_PASS_ONLY; NOT A CERTIFIED SIMULATION RESULT",
+  "research_gate": "TIMING_RULE_IS_PROVISIONAL; MUST REVIEW BEFORE EXPERIMENTAL_LOCK"
+}

@@ -1,0 +1,127 @@
+{
+  "plan_id": "TEST_ONLY_FIXED_QUOTAS_NOT_AN_OPTIMIZER_RESULT",
+  "research_status": "ENGINEERING_SMOKE_TEST_NOT_RESEARCH_RESULT",
+  "purpose": "Explicit quota interface fixture; no method or baseline claim; capacity inputs unchanged.",
+  "periods": [
+    {
+      "period_id": 0,
+      "quotas": {
+        "G1": 5,
+        "G2": 5,
+        "G3": 5,
+        "G4": 4,
+        "G5": 4
+      }
+    },
+    {
+      "period_id": 1,
+      "quotas": {
+        "G1": 5,
+        "G2": 5,
+        "G3": 5,
+        "G4": 4,
+        "G5": 4
+      }
+    },
+    {
+      "period_id": 2,
+      "quotas": {
+        "G1": 3,
+        "G2": 3,
+        "G3": 2,
+        "G4": 2,
+        "G5": 2
+      }
+    },
+    {
+      "period_id": 3,
+      "quotas": {
+        "G1": 3,
+        "G2": 3,
+        "G3": 2,
+        "G4": 2,
+        "G5": 2
+      }
+    },
+    {
+      "period_id": 4,
+      "quotas": {
+        "G1": 5,
+        "G2": 5,
+        "G3": 5,
+        "G4": 4,
+        "G5": 4
+      }
+    },
+    {
+      "period_id": 5,
+      "quotas": {
+        "G1": 5,
+        "G2": 5,
+        "G3": 5,
+        "G4": 4,
+        "G5": 4
+      }
+    },
+    {
+      "period_id": 6,
+      "quotas": {
+        "G1": 5,
+        "G2": 5,
+        "G3": 5,
+        "G4": 4,
+        "G5": 4
+      }
+    },
+    {
+      "period_id": 7,
+      "quotas": {
+        "G1": 5,
+        "G2": 5,
+        "G3": 5,
+        "G4": 4,
+        "G5": 4
+      }
+    },
+    {
+      "period_id": 8,
+      "quotas": {
+        "G1": 5,
+        "G2": 5,
+        "G3": 5,
+        "G4": 4,
+        "G5": 4
+      }
+    },
+    {
+      "period_id": 9,
+      "quotas": {
+        "G1": 5,
+        "G2": 5,
+        "G3": 5,
+        "G4": 4,
+        "G5": 4
+      }
+    },
+    {
+      "period_id": 10,
+      "quotas": {
+        "G1": 5,
+        "G2": 5,
+        "G3": 5,
+        "G4": 4,
+        "G5": 4
+      }
+    },
+    {
+      "period_id": 11,
+      "quotas": {
+        "G1": 5,
+        "G2": 5,
+        "G3": 5,
+        "G4": 4,
+        "G5": 4
+      }
+    }
+  ]
+}

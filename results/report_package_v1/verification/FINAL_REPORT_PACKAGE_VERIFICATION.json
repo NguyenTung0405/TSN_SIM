@@ -1,0 +1,717 @@
+{
+  "E1_validator": "PASS_STATIC_CORE_TIMING_REVIEW_PENDING 25/25",
+  "E2_frozen_validation": {
+    "cohort_count": 112,
+    "command": "validate",
+    "flight_count": 144,
+    "input_sha256": {
+      "config/E2_SKEW_EXPLORATORY.json": "e409331a4787d3133159859a1030dcf00015e4308a79b45fb11bdec0523cf5bc",
+      "data/e2/INPUT_MANIFEST.json": "7768a1817d13e03868fe7115738d7951369f2601f70bc123cdf71024e7ec5cdb",
+      "data/e2/control_cohort_E2_EXPLORATORY.csv": "b6dc963e11cb359a3ea7a919dac27c735e96cf3c12e08cbf41caaa4cee43fa94",
+      "data/e2/costs_E2_EXPLORATORY.csv": "34e7a144f3b1cef7ecda25b06de5010230206bda29502eba8410882a9f5ca124",
+      "data/e2/flights_E2_EXPLORATORY.csv": "d916988417d9fa70a612f169193b34cbaa285c59de0ccf27cef413546e6e2189"
+    },
+    "research_status": "EXPLORATORY_NOT_FINAL"
+  },
+  "S06_accessed": false,
+  "clean_copy_tests_total": 233,
+  "completed_local_date": "2026-10-27",
+  "data_outputs_identical_two_runs_and_clean_copy": 12,
+  "doc_links": [
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "config/scenario.json"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "data/groups.csv"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "config/E2_SKEW_EXPLORATORY.json"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "docs/SCIENTIFIC_REVIEW_REPORT.md"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "data/flights_E1_timing_provisional_144.csv"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "data/capacity_by_period.csv"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "data/groups.csv"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "config/scenario.json"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "data/e2/flights_E2_EXPLORATORY.csv"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "docs/E2_RESEARCH_REPORT.md"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "data/e2/INPUT_MANIFEST.json"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "config/research_contract_v2_BALANCED_REVIEW.json"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "data/research_cost_BALANCED_A320_ATR72_144_V2_REVIEW.csv"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "data/e2/costs_E2_EXPLORATORY.csv"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "scripts/generate_balanced_cost.py"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "tsn_sim/e2_data.py"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "docs/SCIENTIFIC_REVIEW_REPORT.md"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "references/Huang_et_al_2019.pdf"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "data/control_cohort_TSNR3_FIXED113_REVIEW.csv"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "data/e2/control_cohort_E2_EXPLORATORY.csv"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "docs/E1_E2_AUDIT_REPORT.md"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "docs/TSN_RESEARCH_CONTRACT_R1_R6_v1_REVIEW.md"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "references/Huang_et_al_2019.pdf"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "references/Huang_et_al_2019.pdf"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "docs/HUANG_STEP02_DISCREPANCIES.md"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "tsn_sim/emit.py"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "tsn_sim/objectives.py"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "docs/SCIENTIFIC_REVIEW_REPORT.md"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "references/Huang_et_al_2019.pdf"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "docs/STEP03_METHOD_DECISIONS.md"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "docs/E2_RESEARCH_REPORT.md"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "docs/E1_E2_AUDIT_REPORT.md"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "docs/E1_E2_AUDIT_REPORT.md"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "docs/SCIENTIFIC_REVIEW_REPORT.md"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "results/scientific_review/REFERENCE_GROUP_METRICS_EXPLORATORY.csv"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "results/scientific_review/UNUSED_DEGRADED_SLOTS_EXPLORATORY.csv"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "references/Huang_et_al_2019.pdf"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "docs/SCIENTIFIC_RESEARCH_ACCEPTANCE_PENDING.md"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "docs/SCIENTIFIC_REVIEW_REPORT.md"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "docs/E1_E2_AUDIT_REPORT.md"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "results/report_package_v1/verification/PRE_REPORT_MANIFEST.json"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "docs/TSN_RESEARCH_CONTRACT_R1_R6_v1_REVIEW.md"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "config/research_contract_v2_BALANCED_REVIEW.json"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "config/E2_SKEW_EXPLORATORY.json"
+    },
+    {
+      "document": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md",
+      "target": "docs/SCIENTIFIC_RESEARCH_ACCEPTANCE_PENDING.md"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "references/Huang_et_al_2019.pdf"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "config/research_contract_v2_BALANCED_REVIEW.json"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "config/E2_SKEW_EXPLORATORY.json"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "docs/E2_RESEARCH_REPORT.md"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/scientific_review/SCIENTIFIC_RESULTS_EXPLORATORY.json"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/scientific_review/verification/phase1_oracle.json"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "docs/HUANG_STEP02_DISCREPANCIES.md"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/e1_e2_audit/AUDIT_RESULTS_EXPLORATORY.json"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "docs/STEP03_METHOD_DECISIONS.md"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "docs/E2_RESEARCH_REPORT.md"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/scientific_review/verification/FINAL_SCIENTIFIC_VERIFICATION.json"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/verification/PRE_REPORT_MANIFEST.json"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/VERIFICATION_SUMMARY_EXPLORATORY.csv"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/COMPARISON_EXPLORATORY.csv"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/FAIRNESS_GROUPS_EXPLORATORY.csv"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/FAIRNESS_SUMMARY_EXPLORATORY.csv"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/scientific_review/UNUSED_DEGRADED_SLOTS_EXPLORATORY.csv"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/UTILIZATION_EXPLORATORY.csv"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/RECOVERY_SECTOR_EXPLORATORY.csv"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/RECOVERY_GROUP_EXPLORATORY.csv"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/BETA_COST_L_EXPLORATORY.csv"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/scientific_review/verification/cost_case_oracle.json"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "docs/HUANG_STEP02_DISCREPANCIES.md"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "docs/SCIENTIFIC_REVIEW_REPORT.md"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "docs/SCIENTIFIC_RESEARCH_ACCEPTANCE_PENDING.md"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/figures/F01_COST_TD_COMPARISON.png"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/figures/F01_COST_TD_COMPARISON.svg"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/figures/F02_E1_EMIT_GROUP_DYNAMICS.png"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/figures/F02_E1_EMIT_GROUP_DYNAMICS.svg"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/figures/F03_E1_RATE_GROUP_DYNAMICS.png"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/figures/F03_E1_RATE_GROUP_DYNAMICS.svg"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/figures/F04_E1_NEEDSTAR_GROUP_DYNAMICS.png"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/figures/F04_E1_NEEDSTAR_GROUP_DYNAMICS.svg"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/figures/F05_E2_EMIT_GROUP_DYNAMICS.png"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/figures/F05_E2_EMIT_GROUP_DYNAMICS.svg"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/figures/F06_E2_RATE_GROUP_DYNAMICS.png"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/figures/F06_E2_RATE_GROUP_DYNAMICS.svg"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/figures/F07_E2_NEEDSTAR_GROUP_DYNAMICS.png"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/figures/F07_E2_NEEDSTAR_GROUP_DYNAMICS.svg"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/figures/F08_COST_L_BETA_POINTS.png"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/figures/F08_COST_L_BETA_POINTS.svg"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/figures/F09_BETA_RESPONSE.png"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "results/report_package_v1/figures/F09_BETA_RESPONSE.svg"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "docs/SCIENTIFIC_REVIEW_REPORT.md"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "docs/E1_E2_AUDIT_REPORT.md"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "docs/E2_RESEARCH_REPORT.md"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "docs/TSN_RESEARCH_CONTRACT_R1_R6_v1_REVIEW.md"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "config/research_contract_v2_BALANCED_REVIEW.json"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "docs/SCIENTIFIC_RESEARCH_ACCEPTANCE_PENDING.md"
+    },
+    {
+      "document": "docs/SUPERVISOR_REPORT_V1_DRAFT.md",
+      "target": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "docs/SUPERVISOR_REPORT_V1_DRAFT.md"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/verification/FINAL_REPORT_PACKAGE_VERIFICATION.json"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/scientific_review/verification/FINAL_SCIENTIFIC_VERIFICATION.json"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/DATA_DICTIONARY_EXPLORATORY.json"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/REPORT_DATA_EXPLORATORY.json"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/scientific_review/SCIENTIFIC_RESULTS_EXPLORATORY.json"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/e1_e2_audit/AUDIT_RESULTS_EXPLORATORY.json"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/scientific_review/verification/FINAL_SCIENTIFIC_VERIFICATION.json"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/COMPARISON_EXPLORATORY.csv"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/GROUP_PERIODS_EXPLORATORY.csv"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/FAIRNESS_GROUPS_EXPLORATORY.csv"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/FAIRNESS_SUMMARY_EXPLORATORY.csv"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/RECOVERY_SECTOR_EXPLORATORY.csv"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/RECOVERY_GROUP_EXPLORATORY.csv"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/BETA_COST_L_EXPLORATORY.csv"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/UTILIZATION_EXPLORATORY.csv"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/VERIFICATION_SUMMARY_EXPLORATORY.csv"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/SOURCE_CATALOG_EXPLORATORY.csv"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/figures/F01_COST_TD_COMPARISON.png"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/figures/F01_COST_TD_COMPARISON.svg"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/figures/F02_E1_EMIT_GROUP_DYNAMICS.png"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/figures/F02_E1_EMIT_GROUP_DYNAMICS.svg"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/figures/F03_E1_RATE_GROUP_DYNAMICS.png"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/figures/F03_E1_RATE_GROUP_DYNAMICS.svg"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/figures/F04_E1_NEEDSTAR_GROUP_DYNAMICS.png"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/figures/F04_E1_NEEDSTAR_GROUP_DYNAMICS.svg"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/figures/F05_E2_EMIT_GROUP_DYNAMICS.png"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/figures/F05_E2_EMIT_GROUP_DYNAMICS.svg"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/figures/F06_E2_RATE_GROUP_DYNAMICS.png"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/figures/F06_E2_RATE_GROUP_DYNAMICS.svg"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/figures/F07_E2_NEEDSTAR_GROUP_DYNAMICS.png"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/figures/F07_E2_NEEDSTAR_GROUP_DYNAMICS.svg"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/figures/F08_COST_L_BETA_POINTS.png"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/figures/F08_COST_L_BETA_POINTS.svg"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/figures/F09_BETA_RESPONSE.png"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/figures/F09_BETA_RESPONSE.svg"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/verification/final_tests.log"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/verification/static_validation.log"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/verification/E2_input_validation.log"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/verification/PRE_REPORT_MANIFEST.json"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/verification/PRE_REPORT_SNAPSHOT.zip"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/verification/REPRODUCIBILITY_REPORT_PACKAGE.json"
+    },
+    {
+      "document": "docs/REPORT_PACKAGE_V1_INDEX.md",
+      "target": "results/report_package_v1/verification/FIGURE_VERIFICATION.json"
+    },
+    {
+      "document": "LOCAL_REPORT_PACKAGE_V1_START_HERE.md",
+      "target": "docs/REPORT_PACKAGE_V1_INDEX.md"
+    },
+    {
+      "document": "LOCAL_REPORT_PACKAGE_V1_START_HERE.md",
+      "target": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md"
+    },
+    {
+      "document": "LOCAL_REPORT_PACKAGE_V1_START_HERE.md",
+      "target": "docs/SUPERVISOR_REPORT_V1_DRAFT.md"
+    },
+    {
+      "document": "LOCAL_REPORT_PACKAGE_V1_START_HERE.md",
+      "target": "results/report_package_v1/verification/FINAL_REPORT_PACKAGE_VERIFICATION.json"
+    }
+  ],
+  "doc_local_links_verified": 145,
+  "figure_count": 9,
+  "figure_files_identical_two_runs": 18,
+  "historical_scientific_tests": 223,
+  "independent_draft_review": "INDEPENDENT_DRAFT_REVIEW.md",
+  "limits": "Technical verification only; no global optimum, fairness, operational validity or researcher approval inferred.",
+  "new_artifacts_sha256": {
+    "LOCAL_REPORT_PACKAGE_V1_START_HERE.md": "afb18740e984adae842c0d35af0f08673aa7143f3ce1d65030ea11f82adf4b44",
+    "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md": "41975024d752309f98b4989fd85362c19f867c965be77dfc6692d07ee0bb5d5b",
+    "docs/REPORT_PACKAGE_V1_INDEX.md": "af0e1522a005cde09b15c567d7d761f4f69f26409f26c5410dfc3022f17656d6",
+    "docs/REPORT_PACKAGE_V1_PLAN.md": "75a9eceb879a89a78daf7a3145525d0299006501ebf5db605140bcc56425a42c",
+    "docs/SUPERVISOR_REPORT_V1_DRAFT.md": "4401150152a69d2694b9b29913e40d51211b4ede9e06c5ffd29bde8d9c266c27",
+    "results/report_package_v1/BETA_COST_L_EXPLORATORY.csv": "c794056e39d47f3f76008d04b4809b0cd20b013b7d2ceff9d8c1e207de0a6166",
+    "results/report_package_v1/COMPARISON_EXPLORATORY.csv": "d5bf400945544de8d476173a6b94fb186711ffb2e95a13673c598ba8b456678e",
+    "results/report_package_v1/DATA_DICTIONARY_EXPLORATORY.json": "eb0089863d77adc0d5e09c6643dd10f14daf01a5dfc0b12fd948cdc97a49a2cc",
+    "results/report_package_v1/FAIRNESS_GROUPS_EXPLORATORY.csv": "04dda472139000e31f9af7c57faedc87508de861fd03422fcee2d8c7f14b5532",
+    "results/report_package_v1/FAIRNESS_SUMMARY_EXPLORATORY.csv": "7c5ea7da6df66c15c5aa96888db221bf3e99efd05d1e8d801f586632332f4b42",
+    "results/report_package_v1/GROUP_PERIODS_EXPLORATORY.csv": "8ff447ff0b64e523832eebdb9f07eb459bdb33999fb885aa605d2822f2303611",
+    "results/report_package_v1/RECOVERY_GROUP_EXPLORATORY.csv": "8d86ac373ecd05c5c982e6e0a2ecaab737a64f07d38d9217a67be986078577b4",
+    "results/report_package_v1/RECOVERY_SECTOR_EXPLORATORY.csv": "c58268a03a0e81d6485d4c18e37293d50aa986c63792f62060ef123a9bc32d90",
+    "results/report_package_v1/REPORT_DATA_EXPLORATORY.json": "7ad116b58a246ff6ea7fb05cc9c9e3465a3c34cc41fbbce4b1d885e74822ae65",
+    "results/report_package_v1/SOURCE_CATALOG_EXPLORATORY.csv": "e3672468f068bdc599c74a7bf87e8d8d686a13a9791bcbbcc14dc17fdd0aea74",
+    "results/report_package_v1/UTILIZATION_EXPLORATORY.csv": "b49248f1c21d3f220f4af09391400b01ab331582243ea0c7bd0ab67bd14f0c0e",
+    "results/report_package_v1/VERIFICATION_SUMMARY_EXPLORATORY.csv": "fea5524cb70567fde13d39f8980981ac23c1df4c2c5e5550b54e96e4f5729a6e",
+    "results/report_package_v1/figures/F01_COST_TD_COMPARISON.png": "f4700e2a97673687cd1bec976060f625b188ef42076e720aca87a815a1c94e59",
+    "results/report_package_v1/figures/F01_COST_TD_COMPARISON.svg": "64e5861e9d12b18e7dd08769740f85e88e9b04c18135cb51add7d3bb6a0c87a6",
+    "results/report_package_v1/figures/F02_E1_EMIT_GROUP_DYNAMICS.png": "52b8b38b88d26e5b22748fb69934bbe28105b3c29e2382661e3f71674dbb2f4c",
+    "results/report_package_v1/figures/F02_E1_EMIT_GROUP_DYNAMICS.svg": "055a519b90233ac63571ac543da3984c2f78bdcefe4bf60b194796f1904e877d",
+    "results/report_package_v1/figures/F03_E1_RATE_GROUP_DYNAMICS.png": "8fdeb420bf2deae22e44c8d1104ad484382d629b2d9feaba444f6e5b5aec86e7",
+    "results/report_package_v1/figures/F03_E1_RATE_GROUP_DYNAMICS.svg": "f58081b3a4087ceed2bfc597b15c9a2d331005d98b821d6b52a0709311c8c159",
+    "results/report_package_v1/figures/F04_E1_NEEDSTAR_GROUP_DYNAMICS.png": "64fd923e9a124eb6b4e913d5fb9b01fe8be7e18f88a7672062e076b877da46bb",
+    "results/report_package_v1/figures/F04_E1_NEEDSTAR_GROUP_DYNAMICS.svg": "e61ddbf3ba443ef0a9214b86655cef97c8b86eaaed69652c061cad7f77379e4c",
+    "results/report_package_v1/figures/F05_E2_EMIT_GROUP_DYNAMICS.png": "06cdbbe9ff4c5f0f8d43c39d9ec745a70e28b93c3832a1b6eb6a25751462c764",
+    "results/report_package_v1/figures/F05_E2_EMIT_GROUP_DYNAMICS.svg": "bd5ecc76bb9fba832dbf975c313c6dbb7de06c4af3ee2503b80ef71b9e24541a",
+    "results/report_package_v1/figures/F06_E2_RATE_GROUP_DYNAMICS.png": "3cbb18633501488d1e027ed3abe57a2d55afe21c9a3763b830654c3b1320f3d7",
+    "results/report_package_v1/figures/F06_E2_RATE_GROUP_DYNAMICS.svg": "429cdf55b628dbe3e11e26d3db39df7b20e73d0e7b212af3b2cda07e8ab2ad45",
+    "results/report_package_v1/figures/F07_E2_NEEDSTAR_GROUP_DYNAMICS.png": "fdfc496e24948e0ca7c9b4341aac15fa7889b28bec344795eea20f9dcc566bf8",
+    "results/report_package_v1/figures/F07_E2_NEEDSTAR_GROUP_DYNAMICS.svg": "6dac6609f5dfb678ef329b0b707dc14b36a4105715a84401e0dda82ad0b5d1ca",
+    "results/report_package_v1/figures/F08_COST_L_BETA_POINTS.png": "e1a96ffbfb8f0892a887a31b9eec00ada9c6fab8e53e7acc4f50b73b9d393d68",
+    "results/report_package_v1/figures/F08_COST_L_BETA_POINTS.svg": "b4078fc6931ddf1f2ad932fdfbfa4c877814b418fbc82db1ab5fe3a8f43cf378",
+    "results/report_package_v1/figures/F09_BETA_RESPONSE.png": "5cae94b8b868342a1318c0723df2ed5c3593e7d291cec8437c125a9f8fe273a7",
+    "results/report_package_v1/figures/F09_BETA_RESPONSE.svg": "2357c01f78c90cfdf1a9aa83a49bce09272e5ea7ea83e17bbc9de95943fe4754",
+    "results/report_package_v1/verification/E2_input_validation.log": "d9ae1b3e19a8da8be1c10d25d5ea980d7ec7ba606f6edbfdc555c4ad431d9acf",
+    "results/report_package_v1/verification/FIGURE_VERIFICATION.json": "63b6529e6fc4a7706d97c24316acd62802c948b2f21b373f9addad8793a84aed",
+    "results/report_package_v1/verification/INDEPENDENT_DRAFT_REVIEW.md": "5202fb6a2320fbf0398e0a2d7ee11a2735329565eb247806e29669fd24d0492a",
+    "results/report_package_v1/verification/PRE_REPORT_MANIFEST.json": "fb451341e09efbe361590ad832bc5f420c3a91f59f392bd603f132f964cbd0b9",
+    "results/report_package_v1/verification/PRE_REPORT_SNAPSHOT.zip": "1686035651dd3d845efe64914b907eeafe877c9b033d2467cd6da1c4d24fa439",
+    "results/report_package_v1/verification/REPRODUCIBILITY_REPORT_PACKAGE.json": "8252b9d3a290eb6523e3417de236968ce195e58da967cc6adfd2c35f6eda3438",
+    "results/report_package_v1/verification/clean_full_tests.log": "c095926c2603f4fffd3db3aeb9b13a91991980b9e4fb68099c17e48a6bcaa5ab",
+    "results/report_package_v1/verification/clean_report_run.log": "1fbdb4f1e8325fd6bc5f35b0c5cfbb173558817e4e699d7b3c4dc552c7ecdd05",
+    "results/report_package_v1/verification/figures_run1.log": "9568edf740b005a185f6838ae047bca8f5fc0142f72305e1bdaaa8215d84c53b",
+    "results/report_package_v1/verification/figures_run2.log": "9568edf740b005a185f6838ae047bca8f5fc0142f72305e1bdaaa8215d84c53b",
+    "results/report_package_v1/verification/final_tests.log": "a5c9adcd8a306feafa92911ebea17442e59542456046991798f4e839cc407cbf",
+    "results/report_package_v1/verification/finalize_report_package_v1.py": "5f6eb036f1c41dd1e1b9526e1d2be217cfb56873c77ad77ba0239f38409d169c",
+    "results/report_package_v1/verification/initial_tests.log": "89ee878e379261d73703dfe56a1ba77d41accbd41d319679205e8a08bece5544",
+    "results/report_package_v1/verification/report_build.log": "af16940ee2d7b804ab07f63d45f6946b2c6e36b7720941670ecea53e73148a4d",
+    "results/report_package_v1/verification/report_red.log": "a75fa0c8e93520aa07a724f1bfa71f31aea57099a4cd1599a1fbd9f78ce35453",
+    "results/report_package_v1/verification/report_run1.log": "af16940ee2d7b804ab07f63d45f6946b2c6e36b7720941670ecea53e73148a4d",
+    "results/report_package_v1/verification/report_run2.log": "af16940ee2d7b804ab07f63d45f6946b2c6e36b7720941670ecea53e73148a4d",
+    "results/report_package_v1/verification/report_tests.log": "2f78743628037c454f66169125c430a14b36dd4fc34f8a6879d306daa632c339",
+    "results/report_package_v1/verification/report_units_red.log": "d046ffce89a394fd669739737e2beb491238cd0b063d420f4ed808dd915c390a",
+    "results/report_package_v1/verification/reproduce_console.log": "8781fb3a10eb303ee7ec49193758fa0b7395eabbb5cb41d65544ff995388ae06",
+    "results/report_package_v1/verification/reproduce_report_package_v1.py": "78d4a5ab5bf4a7b993dad6734b0f7b2b60788653395d9b1172286332546b762d",
+    "results/report_package_v1/verification/static_validation.log": "7ed4101930c106586903de8272cf18d4c8d40550c6064807032d3a5608179a90",
+    "results/report_package_v1/verification/verify_figures_v1.py": "c6f7a9e21155d95ca95f6000257f26f29ec03c4de9412a9140c74d39a29b4226",
+    "scripts/plot_report_package_v1.py": "1f45b060b0e28939d1e7028b7e2ac432a03b73bc2cf25cf5049f427a5b508aa3",
+    "tests/test_report_package_v1.py": "4a518b2acde802cf95cc50fbef15257205cd23b9be534bcd22bf4d31cf9dae99",
+    "tsn_sim/report_package_v1.py": "e620228d04a0d5f58432874d05c2e95b3b12dd98529049782ce75cc085faf5c2"
+  },
+  "new_report_tests": 10,
+  "new_simulation_results_created": false,
+  "new_tested_files_sha256": {
+    "tests/test_report_package_v1.py": "4a518b2acde802cf95cc50fbef15257205cd23b9be534bcd22bf4d31cf9dae99",
+    "tsn_sim/report_package_v1.py": "e620228d04a0d5f58432874d05c2e95b3b12dd98529049782ce75cc085faf5c2"
+  },
+  "old_result_writers_called": false,
+  "pending_decisions": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12"
+  ],
+  "protected_file_count": 243,
+  "protected_file_mismatches": [],
+  "ready_to_lock_final_research_results": false,
+  "report_data_sha256": "7ad116b58a246ff6ea7fb05cc9c9e3465a3c34cc41fbbce4b1d885e74822ae65",
+  "research_approval_granted": false,
+  "research_status": "EXPLORATORY_NOT_FINAL",
+  "snapshot_entries_verified": 243,
+  "snapshot_sha256": "1686035651dd3d845efe64914b907eeafe877c9b033d2467cd6da1c4d24fa439",
+  "source_count": 43,
+  "status": "PASS_TECHNICAL_PENDING_RESEARCH_ACCEPTANCE",
+  "table_count": 10,
+  "table_rows": {
+    "BETA_COST_L": 24,
+    "COMPARISON": 6,
+    "FAIRNESS_GROUPS": 30,
+    "FAIRNESS_SUMMARY": 6,
+    "GROUP_PERIODS": 360,
+    "RECOVERY_GROUP": 30,
+    "RECOVERY_SECTOR": 6,
+    "SOURCE_CATALOG": 43,
+    "UTILIZATION": 18,
+    "VERIFICATION_SUMMARY": 10
+  },
+  "tests_total": 233,
+  "unchanged_algorithms_and_inputs": true
+}

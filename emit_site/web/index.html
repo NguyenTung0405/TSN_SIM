@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="vi" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>E-MIT · Câu chuyện điều tiết luồng bay</title>
+<link rel="stylesheet" href="/portal/theme.css">
+<link rel="stylesheet" href="/portal/topbar.css">
+<link rel="stylesheet" href="/portal/story/story.css">
+</head>
+<body data-step="cover">
+<header class="top">
+  <a class="brand" href="/" aria-label="E-MIT, về đầu"><span class="logo" aria-hidden="true">✈</span><b>E-MIT</b></a>
+  <nav id="acts" class="acts" aria-label="Các chặng của câu chuyện"></nav>
+  <button id="theme" class="theme" type="button" aria-pressed="false" title="Đổi nền sáng / tối"><span class="ico" aria-hidden="true"></span><span class="lbl">Nền sáng</span></button>
+  <div id="progress" class="progress" aria-hidden="true"><i></i></div>
+</header>
+
+<main class="screen">
+  <p id="ask" class="ask" hidden></p>
+  <h1 id="title" class="title"></h1>
+  <div id="controls" class="controls"></div>
+  <div id="stage" class="stage"></div>
+  <p id="caption" class="caption"></p>
+  <details id="detail" class="detail" hidden><summary>Chi tiết</summary><p id="detail-body"></p></details>
+</main>
+
+<footer class="bottom">
+  <button id="prev" class="btn" type="button">← Lại</button>
+  <span class="tech-gap" aria-hidden="true"></span>
+  <button id="next" class="btn primary" type="button">Tiếp →</button>
+</footer>
+<p id="live" class="sr" aria-live="polite"></p>
+<script type="module" src="/portal/story/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+Trích nguyên văn phần A của yêu cầu trực tiếp người nghiên cứu trong lượt này:
+
+PHẦN A — GHI NHẬN QUYẾT ĐỊNH CUỐI CỦA NGƯỜI NGHIÊN CỨU
+
+Người nghiên cứu đã xem xét giải trình và xác nhận:
+
+* C01: Giữ quyết định xác nhận nguyên tắc phạm vi nghiên cứu tổng hợp tham chiếu TSN ARR.
+* C02, C04, C07, C08: Chấp nhận có điều kiện theo đúng giải trình tại C02_C04_C07_C08_RATIONALE_ADDENDUM.md.
+* C03, C05, C06, C09, C10, C11: Giữ nguyên các chấp nhận có điều kiện trước đó.
+* C12: Chỉ cho phép sử dụng kết quả DRAFT để trao đổi GVHD; chưa cho phép phát hành kết luận nghiên cứu chính thức.
+
+Hãy ghi nhận chính xác các quyết định này trong một tài liệu mới, có liên kết tới bằng chứng và điều kiện của từng mục.
+
+Không tự tạo chữ ký, ngày ký hoặc phê duyệt GVHD.
+
+Giữ toàn bộ tài liệu nghiệm thu cũ để truy vết. Không viết lại lịch sử.

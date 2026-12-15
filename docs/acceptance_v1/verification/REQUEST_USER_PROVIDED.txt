@@ -1,0 +1,195 @@
+# NHIỆM VỤ: NGHIỆM THU NGHIÊN CỨU TSN_SIM HAI CẤP
+
+Tiếp tục dự án TSN_SIM đã hoàn thành gói báo cáo v1.0 và đạt 233/233 bài kiểm thử.
+
+Đề tài: **"Điều tiết luồng không lưu bằng E-MIT khi năng lực phân khu suy giảm".**
+
+Nguồn phương pháp chính: Huang et al. (2019), *Generalized Method of Modeling Minute-in-Trail Strategy for Air Traffic Flow Management*.
+
+## I. Quyết định đã được người nghiên cứu xác nhận
+
+Người nghiên cứu đã đồng ý với C01 về phạm vi:
+
+**Nghiên cứu, mô phỏng và đánh giá thuật toán E-MIT trên mô hình phân khu tổng hợp có tham chiếu TSN ARR; không xây dựng mô hình tái hiện chính xác hoạt động khai thác thực tế tại Tân Sơn Nhất.**
+
+Hãy ghi nhận đây là xác nhận nguyên tắc do người nghiên cứu cung cấp trong yêu cầu này. Không tự tạo chữ ký, ngày phê duyệt chính thức hoặc khẳng định GVHD đã chấp thuận.
+
+Các mục C02–C12 chưa được người nghiên cứu phê duyệt riêng bằng văn bản.
+
+## II. Đọc hồ sơ trước khi thực hiện
+
+Đọc đầy đủ:
+
+- `RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md`
+- `docs/SUPERVISOR_REPORT_V1_DRAFT.md`
+- `docs/REPORT_PACKAGE_V1_INDEX.md`
+- `docs/SCIENTIFIC_REVIEW_REPORT.md`
+- `docs/SCIENTIFIC_RESEARCH_ACCEPTANCE_PENDING.md`
+- `docs/E1_E2_AUDIT_REPORT.md`
+- `docs/E2_RESEARCH_REPORT.md`
+- `docs/HUANG_STEP02_DISCREPANCIES.md`
+- `references/Huang_et_al_2019.pdf`
+
+Đối chiếu thêm các contract JSON hiện hành, nguồn CSV/JSON, bảng B01–B10 và hình F01–F09.
+
+Không lấy cấu hình V1 chi phí cũ thay cho E1 balanced V2 hiện hành.
+
+---
+
+# GIAI ĐOẠN A — NGHIỆM THU CẤP 1
+
+## 1. Rà soát C01–C11
+
+Kiểm tra từng quyết định trong hợp đồng nghiên cứu.
+
+Với mỗi mục C01–C11, cần ghi:
+
+1. Nội dung và ý nghĩa khoa học.
+2. Căn cứ trong paper Huang (nếu có).
+3. Phần nào là giả định hoặc chuyển thể TSN.
+4. Bằng chứng từ mã nguồn, dữ liệu và kiểm thử.
+5. Những giới hạn hoặc rủi ro còn tồn tại.
+6. Đề xuất: ACCEPT / ACCEPT_WITH_CONDITIONS / REVISE / REJECT.
+7. Điều kiện phải đáp ứng trước khi công bố kết luận.
+8. Trạng thái phê duyệt thực tế của người nghiên cứu.
+
+C01 được ghi nhận đã thống nhất phạm vi về nguyên tắc.
+
+C02–C11 phải được đánh giá độc lập, không tự đánh dấu APPROVED dựa vào kết quả kiểm thử hoặc đề xuất của AI.
+
+## 2. Nội dung bắt buộc kiểm tra
+
+Đặc biệt rà soát:
+
+- Nguồn và căn cứ xây dựng năm nhóm luồng G1–G5.
+- Cách chọn năng lực sector bình thường 23 và suy giảm 12.
+- Lịch yêu cầu tổng hợp của E1/E2.
+- Phân bổ 128 A320 và 16 ATR72 theo nhóm, kỳ và flight ID.
+- Giả định 150/30 hành khách cùng hệ số chi phí.
+- Ánh xạ proxy kinh tế A320→M, ATR72→L.
+- Cost_ctl của fixed113/fixed112 và Cost_all 144 chuyến.
+- Sự khác biệt với F_ctl động của Huang.
+- Pha 1, DP, quy tắc tie và miền tối ưu restricted.
+- Rate-based, Need-based* và Need literal diagnostic.
+- Quy tắc Hamilton, rounding và xử lý tie.
+- Trọng số alpha=beta=1 và sự khác đơn vị giữa Cost và L.
+- Hai định nghĩa hồi phục.
+- Hiện tượng G4/G5 quota0 và max delay 134/88 phút.
+- Giới hạn khả năng khái quát và tối ưu toàn cục.
+
+Không tự thêm điều kiện mới vào thuật toán để làm kết quả đẹp hơn.
+
+## 3. Đầu ra cấp 1
+
+Tạo thư mục mới `docs/acceptance_v1/`.
+
+Xuất:
+
+- `LEVEL1_RESEARCH_ACCEPTANCE_REVIEW.md`
+- `C01_C11_DECISION_MATRIX.md`
+- `RESEARCH_ASSUMPTIONS_AND_LIMITATIONS.md`
+- `RESEARCHER_SIGNOFF_SHEET.md`
+
+Tạo bản hợp đồng đề xuất nghiệm thu mới, giữ nguyên bản DRAFT ban đầu.
+
+Phân biệt rõ:
+- Đã được người nghiên cứu xác nhận.
+- Chỉ là đề xuất của Codex.
+- Còn chờ phê duyệt.
+- Không đủ bằng chứng để chấp nhận.
+
+---
+
+# GIAI ĐOẠN B — NGHIỆM THU CẤP 2
+
+Thực hiện sau khi hoàn tất kiểm toán cấp 1, trong cùng phiên làm việc.
+
+## 1. Kiểm tra điều kiện phát hành C12
+
+Đối chiếu từng kết luận dự kiến với:
+
+- Dữ liệu mô phỏng E1/E2 đã đóng băng.
+- Kết quả ba phương pháp chính.
+- Các chỉ số Cost_ctl, Cost_all, TD, AF, L và J.
+- Sử dụng quota, backlog và hai định nghĩa hồi phục.
+- Phân tích độ nhạy beta và cơ cấu chi phí.
+- Những sai khác với paper Huang.
+- Những điều kiện C01–C11 chưa được phê duyệt.
+
+Phân loại kết luận thành:
+
+- SUPPORTED_WITHIN_SYNTHETIC_BENCHMARK
+- SUPPORTED_WITH_EXPLICIT_LIMITATIONS
+- INSUFFICIENT_EVIDENCE
+- NOT_PERMITTED_TO_CLAIM
+
+Không tự tuyên bố E-MIT tối ưu toàn cục, công bằng hơn trong thực tế hoặc có thể triển khai khai thác TSN.
+
+## 2. Kiểm tra hồ sơ báo cáo GVHD
+
+Rà soát bản thảo tiếng Việt và toàn bộ bảng/hình.
+
+Đảm bảo:
+
+- Công thức và ký hiệu nhất quán.
+- Mỗi kết quả có nguồn truy vết.
+- Bảng so sánh sử dụng đúng E1 balanced V2 và E2 frozen.
+- Không so J giữa các scenario, bộ giá hoặc beta khác nhau như cùng một thang điểm.
+- Need-based* luôn được gọi là chuyển thể TSN.
+- Không che việc Rate và Need* trùng lịch trong E1.
+- Không che quota0, max delay, slot trống hoặc giới hạn của phương pháp.
+- Không đồng nhất MIT của Eq.(5) với slot spacing của Eq.(8).
+- Không biến dữ liệu tổng hợp thành dữ liệu khai thác thực tế.
+
+Bổ sung vào phần câu hỏi GVHD hai nội dung:
+1. Mô hình có áp dụng được khi năng lực suy giảm vì nguyên nhân khác thời tiết không?
+2. Quy trình sử dụng mô hình trong một tình huống điều tiết giả định gồm những bước nào?
+
+Phân biệt quy trình nghiên cứu/mô phỏng với quy trình điều hành khai thác thực tế.
+
+## 3. Đầu ra cấp 2
+
+Tạo:
+
+- `LEVEL2_REPORT_RELEASE_REVIEW.md`
+- `CLAIMS_AND_EVIDENCE_MATRIX.md`
+- `SUPERVISOR_RELEASE_CANDIDATE.md`
+- `FINAL_ACCEPTANCE_SUMMARY_V1.md`
+
+Bản `SUPERVISOR_RELEASE_CANDIDATE.md` phải là tài liệu tiếng Việt có thể dùng để trao đổi với GVHD, nhưng vẫn giữ giới hạn nghiên cứu và nhãn trạng thái phù hợp.
+
+Nếu C02–C11 hoặc C12 chưa được người nghiên cứu ký duyệt, trạng thái cấp 2 tối đa chỉ được là `READY_FOR_RESEARCHER_SIGNOFF`, không phải `APPROVED` hoặc `FINAL_RESEARCH_CONCLUSIONS`.
+
+---
+
+# III. KIỂM CHỨNG KỸ THUẬT
+
+Trước và sau nhiệm vụ:
+
+1. Lập manifest SHA256 cho các tệp hiện tại.
+2. Không thay đổi S06.
+3. Không sửa E1/E2, scheduler, thuật toán E-MIT hoặc đối chứng.
+4. Không thay đổi cohort hoặc cấu hình chi phí.
+5. Không chạy tối ưu mới để chọn kết quả thuận lợi hơn.
+6. Chạy lại validator và toàn bộ kiểm thử hiện có.
+7. Kiểm tra tính nhất quán của các bảng/hình từ nguồn đóng băng.
+8. Ghi rõ mọi khác biệt hoặc lỗi phát hiện; không âm thầm chỉnh sửa các nguồn đã khóa.
+
+Chỉ tạo tài liệu nghiệm thu mới ở thư mục riêng. Nếu cần sửa dữ liệu hoặc thuật toán, dừng thay đổi đó và đưa vào danh sách vấn đề cần người nghiên cứu quyết định.
+
+# IV. BÁO CÁO CUỐI
+
+Trả lời bằng tiếng Việt với cấu trúc:
+
+1. Kết quả kiểm tra cấp 1.
+2. Bảng trạng thái từng C01–C12.
+3. Kết quả kiểm tra cấp 2.
+4. Các kết luận có đủ bằng chứng.
+5. Những kết luận chưa được phép công bố.
+6. Kết quả kiểm thử và bảo toàn SHA256.
+7. Danh sách tài liệu vừa tạo.
+8. Các quyết định cuối cùng cần người nghiên cứu/GVHD xác nhận.
+
+**Mục tiêu:** Hoàn thiện toàn bộ công việc kỹ thuật và hồ sơ của cả hai cấp trong một lần, để người nghiên cứu chỉ còn rà soát, xác nhận các quyết định còn mở và thực hiện phê duyệt cuối cùng.
+
+Không tự ký duyệt hoặc đổi nhãn `EXPLORATORY_NOT_FINAL` thành kết quả nghiên cứu chính thức.

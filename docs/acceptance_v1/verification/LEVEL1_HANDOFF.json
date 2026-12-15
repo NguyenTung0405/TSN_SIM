@@ -1,0 +1,30 @@
+{
+  "C01": "RESEARCHER_CONFIRMED_IN_PRINCIPLE",
+  "C02_C12": "PENDING_RESEARCHER_REVIEW",
+  "REVISE_items": [
+    "C02",
+    "C04",
+    "C07",
+    "C08"
+  ],
+  "formal_approval_date": null,
+  "independent_gate_review": "PASS:88 dimensions, units/pointers/notation corrected, no material scientific coverage gap",
+  "level1_files_sha256": {
+    "C01_C11_DECISION_MATRIX.md": "1cb742e3a39573f38d5b258ca42dabc78d4bedf3897e22fd6fb95f94c6ed9351",
+    "LEVEL1_RESEARCH_ACCEPTANCE_REVIEW.md": "35ff245f5a902c4cca4b83250f7ceaf4e34ebf30d26b537492dcd82db5f96367",
+    "RESEARCHER_SIGNOFF_SHEET.md": "1af921e38a57285ab770e40581cfc0b02988c6126451e5ae86f25ac10bb64a80",
+    "RESEARCH_ASSUMPTIONS_AND_LIMITATIONS.md": "fcbb7722855b194d537359036ee5cf2263e48f681ce2b203a750bbf4630b4663",
+    "RESEARCH_CONTRACT_V1_ACCEPTANCE_PROPOSAL.md": "add6e1ee1e7af81bd63d51ce11f0d24f776b0e791c6088ac04caa73bf2e62aa7"
+  },
+  "next_stage": "Level2 may now prepare claims/release review in same session; no research approval implied.",
+  "protected_files_unchanged": 305,
+  "recommendation_counts": {
+    "ACCEPT_WITH_CONDITIONS": 7,
+    "REVISE": 4
+  },
+  "research_status": "EXPLORATORY_NOT_FINAL",
+  "researcher_approval_granted_by_review": false,
+  "researcher_signature": null,
+  "stage": "LEVEL1_REVIEW_COMPLETE_PENDING_RESEARCHER_DECISIONS",
+  "supervisor_approval": null
+}

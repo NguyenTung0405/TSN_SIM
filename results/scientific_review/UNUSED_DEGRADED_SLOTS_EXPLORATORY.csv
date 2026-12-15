@@ -1,0 +1,5 @@
+scenario,method,group_id,period_id,quota,slot_index,slot_min_exact,slot_min,ready_before,used,assigned_flight_id,assigned_request_min,assigned_delay_min,next_flight_id_before,next_request_min_before,idle_reason,research_status
+E2,RATE_HUANG_INTEGERIZED,G5,2,2,0,120,120.0,0,False,,,,E2F047,152.0,NEXT_REQUEST_AFTER_SLOT,EXPLORATORY_NOT_FINAL
+E2,RATE_HUANG_INTEGERIZED,G5,2,2,1,150,150.0,0,False,,,,E2F047,152.0,NEXT_REQUEST_AFTER_SLOT,EXPLORATORY_NOT_FINAL
+E2,RATE_HUANG_INTEGERIZED,G5,3,2,1,210,210.0,0,False,,,,E2F065,212.0,NEXT_REQUEST_AFTER_SLOT,EXPLORATORY_NOT_FINAL
+E2,NEED_SECTOR_SHARE_TSN_STAR,G5,2,1,0,120,120.0,0,False,,,,E2F047,152.0,NEXT_REQUEST_AFTER_SLOT,EXPLORATORY_NOT_FINAL

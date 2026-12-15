@@ -1,0 +1,384 @@
+{
+  "E1_Rate_NeedStar_group_periods_and_schedule_identical": true,
+  "additional_raw_schedule_checks": 6666,
+  "additional_raw_schedule_failures": 0,
+  "arithmetic_scope": "Backlog conservation; n<=q<=K; q-n; exact Eq8 spacing; scope-matched group means; q0 denominator null; group disparity and weighted sector mean; same-beta J; count-weighted utilization. This is not an independent scheduler/optimizer/recovery rerun.",
+  "audit_status": "PASS_WITH_DISCLOSED_PROSE_CLARIFICATIONS",
+  "checker_sha256": "a88638d5ab24d32e64edf0afabd45f8f14bc987021200b21998745909551d045",
+  "data_dictionary_matches_frozen_metadata": true,
+  "figure_count": 9,
+  "figures": [
+    {
+      "figure_id": "F01_COST_TD_COMPARISON",
+      "manual_visual_review": "PASS: inspected this existing PNG with view_image on 2026-10-27; title, axes, legends, warnings, scopes and provenance legible; no observed clipping or numerical contradiction",
+      "numeric_plotted_values": 18,
+      "png_dimensions": [
+        2400,
+        1800
+      ],
+      "png_sha256": "f4700e2a97673687cd1bec976060f625b188ef42076e720aca87a815a1c94e59",
+      "source_values_metadata_labels_units_match": true,
+      "svg_sha256": "64e5861e9d12b18e7dd08769740f85e88e9b04c18135cb51add7d3bb6a0c87a6"
+    },
+    {
+      "figure_id": "F02_E1_EMIT_GROUP_DYNAMICS",
+      "manual_visual_review": "PASS: inspected this existing PNG with view_image on 2026-10-27; title, axes, legends, warnings, scopes and provenance legible; no observed clipping or numerical contradiction",
+      "numeric_plotted_values": 180,
+      "png_dimensions": [
+        2400,
+        1800
+      ],
+      "png_sha256": "52b8b38b88d26e5b22748fb69934bbe28105b3c29e2382661e3f71674dbb2f4c",
+      "source_values_metadata_labels_units_match": true,
+      "svg_sha256": "055a519b90233ac63571ac543da3984c2f78bdcefe4bf60b194796f1904e877d"
+    },
+    {
+      "figure_id": "F03_E1_RATE_GROUP_DYNAMICS",
+      "manual_visual_review": "PASS: inspected this existing PNG with view_image on 2026-10-27; title, axes, legends, warnings, scopes and provenance legible; no observed clipping or numerical contradiction",
+      "numeric_plotted_values": 180,
+      "png_dimensions": [
+        2400,
+        1800
+      ],
+      "png_sha256": "8fdeb420bf2deae22e44c8d1104ad484382d629b2d9feaba444f6e5b5aec86e7",
+      "source_values_metadata_labels_units_match": true,
+      "svg_sha256": "f58081b3a4087ceed2bfc597b15c9a2d331005d98b821d6b52a0709311c8c159"
+    },
+    {
+      "figure_id": "F04_E1_NEEDSTAR_GROUP_DYNAMICS",
+      "manual_visual_review": "PASS: inspected this existing PNG with view_image on 2026-10-27; title, axes, legends, warnings, scopes and provenance legible; no observed clipping or numerical contradiction",
+      "numeric_plotted_values": 180,
+      "png_dimensions": [
+        2400,
+        1800
+      ],
+      "png_sha256": "64fd923e9a124eb6b4e913d5fb9b01fe8be7e18f88a7672062e076b877da46bb",
+      "source_values_metadata_labels_units_match": true,
+      "svg_sha256": "e61ddbf3ba443ef0a9214b86655cef97c8b86eaaed69652c061cad7f77379e4c"
+    },
+    {
+      "figure_id": "F05_E2_EMIT_GROUP_DYNAMICS",
+      "manual_visual_review": "PASS: inspected this existing PNG with view_image on 2026-10-27; title, axes, legends, warnings, scopes and provenance legible; no observed clipping or numerical contradiction",
+      "numeric_plotted_values": 180,
+      "png_dimensions": [
+        2400,
+        1800
+      ],
+      "png_sha256": "06cdbbe9ff4c5f0f8d43c39d9ec745a70e28b93c3832a1b6eb6a25751462c764",
+      "source_values_metadata_labels_units_match": true,
+      "svg_sha256": "bd5ecc76bb9fba832dbf975c313c6dbb7de06c4af3ee2503b80ef71b9e24541a"
+    },
+    {
+      "figure_id": "F06_E2_RATE_GROUP_DYNAMICS",
+      "manual_visual_review": "PASS: inspected this existing PNG with view_image on 2026-10-27; title, axes, legends, warnings, scopes and provenance legible; no observed clipping or numerical contradiction",
+      "numeric_plotted_values": 180,
+      "png_dimensions": [
+        2400,
+        1800
+      ],
+      "png_sha256": "3cbb18633501488d1e027ed3abe57a2d55afe21c9a3763b830654c3b1320f3d7",
+      "source_values_metadata_labels_units_match": true,
+      "svg_sha256": "429cdf55b628dbe3e11e26d3db39df7b20e73d0e7b212af3b2cda07e8ab2ad45"
+    },
+    {
+      "figure_id": "F07_E2_NEEDSTAR_GROUP_DYNAMICS",
+      "manual_visual_review": "PASS: inspected this existing PNG with view_image on 2026-10-27; title, axes, legends, warnings, scopes and provenance legible; no observed clipping or numerical contradiction",
+      "numeric_plotted_values": 180,
+      "png_dimensions": [
+        2400,
+        1800
+      ],
+      "png_sha256": "fdfc496e24948e0ca7c9b4341aac15fa7889b28bec344795eea20f9dcc566bf8",
+      "source_values_metadata_labels_units_match": true,
+      "svg_sha256": "6dac6609f5dfb678ef329b0b707dc14b36a4105715a84401e0dda82ad0b5d1ca"
+    },
+    {
+      "figure_id": "F08_COST_L_BETA_POINTS",
+      "manual_visual_review": "PASS: inspected this existing PNG with view_image on 2026-10-27; title, axes, legends, warnings, scopes and provenance legible; no observed clipping or numerical contradiction",
+      "numeric_plotted_values": 48,
+      "png_dimensions": [
+        2400,
+        1800
+      ],
+      "png_sha256": "e1a96ffbfb8f0892a887a31b9eec00ada9c6fab8e53e7acc4f50b73b9d393d68",
+      "source_values_metadata_labels_units_match": true,
+      "svg_sha256": "b4078fc6931ddf1f2ad932fdfbfa4c877814b418fbc82db1ab5fe3a8f43cf378"
+    },
+    {
+      "figure_id": "F09_BETA_RESPONSE",
+      "manual_visual_review": "PASS: inspected this existing PNG with view_image on 2026-10-27; title, axes, legends, warnings, scopes and provenance legible; no observed clipping or numerical contradiction",
+      "numeric_plotted_values": 72,
+      "png_dimensions": [
+        2400,
+        1800
+      ],
+      "png_sha256": "5cae94b8b868342a1318c0723df2ed5c3593e7d291cec8437c125a9f8fe273a7",
+      "source_values_metadata_labels_units_match": true,
+      "svg_sha256": "2357c01f78c90cfdf1a9aa83a49bce09272e5ea7ea83e17bbc9de95943fe4754"
+    }
+  ],
+  "frozen_report_matches_in_memory_constructor": true,
+  "independent_arithmetic_checks": 1356,
+  "independent_arithmetic_failures": 0,
+  "manual_visual_review_count": 9,
+  "max_delay_witnesses": [
+    {
+      "source_file": "results/scientific_review/SCIENTIFIC_RESULTS_EXPLORATORY.json",
+      "source_pointer": "/primary/4/schedule_flights/32",
+      "values": {
+        "Cost_all_flight": 23262.4,
+        "Cost_ctl_flight": 23262.4,
+        "delay_min": 134.0,
+        "flight_id": "E2F033",
+        "group_id": "G4",
+        "in_Cost_ctl": true,
+        "requested_min": 106.0,
+        "scheduled_min": 240.0,
+        "status": "SCHEDULED"
+      }
+    },
+    {
+      "source_file": "results/scientific_review/SCIENTIFIC_RESULTS_EXPLORATORY.json",
+      "source_pointer": "/primary/4/schedule_flights/46",
+      "values": {
+        "Cost_all_flight": 15276.8,
+        "Cost_ctl_flight": 15276.8,
+        "delay_min": 88.0,
+        "flight_id": "E2F047",
+        "group_id": "G5",
+        "in_Cost_ctl": true,
+        "requested_min": 152.0,
+        "scheduled_min": 240.0,
+        "status": "SCHEDULED"
+      }
+    }
+  ],
+  "new_optimization_run": false,
+  "new_simulation_run": false,
+  "plotted_numeric_values_checked": 1218,
+  "raw_schedule_scope": "Six existing frozen schedules: 144 IDs each; original requested times/groups; exact hourly aircraft-plus-passenger cost /60 via Fraction; fixed113/112 ID membership; delay/TD/AF/Cost; group-period admission/backlog counts; recovery-inclusive L. No slots/schedules/plans generated.",
+  "reported_prose_issues": [
+    {
+      "action": "Clarify in new release-candidate prose; preserve old bytes.",
+      "finding": "Reporting-round checks are referred to B09, but B09 explicitly contains only historical SCIENTIFIC_REVIEW values 223 tests/185 protected/14 data/8 figure files. Reporting-round evidence is FINAL_REPORT_PACKAGE_VERIFICATION.json (233/243/12/18).",
+      "id": "P01",
+      "severity": "minor_cross_reference",
+      "source": "docs/SUPERVISOR_REPORT_V1_DRAFT.md:147"
+    },
+    {
+      "action": "Name all three metrics in new release-candidate caption.",
+      "finding": "F01 prose names Cost_ctl and TD_all; actual F01 also plots Cost_all.",
+      "id": "P02",
+      "severity": "minor_incomplete_description",
+      "source": "docs/SUPERVISOR_REPORT_V1_DRAFT.md:164"
+    },
+    {
+      "action": "Name Cost_ctl, L and J; retain same-beta/same-scenario comparison rule.",
+      "finding": "F09 prose names Cost_ctl and L; actual F09 also plots J.",
+      "id": "P03",
+      "severity": "minor_incomplete_description",
+      "source": "docs/SUPERVISOR_REPORT_V1_DRAFT.md:242"
+    },
+    {
+      "action": "Record current status in new acceptance docs; do not rewrite frozen historical status.",
+      "finding": "Frozen drafts recorded all C01-C12 pending at their snapshot. Current user instruction grants only C01 in principle; C02-C12 remain pending and no signature/date/GVHD approval is inferred.",
+      "id": "P04",
+      "severity": "historical_status_precedence",
+      "source": "docs/REPORT_PACKAGE_V1_INDEX.md:12; docs/SUPERVISOR_REPORT_V1_DRAFT.md:7; RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md:13"
+    }
+  ],
+  "reproduce": "python -B docs/acceptance_v1/verification/check_artifact_consistency.py",
+  "research_approval_granted_by_this_audit": false,
+  "research_status": "EXPLORATORY_NOT_FINAL",
+  "scope": "All frozen B01-B10, F01-F09; in-memory reporting construction only; no research/report/figure regeneration",
+  "source_count": 43,
+  "source_hashes": {
+    "results/e1_e2_audit/AUDIT_RESULTS_EXPLORATORY.json": "087f3e5869328b54848ad338982ae08faab5199da517e0f9e8e8178be194d905",
+    "results/scientific_review/SCIENTIFIC_RESULTS_EXPLORATORY.json": "54f52961cdb319dba6562eef133e20ff906bf5f863b1cecd94a15aab0aacb60b",
+    "results/scientific_review/verification/FINAL_SCIENTIFIC_VERIFICATION.json": "34e65f2170ddfde833f9533d87e21ef46f34389c9220b522f90625653076563d"
+  },
+  "table_count": 10,
+  "table_rows": 533,
+  "tables": [
+    {
+      "all_data_fields_have_units": true,
+      "csv_exact_values_match": true,
+      "exploratory_label_every_row": true,
+      "name": "COMPARISON",
+      "row_count": 6,
+      "source_sha256_and_pointer_resolve": true,
+      "table_id": "B01"
+    },
+    {
+      "all_data_fields_have_units": true,
+      "csv_exact_values_match": true,
+      "exploratory_label_every_row": true,
+      "name": "GROUP_PERIODS",
+      "row_count": 360,
+      "source_sha256_and_pointer_resolve": true,
+      "table_id": "B02"
+    },
+    {
+      "all_data_fields_have_units": true,
+      "csv_exact_values_match": true,
+      "exploratory_label_every_row": true,
+      "name": "FAIRNESS_GROUPS",
+      "row_count": 30,
+      "source_sha256_and_pointer_resolve": true,
+      "table_id": "B03"
+    },
+    {
+      "all_data_fields_have_units": true,
+      "csv_exact_values_match": true,
+      "exploratory_label_every_row": true,
+      "name": "FAIRNESS_SUMMARY",
+      "row_count": 6,
+      "source_sha256_and_pointer_resolve": true,
+      "table_id": "B04"
+    },
+    {
+      "all_data_fields_have_units": true,
+      "csv_exact_values_match": true,
+      "exploratory_label_every_row": true,
+      "name": "RECOVERY_SECTOR",
+      "row_count": 6,
+      "source_sha256_and_pointer_resolve": true,
+      "table_id": "B05"
+    },
+    {
+      "all_data_fields_have_units": true,
+      "csv_exact_values_match": true,
+      "exploratory_label_every_row": true,
+      "name": "RECOVERY_GROUP",
+      "row_count": 30,
+      "source_sha256_and_pointer_resolve": true,
+      "table_id": "B06"
+    },
+    {
+      "all_data_fields_have_units": true,
+      "csv_exact_values_match": true,
+      "exploratory_label_every_row": true,
+      "name": "BETA_COST_L",
+      "row_count": 24,
+      "source_sha256_and_pointer_resolve": true,
+      "table_id": "B07"
+    },
+    {
+      "all_data_fields_have_units": true,
+      "csv_exact_values_match": true,
+      "exploratory_label_every_row": true,
+      "name": "UTILIZATION",
+      "row_count": 18,
+      "source_sha256_and_pointer_resolve": true,
+      "table_id": "B08"
+    },
+    {
+      "all_data_fields_have_units": true,
+      "csv_exact_values_match": true,
+      "exploratory_label_every_row": true,
+      "name": "VERIFICATION_SUMMARY",
+      "row_count": 10,
+      "source_sha256_and_pointer_resolve": true,
+      "table_id": "B09"
+    },
+    {
+      "all_data_fields_have_units": true,
+      "csv_exact_values_match": true,
+      "exploratory_label_every_row": true,
+      "name": "SOURCE_CATALOG",
+      "row_count": 43,
+      "source_sha256_and_pointer_resolve": true,
+      "table_id": "B10"
+    }
+  ],
+  "unused_degraded_slot_witnesses": [
+    {
+      "source_file": "results/scientific_review/SCIENTIFIC_RESULTS_EXPLORATORY.json",
+      "source_pointer": "/slot_traces/1312",
+      "values": {
+        "assigned_delay_min": null,
+        "assigned_flight_id": null,
+        "assigned_request_min": null,
+        "group_id": "G5",
+        "idle_reason": "NEXT_REQUEST_AFTER_SLOT",
+        "method": "RATE_HUANG_INTEGERIZED",
+        "next_flight_id_before": "E2F047",
+        "next_request_min_before": 152.0,
+        "period_id": 2,
+        "quota": 2,
+        "ready_before": 0,
+        "scenario": "E2",
+        "slot_index": 0,
+        "slot_min": 120.0,
+        "slot_min_exact": "120",
+        "used": false
+      }
+    },
+    {
+      "source_file": "results/scientific_review/SCIENTIFIC_RESULTS_EXPLORATORY.json",
+      "source_pointer": "/slot_traces/1313",
+      "values": {
+        "assigned_delay_min": null,
+        "assigned_flight_id": null,
+        "assigned_request_min": null,
+        "group_id": "G5",
+        "idle_reason": "NEXT_REQUEST_AFTER_SLOT",
+        "method": "RATE_HUANG_INTEGERIZED",
+        "next_flight_id_before": "E2F047",
+        "next_request_min_before": 152.0,
+        "period_id": 2,
+        "quota": 2,
+        "ready_before": 0,
+        "scenario": "E2",
+        "slot_index": 1,
+        "slot_min": 150.0,
+        "slot_min_exact": "150",
+        "used": false
+      }
+    },
+    {
+      "source_file": "results/scientific_review/SCIENTIFIC_RESULTS_EXPLORATORY.json",
+      "source_pointer": "/slot_traces/1325",
+      "values": {
+        "assigned_delay_min": null,
+        "assigned_flight_id": null,
+        "assigned_request_min": null,
+        "group_id": "G5",
+        "idle_reason": "NEXT_REQUEST_AFTER_SLOT",
+        "method": "RATE_HUANG_INTEGERIZED",
+        "next_flight_id_before": "E2F065",
+        "next_request_min_before": 212.0,
+        "period_id": 3,
+        "quota": 2,
+        "ready_before": 0,
+        "scenario": "E2",
+        "slot_index": 1,
+        "slot_min": 210.0,
+        "slot_min_exact": "210",
+        "used": false
+      }
+    },
+    {
+      "source_file": "results/scientific_review/SCIENTIFIC_RESULTS_EXPLORATORY.json",
+      "source_pointer": "/slot_traces/1567",
+      "values": {
+        "assigned_delay_min": null,
+        "assigned_flight_id": null,
+        "assigned_request_min": null,
+        "group_id": "G5",
+        "idle_reason": "NEXT_REQUEST_AFTER_SLOT",
+        "method": "NEED_SECTOR_SHARE_TSN_STAR",
+        "next_flight_id_before": "E2F047",
+        "next_request_min_before": 152.0,
+        "period_id": 2,
+        "quota": 1,
+        "ready_before": 0,
+        "scenario": "E2",
+        "slot_index": 0,
+        "slot_min": 120.0,
+        "slot_min_exact": "120",
+        "used": false
+      }
+    }
+  ]
+}

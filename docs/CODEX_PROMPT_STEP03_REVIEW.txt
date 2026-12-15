@@ -1,0 +1,13 @@
+Bạn đang làm việc với TSN_SIM độc lập; tuyệt đối không sửa, import hay sao chép mã nguồn S06.
+
+Mục tiêu: rà soát bản cập nhật R2/R3 cân đối và 3 biến thể đối chứng Bước 3 ở trạng thái THỬ NGHIỆM (chưa công bố kết quả nghiên cứu).
+
+1. Đọc toàn bộ docs/STEP03_METHOD_DECISIONS.md, README_STEP03_FIRST.md, config/research_contract_v2_BALANCED_REVIEW.json và references/Huang_et_al_2019.pdf (đặc biệt Mục 6.2 trang in số 9; công thức 5, 8, 9-12 và thuật toán ba pha).
+2. Kiểm tra tệp chi phí V2 có 128 A320 / 16 ATR72, ATR72 theo G1..G5=4/3/3/3/3 và đúng 2 ATR72 mỗi kỳ 0..7. Kiểm tra tất cả 144 ID, a_f, group thuộc dữ liệu gốc giữ nguyên. ATR72 L là economic proxy, KHÔNG phải wake Light.
+3. Kiểm tra cohort fixed113 bất biến; Cost_ctl dùng tối ưu và Cost_all báo bổ sung; toàn bộ phương án dùng chung E1 requests, năng lực, scheduler và quy tắc censor.
+4. Chạy validator, toàn bộ unit tests và python -B -m tsn_sim.research_step03 --root .; kiểm tra hai lần chạy tái lập byte-identical.
+5. Kiểm toán nghiêm ngặt 3 baseline: Rate-based lambda*K_i integerized, Need-based* beta*Cw (TSN ADAPTATION), Need paper literal beta*K_i + half-up (chỉ chẩn đoán). Đối chiếu trực tiếp trang 9 của paper; KHÔNG gộp hai Need hoặc tuyên bố Need-based* là công thức nguyên bản.
+6. Xem xét lý do Rate và Need-based* có cùng quota ở E1; đề xuất E2 nhu cầu lệch làm ca bổ sung, nhưng CHƯA tự ý thay dữ liệu E1 hoặc công bố kết quả chính thức.
+7. Báo cáo bằng tiếng Việt: PASS/FAIL, số liệu thăm dò, quota các kỳ suy giảm, các khác biệt paper-TSN, logic integerization, tính công bằng so sánh, vấn đề khoa học còn mở. Không tự tuyên bố thắng thế hay tối ưu toàn cục.
+
+Ràng buộc: Không sửa các tệp input khóa, không thay đổi S06, không triển khai GUI, quỹ đạo bay, CTOT thực tế. Không sửa bất kỳ công thức/heuristic đã thống nhất nếu chưa giải thích và được phê duyệt. Hãy ưu tiên kiểm tra và báo cáo lỗi hơn thêm tính năng.

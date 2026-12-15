@@ -1,0 +1,48 @@
+{
+  "PNG_dimensions": [
+    2400,
+    1560
+  ],
+  "all_four_visually_reviewed": true,
+  "figure_count": 4,
+  "figures": [
+    {
+      "png": "results/scientific_review/figures/01_reference_aggregate_proxy_cost_curves.png",
+      "png_sha256": "23a8023d7fd231ee494186703ab1aeb66afe83f15ef372cd4635d88a632a2f66",
+      "svg": "results/scientific_review/figures/01_reference_aggregate_proxy_cost_curves.svg",
+      "svg_sha256": "fe4a58429d55c6aef5645485f11291ba18a1a05bec959d4521922d7b8264f7f2"
+    },
+    {
+      "png": "results/scientific_review/figures/02_e2_g5_unused_slot_timeline.png",
+      "png_sha256": "c46a399b229929c52c233eddd54f2211ca586817909eaa91bec238e8a07d0470",
+      "svg": "results/scientific_review/figures/02_e2_g5_unused_slot_timeline.svg",
+      "svg_sha256": "fd0424472cfa8b66a0e212f26536e29d9dc38e70d62ea8e14e0add2c30d31e1c"
+    },
+    {
+      "png": "results/scientific_review/figures/03_phase1_totals_by_cost_case.png",
+      "png_sha256": "ecb6578aa22318c209322914f0c1b86a8db6c1c08e58db48ac3580b941a46e61",
+      "svg": "results/scientific_review/figures/03_phase1_totals_by_cost_case.svg",
+      "svg_sha256": "f75bf95a1abf308f95d7e8485002568f2280844dc85d0dc3b4974a4004040fee"
+    },
+    {
+      "png": "results/scientific_review/figures/04_all_flight_delay_by_cost_case.png",
+      "png_sha256": "adf79d28b839c87002bbc6b291283375894f192af766a57109a91cea6aee9692",
+      "svg": "results/scientific_review/figures/04_all_flight_delay_by_cost_case.svg",
+      "svg_sha256": "79f6fe6767c4db9b8e14f2f18430c8265c2b7855eca95c545aa17ce2d324a49c"
+    }
+  ],
+  "preservation_after": {
+    "all_preserved": true,
+    "protected_count": 185
+  },
+  "preservation_before": {
+    "all_preserved": true,
+    "protected_count": 185
+  },
+  "renderer": "ReportLab embedded-font SVG + PDFium PNG",
+  "research_status": "EXPLORATORY_NOT_FINAL",
+  "source": "results/scientific_review/SCIENTIFIC_RESULTS_EXPLORATORY.json",
+  "source_sha256": "54f52961cdb319dba6562eef133e20ff906bf5f863b1cecd94a15aab0aacb60b",
+  "status": "PASS",
+  "two_runs_byte_identical": true
+}

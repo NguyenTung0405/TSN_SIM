@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-MIT cho phân khu TSN - mô phỏng trực tiếp</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-notes="off">
+<header class="top" id="topbar">
+  <a class="brand" id="brand" href="/" aria-label="E-MIT, về câu chuyện"><span class="logo" aria-hidden="true">✈</span><b>E-MIT</b></a>
+  <nav class="acts" id="acts" aria-label="Các chặng của câu chuyện">
+    <a class="act done" href="/#act-0"><b>1</b><span>Bài toán</span></a>
+    <a class="act done" href="/#act-1"><b>2</b><span>Cách xử lý</span></a>
+    <a class="act done" href="/#act-2"><b>3</b><span>So sánh</span></a>
+    <a class="act done" href="/#act-3"><b>4</b><span>Chứng minh</span></a>
+    <a class="act done" href="/#act-4"><b>5</b><span>Tái lập</span></a>
+    <a class="act on" href="/#act-5" aria-current="step"><b>6</b><span>Tân Sơn Nhất</span></a>
+  </nav>
+  <div class="tools">
+    <button id="notes" class="theme" type="button" aria-pressed="false" title="Hiện hoặc ẩn các dòng giải thích"><span class="lbl">Chú thích: tắt</span></button>
+    <button id="theme" class="theme" type="button" aria-pressed="false" title="Đổi nền sáng / tối"><span class="ico" aria-hidden="true"></span><span class="lbl">Nền sáng</span></button>
+  </div>
+</header>
+<div class="page">
+
+  <header class="head">
+    <div>
+      <h1>Phân khu Tân Sơn Nhất khi năng lực giảm</h1>
+      <p class="sub synth">Kịch bản tổng hợp (144 chuyến, 5 nhóm luồng, 12 kỳ × 60 phút), không phải dữ liệu vận hành thực tế của Tân Sơn Nhất.</p>
+    </div>
+    <div class="status" aria-live="polite">
+      <span id="badge" class="badge busy">Đang tính…</span>
+      <span id="timing"></span>
+    </div>
+  </header>
+
+  <section class="controls" aria-label="Điều khiển kịch bản">
+    <div class="ctl" role="group" aria-label="Kịch bản nhu cầu">
+      <span class="lab">Nhu cầu</span>
+      <div class="seg" id="seg-scn">
+        <button type="button" data-v="E1" aria-pressed="true">E1 cân bằng</button>
+        <button type="button" data-v="E2" aria-pressed="false">E2 lệch</button>
+      </div>
+    </div>
+    <div class="ctl">
+      <label for="cap">Năng lực kỳ 3–4</label>
+      <input id="cap" type="range" min="4" max="22" step="1" value="12">
+      <span class="val" id="cap-val">12 lượt/kỳ</span>
+    </div>
+    <div class="ctl">
+      <label for="beta">Trọng số β</label>
+      <select id="beta">
+        <option value="1" selected>1 (mặc định)</option>
+        <option value="10">10</option>
+        <option value="100">100</option>
+        <option value="300">300</option>
+        <option value="1000">1000</option>
+      </select>
+    </div>
+    <button class="btn" id="recalc" type="button">Tính lại</button>
+  </section>
+
+  <div id="error" role="alert"></div>
+
+  <div class="grid">
+    <section class="card" id="c-problem">
+      <header class="split"><h2>Hai kỳ năng lực giảm, nhu cầu không đổi</h2>
+        <div class="ctl" role="group" aria-label="Phương án hiển thị trên radar"><span class="lab">Xem lịch của</span><div class="seg" id="seg-view"></div></div></header>
+      <p class="hint" id="problem-hint"></p>
+        <div class="stage">
+          <svg id="dial" class="dial" viewBox="0 0 640 640" role="img" aria-label="Mặt đồng hồ 12 kỳ và 5 cổng nhập sector"></svg>
+          <div class="counters" aria-live="off">
+            <div class="stat"><div class="k">Đang chờ vào phân khu</div><div class="v" id="s-wait">0</div><div class="s" id="s-wait-sub"></div></div>
+            <div class="stat"><div class="k">Đã vào phân khu</div><div class="v" id="s-in">0</div><div class="s" id="s-in-sub"></div></div>
+            <div class="stat"><div class="k">Hạn ngạch kỳ này</div><div class="v" id="s-quota">0</div><div class="s" id="s-quota-sub"></div></div>
+            <div class="stat"><div class="k">Chi phí điều tiết tích lũy</div><div class="v" id="s-cost">0</div><div class="s" id="s-cost-sub"></div></div>
+            <div class="legend-mini">
+              <span><i style="background:#5fd6e4"></i>tàu bay nối đuôi vào phân khu, cách nhau đúng khoảng giữa hai mốc tiếp nhận</span>
+              <span><i id="lg-wait" style="background:#f59e0b"></i>số chuyến đang chờ ở cổng tiếp nhận giả định của luồng</span>
+              <span><i style="background:var(--squeeze)"></i>kỳ năng lực giảm (mây dông, số cạnh luồng là hạn ngạch; đỏ = 0)</span>
+              <span class="plain">Hình minh hoạ, không phải bản đồ hay quỹ đạo thật.</span>
+            </div>
+          </div>
+        </div>
+        <div class="player">
+          <button class="btn ghost" id="play" type="button" aria-label="Chạy hoặc dừng mô phỏng">Chạy</button>
+          <button class="btn ghost" id="rewind" type="button">Về đầu</button>
+          <input id="time" type="range" min="0" max="720" step="0.5" value="150" aria-label="Thời điểm mô phỏng (phút)">
+          <span class="time" id="time-val"></span>
+          <span class="speedctl"><label class="hint" for="speed">Tốc độ</label>
+          <select id="speed"><option value="10">10 phút/s</option><option value="25" selected>25 phút/s</option><option value="60">60 phút/s</option></select></span>
+        </div>
+    </section>
+
+    <section class="card" id="c-tabs" aria-label="Kết quả và chi tiết">
+      <div class="tabbar" role="tablist" aria-label="Chọn nội dung">
+        <button type="button" role="tab" id="tab-benefit" aria-controls="p-benefit" aria-selected="true">Kết quả</button>
+        <button type="button" role="tab" id="tab-cost" aria-controls="p-cost" aria-selected="false" tabindex="-1">Chi phí</button>
+        <button type="button" role="tab" id="tab-board" aria-controls="p-board" aria-selected="false" tabindex="-1">Mốc</button>
+        <button type="button" role="tab" id="tab-solve" aria-controls="p-solve" aria-selected="false" tabindex="-1">Cách chia</button>
+        <button type="button" role="tab" id="tab-sens" aria-controls="p-sens" aria-selected="false" tabindex="-1">Độ nhạy</button>
+        <button type="button" role="tab" id="tab-paper" aria-controls="p-paper" aria-selected="false" tabindex="-1">Kiểm chứng</button>
+      </div>
+      <div class="panel" role="tabpanel" id="p-benefit" aria-labelledby="tab-benefit">
+        <div id="verdict" class="verdict" aria-live="polite"></div>
+        <p class="scope" id="scope-benefit"></p>
+        <div id="benefit-table"></div>
+      </div>
+      <div class="panel" role="tabpanel" id="p-cost" aria-labelledby="tab-cost" hidden>
+        <div class="chartbox" id="cumbox">
+          <h3>Chi phí điều tiết tích lũy</h3>
+          <p class="legend-keep">Vạch đứt: thời điểm đang xem · bấm vào biểu đồ để nhảy tới đó.</p>
+          <p class="hint">Nhóm đối chứng, so ba phương án với lịch tham chiếu (không suy giảm).</p>
+          <svg id="cum" class="chart" viewBox="0 0 560 250" role="img" aria-label="Chi phí điều tiết tích lũy theo thời gian của từng phương án"></svg>
+          <div class="legend" id="cum-legend"></div>
+        </div>
+      </div>
+      <div class="panel" role="tabpanel" id="p-board" aria-labelledby="tab-board" hidden>
+        <div class="board-wrap">
+          <h3>Bảng mốc tiếp nhận theo từng nhóm</h3>
+          <p class="legend-keep">Vạch đặc: có chuyến dùng · vạch rỗng: mốc hết hạn không ai dùng · bấm vào vạch để nhảy tới thời điểm đó.</p>
+          <p class="hint">Mỗi vạch là một mốc tiếp nhận do công thức Eq.(8) chia đều trong kỳ.</p>
+          <svg id="board" class="board" role="img" aria-label="Bảng mốc tiếp nhận theo nhóm và thời gian"></svg>
+          <div class="slotinfo" id="slotinfo">Chưa chọn mốc.</div>
+        </div>
+      </div>
+      <div class="panel" role="tabpanel" id="p-solve" aria-labelledby="tab-solve" hidden>
+        <div id="solve"></div>
+        <div class="chartbox">
+          <h3>Kế hoạch hạn ngạch hai kỳ giảm, so với hai cách đơn giản</h3>
+          <p class="hint">Mỗi ô là hạn ngạch kỳ 3 → kỳ 4 của một nhóm. Kỳ 5 trở đi mọi nhóm về mức bình thường K.</p>
+          <p class="scope">Hạn ngạch mỗi nhóm mỗi kỳ tính theo q ≤ K; bài báo ghi q &lt; K (xem Hồ sơ kiểm chứng).</p>
+          <div id="quota-table"></div>
+        </div>
+      </div>
+      <div class="panel" role="tabpanel" id="p-sens" aria-labelledby="tab-sens" hidden>
+        <p class="hint" style="margin-top:8px">Mở tab là tự quét. Mỗi điểm là một lần giải thật (khoảng 0,2 giây), theo kịch bản đang chọn ở thanh trên.</p>
+    <div class="runrow">
+      <button class="btn" id="run-cap" type="button">Quét lại năng lực 4–22</button>
+      <button class="btn" id="run-beta" type="button">Quét lại β (ở năng lực đang chọn)</button>
+      <span class="sweep-prog" aria-hidden="true"><i id="prog"></i></span>
+      <span class="hint" id="sens-msg"></span>
+      <button class="btn ghost" id="csv" type="button" disabled>Tải CSV</button>
+    </div>
+    <div class="sens-grid">
+      <div class="chartbox"><h3>J so với Rate-based theo năng lực kỳ 3–4 (âm là rẻ hơn)</h3><svg id="sc2" class="chart" viewBox="0 0 560 270" role="img" aria-label="J so với Rate-based, âm là rẻ hơn"></svg><div class="legend" id="sc2-legend"></div></div>
+      <div class="chartbox"><h3>Đánh đổi chi phí và biến động hạn ngạch khi đổi β</h3><svg id="sc3" class="chart" viewBox="0 0 560 270" role="img" aria-label="Chi phí theo L khi đổi beta"></svg><div class="legend" id="sc3-legend"></div></div>
+      <div class="chartbox"><details><summary class="hint" style="cursor:pointer">J tuyệt đối theo năng lực (ba đường gần trùng nhau)</summary><svg id="sc1" class="chart" viewBox="0 0 560 270" role="img" aria-label="J theo năng lực"></svg><div class="legend" id="sc1-legend"></div></details></div>
+    </div>
+    <div class="chartbox rep-box" id="rep-box">
+      <h3>Kết luận có phụ thuộc vào giờ chuyến đến không?</h3>
+      <p class="legend-keep" id="rep-sub"></p>
+      <div class="runrow"><span class="hint">Cách tạo 200 bộ giờ yêu cầu:</span>
+        <div class="seg" id="seg-rep">
+          <button type="button" data-v="A" aria-pressed="true">Ngẫu nhiên trong kỳ</button>
+          <button type="button" data-v="B" aria-pressed="false">Dịch pha theo nhóm</button>
+          <button type="button" data-v="AT" aria-pressed="false">Thêm đổi loại tàu</button>
+        </div>
+      </div>
+      <svg id="sc4" class="chart" viewBox="0 0 560 270" role="img" aria-label="Chi phí E-MIT so với đối chứng qua 200 bộ giờ yêu cầu, âm là rẻ hơn"></svg>
+      <div class="legend" id="sc4-legend"></div>
+      <p class="hint">Hộp: 25–75% · vạch giữa: trung vị · râu: 5–95% của 200 bộ · hình thoi: bộ dữ liệu gốc của báo cáo. Đọc kết quả đã lưu, không tính lại.</p>
+      <div id="rep-table"></div>
+    </div>
+    <div id="sens-table"></div>
+      </div>
+      <div class="panel" role="tabpanel" id="p-paper" aria-labelledby="tab-paper" hidden>
+        <div id="paper-body"></div>
+    <footer class="foot" id="foot"></footer>
+      </div>
+    </section>
+  </div>
+
+</div>
+<div class="tip" id="tip" hidden></div>
+<script src="shell.js"></script>
+<script src="do_nhay_lap.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

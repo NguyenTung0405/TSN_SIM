@@ -1,0 +1,722 @@
+- link "Đến bảng phát lại":
+  - /url: "#replay"
+- banner:
+  - text: TSN
+  - generic: ARR
+  - paragraph: HỒ SƠ NGHIÊN CỨU · BẢN XEM CỤC BỘ
+  - paragraph: Kết quả đóng băng / 27.10.2026
+  - generic: DRAFT · Thảo luận với GVHD
+- main:
+  - region "Đọc kết quả. Theo từng kỳ.":
+    - paragraph: SYNTHETIC TSN ARR RESEARCH MODEL
+    - heading "Đọc kết quả. Theo từng kỳ." [level=1]:
+      - text: Đọc kết quả.
+      - text: Theo từng kỳ.
+    - paragraph: Khám phá phân bổ quota, số chuyến được nhận và tồn đọng của năm nhóm trong hai kịch bản nghiên cứu TSN.
+    - strong: Phát lại dữ liệu đã tính
+    - paragraph: 12 kỳ · 5 nhóm · 3 phương pháp
+    - paragraph:
+      - text: Chỉ đọc từ kết quả nguồn.
+      - text: Không chạy lại bài toán.
+  - complementary "Giới hạn nghiên cứu":
+    - generic: "!"
+    - heading "EXPLORATORY_NOT_FINAL" [level=2]
+    - generic: DRAFT_SUPERVISOR_DISCUSSION_ONLY
+    - list:
+      - listitem: Không phải hệ thống điều hành bay thực tế.
+      - listitem: Không mô phỏng phân cách an toàn hoặc CTOT thực.
+      - listitem: E-MIT restricted không được chứng minh tối ưu toàn cục.
+      - listitem: SYNTHETIC TSN ARR RESEARCH MODEL
+      - listitem: EXPLORATORY_NOT_FINAL
+  - status: ✓SHA-256 đã xác minh · 6 trường hợp đóng băng · Chỉ đọc
+  - region "Chọn kết quả để đọc":
+    - paragraph: 01 / PHÁT LẠI
+    - heading "Chọn kết quả để đọc" [level=2]
+    - generic: CHỈ ĐỌC
+    - text: Kịch bản
+    - combobox "Kịch bản":
+      - option "E1 · E1 · balanced V2"
+      - option "E2 · E2 · nhu cầu lệch frozen" [selected]
+    - text: Phương pháp
+    - combobox "Phương pháp":
+      - option "E-MIT restricted" [selected]
+      - option "Rate · integerized"
+      - option "Need* · TSN adaptation"
+    - generic: Kỳ đang chọn
+    - status: 2 / 11
+    - slider "Kỳ phát lại, từ 0 đến 11": "2"
+    - generic: "0"
+    - generic: "1"
+    - generic: "2"
+    - generic: "3"
+    - generic: "4"
+    - generic: "5"
+    - generic: "6"
+    - generic: "7"
+    - generic: "8"
+    - generic: "9"
+    - generic: "10"
+    - generic: "11"
+    - button "← Kỳ trước"
+    - paragraph: Kỳ 2 · Suy giảm năng lực
+    - button "Kỳ tiếp →"
+    - paragraph: Thanh trượt chỉ đổi kỳ quan sát. Nhu cầu, năng lực, trọng số và lịch nguồn được cố định.
+  - text: Biểu đồ nhóm
+  - combobox "Biểu đồ nhóm":
+    - option "Tất cả 5 nhóm" [selected]
+    - option "G1"
+    - option "G2"
+    - option "G3"
+    - option "G4"
+    - option "G5"
+  - text: Chỉ số biểu đồ so sánh
+  - combobox "Chỉ số biểu đồ so sánh":
+    - option "TD_all · phút"
+    - option "Cost_all · đơn vị proxy" [selected]
+    - option "L · quota²"
+    - option "J · đơn vị hỗn hợp"
+  - region "Kỳ 2 · 120–180 phút":
+    - paragraph: SỐ LIỆU CỦA KỲ ĐANG CHỌN
+    - heading "Kỳ 2 · 120–180 phút" [level=2]
+    - paragraph: Số liệu của kỳ đang chọn · Suy giảm năng lực
+    - generic: Năng lực sector
+    - strong: 12 chuyến / kỳ
+    - paragraph: E2 · E2 · nhu cầu lệch frozen — Nhu cầu lệch tổng hợp; timing, roster và cohort riêng, không phải phép thử chỉ đổi một biến.
+    - article:
+      - heading "G1" [level=3]
+      - generic: Nhóm đầu vào
+      - strong: "5"
+      - generic: D · nhu cầu mới
+      - strong: "5"
+      - generic: q · quota
+      - strong: "5"
+      - generic: n · được nhận
+      - strong: "1"
+      - generic: B · tồn cuối kỳ
+      - term: Tồn đầu kỳ
+      - definition: "1"
+      - term: Khoảng slot nguồn
+      - definition: 12 phút
+    - article:
+      - heading "G2" [level=3]
+      - generic: Nhóm đầu vào
+      - strong: "5"
+      - generic: D · nhu cầu mới
+      - strong: "3"
+      - generic: q · quota
+      - strong: "3"
+      - generic: n · được nhận
+      - strong: "3"
+      - generic: B · tồn cuối kỳ
+      - term: Tồn đầu kỳ
+      - definition: "1"
+      - term: Khoảng slot nguồn
+      - definition: 20 phút
+    - article:
+      - heading "G3" [level=3]
+      - generic: Nhóm đầu vào
+      - strong: "5"
+      - generic: D · nhu cầu mới
+      - strong: "4"
+      - generic: q · quota
+      - strong: "4"
+      - generic: n · được nhận
+      - strong: "2"
+      - generic: B · tồn cuối kỳ
+      - term: Tồn đầu kỳ
+      - definition: "1"
+      - term: Khoảng slot nguồn
+      - definition: 15 phút
+    - article:
+      - heading "G4" [level=3]
+      - generic: q = 0
+      - strong: "2"
+      - generic: D · nhu cầu mới
+      - strong: "0"
+      - generic: q · quota
+      - strong: "0"
+      - generic: n · được nhận
+      - strong: "3"
+      - generic: B · tồn cuối kỳ
+      - term: Tồn đầu kỳ
+      - definition: "1"
+      - term: Khoảng slot nguồn
+      - definition: N/A phút
+    - article:
+      - heading "G5" [level=3]
+      - generic: q = 0
+      - strong: "1"
+      - generic: D · nhu cầu mới
+      - strong: "0"
+      - generic: q · quota
+      - strong: "0"
+      - generic: n · được nhận
+      - strong: "1"
+      - generic: B · tồn cuối kỳ
+      - term: Tồn đầu kỳ
+      - definition: "0"
+      - term: Khoảng slot nguồn
+      - definition: N/A phút
+    - paragraph: D = nhu cầu mới, q = quota, n = số được nhận, B = tồn cuối kỳ. Tất cả là số chuyến của đúng kỳ đang chọn. Khoảng slot là giá trị từ nguồn.
+    - text: D sector
+    - strong: "18"
+    - text: q sector
+    - strong: "12"
+    - text: n sector
+    - strong: "12"
+    - text: B cuối kỳ
+    - strong: "10"
+  - region "Diễn biến theo từng nhóm":
+    - paragraph: DIỄN BIẾN TỪ NGUỒN
+    - heading "Diễn biến theo từng nhóm" [level=2]
+    - generic: "Kỳ đang chọn: 2"
+    - generic: q · quota
+    - generic: n · được nhận
+    - generic: B · tồn cuối kỳ
+    - generic: Kỳ suy giảm 2–3
+    - article:
+      - heading "G1 — q, n và tồn đọng" [level=3]
+      - 'img "Biểu đồ nguồn G1: quota, số được nhận và tồn cuối kỳ từ kỳ 0 đến 11"':
+        - generic: "0"
+        - generic: 2,5
+        - generic: "5"
+        - 'generic "G1 · kỳ 0 · q quota: 5"'
+        - 'generic "G1 · kỳ 1 · q quota: 5"'
+        - 'generic "G1 · kỳ 2 · q quota: 5"'
+        - 'generic "G1 · kỳ 3 · q quota: 3"'
+        - 'generic "G1 · kỳ 4 · q quota: 5"'
+        - 'generic "G1 · kỳ 5 · q quota: 5"'
+        - 'generic "G1 · kỳ 6 · q quota: 5"'
+        - 'generic "G1 · kỳ 7 · q quota: 5"'
+        - 'generic "G1 · kỳ 8 · q quota: 5"'
+        - 'generic "G1 · kỳ 9 · q quota: 5"'
+        - 'generic "G1 · kỳ 10 · q quota: 5"'
+        - 'generic "G1 · kỳ 11 · q quota: 5"'
+        - 'generic "G1 · kỳ 0 · n được nhận: 4"'
+        - 'generic "G1 · kỳ 1 · n được nhận: 5"'
+        - 'generic "G1 · kỳ 2 · n được nhận: 5"'
+        - 'generic "G1 · kỳ 3 · n được nhận: 3"'
+        - 'generic "G1 · kỳ 4 · n được nhận: 5"'
+        - 'generic "G1 · kỳ 5 · n được nhận: 5"'
+        - 'generic "G1 · kỳ 6 · n được nhận: 5"'
+        - 'generic "G1 · kỳ 7 · n được nhận: 5"'
+        - 'generic "G1 · kỳ 8 · n được nhận: 3"'
+        - 'generic "G1 · kỳ 9 · n được nhận: 0"'
+        - 'generic "G1 · kỳ 10 · n được nhận: 0"'
+        - 'generic "G1 · kỳ 11 · n được nhận: 0"'
+        - 'generic "G1 · kỳ 0 · B tồn cuối kỳ: 1"'
+        - 'generic "G1 · kỳ 1 · B tồn cuối kỳ: 1"'
+        - 'generic "G1 · kỳ 2 · B tồn cuối kỳ: 1"'
+        - 'generic "G1 · kỳ 3 · B tồn cuối kỳ: 3"'
+        - 'generic "G1 · kỳ 4 · B tồn cuối kỳ: 3"'
+        - 'generic "G1 · kỳ 5 · B tồn cuối kỳ: 3"'
+        - 'generic "G1 · kỳ 6 · B tồn cuối kỳ: 3"'
+        - 'generic "G1 · kỳ 7 · B tồn cuối kỳ: 3"'
+        - 'generic "G1 · kỳ 8 · B tồn cuối kỳ: 0"'
+        - 'generic "G1 · kỳ 9 · B tồn cuối kỳ: 0"'
+        - 'generic "G1 · kỳ 10 · B tồn cuối kỳ: 0"'
+        - 'generic "G1 · kỳ 11 · B tồn cuối kỳ: 0"'
+        - generic: "0"
+        - generic: "1"
+        - generic: "2"
+        - generic: "3"
+        - generic: "4"
+        - generic: "5"
+        - generic: "6"
+        - generic: "7"
+        - generic: "8"
+        - generic: "9"
+        - generic: "10"
+        - generic: "11"
+        - generic: Kỳ
+    - article:
+      - heading "G2 — q, n và tồn đọng" [level=3]
+      - 'img "Biểu đồ nguồn G2: quota, số được nhận và tồn cuối kỳ từ kỳ 0 đến 11"':
+        - generic: "0"
+        - generic: 2,5
+        - generic: "5"
+        - 'generic "G2 · kỳ 0 · q quota: 5"'
+        - 'generic "G2 · kỳ 1 · q quota: 5"'
+        - 'generic "G2 · kỳ 2 · q quota: 3"'
+        - 'generic "G2 · kỳ 3 · q quota: 5"'
+        - 'generic "G2 · kỳ 4 · q quota: 5"'
+        - 'generic "G2 · kỳ 5 · q quota: 5"'
+        - 'generic "G2 · kỳ 6 · q quota: 5"'
+        - 'generic "G2 · kỳ 7 · q quota: 5"'
+        - 'generic "G2 · kỳ 8 · q quota: 5"'
+        - 'generic "G2 · kỳ 9 · q quota: 5"'
+        - 'generic "G2 · kỳ 10 · q quota: 5"'
+        - 'generic "G2 · kỳ 11 · q quota: 5"'
+        - 'generic "G2 · kỳ 0 · n được nhận: 4"'
+        - 'generic "G2 · kỳ 1 · n được nhận: 5"'
+        - 'generic "G2 · kỳ 2 · n được nhận: 3"'
+        - 'generic "G2 · kỳ 3 · n được nhận: 5"'
+        - 'generic "G2 · kỳ 4 · n được nhận: 5"'
+        - 'generic "G2 · kỳ 5 · n được nhận: 5"'
+        - 'generic "G2 · kỳ 6 · n được nhận: 5"'
+        - 'generic "G2 · kỳ 7 · n được nhận: 5"'
+        - 'generic "G2 · kỳ 8 · n được nhận: 3"'
+        - 'generic "G2 · kỳ 9 · n được nhận: 0"'
+        - 'generic "G2 · kỳ 10 · n được nhận: 0"'
+        - 'generic "G2 · kỳ 11 · n được nhận: 0"'
+        - 'generic "G2 · kỳ 0 · B tồn cuối kỳ: 1"'
+        - 'generic "G2 · kỳ 1 · B tồn cuối kỳ: 1"'
+        - 'generic "G2 · kỳ 2 · B tồn cuối kỳ: 3"'
+        - 'generic "G2 · kỳ 3 · B tồn cuối kỳ: 3"'
+        - 'generic "G2 · kỳ 4 · B tồn cuối kỳ: 3"'
+        - 'generic "G2 · kỳ 5 · B tồn cuối kỳ: 3"'
+        - 'generic "G2 · kỳ 6 · B tồn cuối kỳ: 3"'
+        - 'generic "G2 · kỳ 7 · B tồn cuối kỳ: 3"'
+        - 'generic "G2 · kỳ 8 · B tồn cuối kỳ: 0"'
+        - 'generic "G2 · kỳ 9 · B tồn cuối kỳ: 0"'
+        - 'generic "G2 · kỳ 10 · B tồn cuối kỳ: 0"'
+        - 'generic "G2 · kỳ 11 · B tồn cuối kỳ: 0"'
+        - generic: "0"
+        - generic: "1"
+        - generic: "2"
+        - generic: "3"
+        - generic: "4"
+        - generic: "5"
+        - generic: "6"
+        - generic: "7"
+        - generic: "8"
+        - generic: "9"
+        - generic: "10"
+        - generic: "11"
+        - generic: Kỳ
+    - article:
+      - heading "G3 — q, n và tồn đọng" [level=3]
+      - 'img "Biểu đồ nguồn G3: quota, số được nhận và tồn cuối kỳ từ kỳ 0 đến 11"':
+        - generic: "0"
+        - generic: 2,5
+        - generic: "5"
+        - 'generic "G3 · kỳ 0 · q quota: 5"'
+        - 'generic "G3 · kỳ 1 · q quota: 5"'
+        - 'generic "G3 · kỳ 2 · q quota: 4"'
+        - 'generic "G3 · kỳ 3 · q quota: 4"'
+        - 'generic "G3 · kỳ 4 · q quota: 5"'
+        - 'generic "G3 · kỳ 5 · q quota: 5"'
+        - 'generic "G3 · kỳ 6 · q quota: 5"'
+        - 'generic "G3 · kỳ 7 · q quota: 5"'
+        - 'generic "G3 · kỳ 8 · q quota: 5"'
+        - 'generic "G3 · kỳ 9 · q quota: 5"'
+        - 'generic "G3 · kỳ 10 · q quota: 5"'
+        - 'generic "G3 · kỳ 11 · q quota: 5"'
+        - 'generic "G3 · kỳ 0 · n được nhận: 4"'
+        - 'generic "G3 · kỳ 1 · n được nhận: 5"'
+        - 'generic "G3 · kỳ 2 · n được nhận: 4"'
+        - 'generic "G3 · kỳ 3 · n được nhận: 4"'
+        - 'generic "G3 · kỳ 4 · n được nhận: 5"'
+        - 'generic "G3 · kỳ 5 · n được nhận: 5"'
+        - 'generic "G3 · kỳ 6 · n được nhận: 5"'
+        - 'generic "G3 · kỳ 7 · n được nhận: 5"'
+        - 'generic "G3 · kỳ 8 · n được nhận: 3"'
+        - 'generic "G3 · kỳ 9 · n được nhận: 0"'
+        - 'generic "G3 · kỳ 10 · n được nhận: 0"'
+        - 'generic "G3 · kỳ 11 · n được nhận: 0"'
+        - 'generic "G3 · kỳ 0 · B tồn cuối kỳ: 1"'
+        - 'generic "G3 · kỳ 1 · B tồn cuối kỳ: 1"'
+        - 'generic "G3 · kỳ 2 · B tồn cuối kỳ: 2"'
+        - 'generic "G3 · kỳ 3 · B tồn cuối kỳ: 3"'
+        - 'generic "G3 · kỳ 4 · B tồn cuối kỳ: 3"'
+        - 'generic "G3 · kỳ 5 · B tồn cuối kỳ: 3"'
+        - 'generic "G3 · kỳ 6 · B tồn cuối kỳ: 3"'
+        - 'generic "G3 · kỳ 7 · B tồn cuối kỳ: 3"'
+        - 'generic "G3 · kỳ 8 · B tồn cuối kỳ: 0"'
+        - 'generic "G3 · kỳ 9 · B tồn cuối kỳ: 0"'
+        - 'generic "G3 · kỳ 10 · B tồn cuối kỳ: 0"'
+        - 'generic "G3 · kỳ 11 · B tồn cuối kỳ: 0"'
+        - generic: "0"
+        - generic: "1"
+        - generic: "2"
+        - generic: "3"
+        - generic: "4"
+        - generic: "5"
+        - generic: "6"
+        - generic: "7"
+        - generic: "8"
+        - generic: "9"
+        - generic: "10"
+        - generic: "11"
+        - generic: Kỳ
+    - article:
+      - heading "G4 — q, n và tồn đọng" [level=3]
+      - 'img "Biểu đồ nguồn G4: quota, số được nhận và tồn cuối kỳ từ kỳ 0 đến 11"':
+        - generic: "0"
+        - generic: 2,5
+        - generic: "5"
+        - 'generic "G4 · kỳ 0 · q quota: 4"'
+        - 'generic "G4 · kỳ 1 · q quota: 4"'
+        - 'generic "G4 · kỳ 2 · q quota: 0"'
+        - 'generic "G4 · kỳ 3 · q quota: 0"'
+        - 'generic "G4 · kỳ 4 · q quota: 4"'
+        - 'generic "G4 · kỳ 5 · q quota: 4"'
+        - 'generic "G4 · kỳ 6 · q quota: 4"'
+        - 'generic "G4 · kỳ 7 · q quota: 4"'
+        - 'generic "G4 · kỳ 8 · q quota: 4"'
+        - 'generic "G4 · kỳ 9 · q quota: 4"'
+        - 'generic "G4 · kỳ 10 · q quota: 4"'
+        - 'generic "G4 · kỳ 11 · q quota: 4"'
+        - 'generic "G4 · kỳ 0 · n được nhận: 1"'
+        - 'generic "G4 · kỳ 1 · n được nhận: 2"'
+        - 'generic "G4 · kỳ 2 · n được nhận: 0"'
+        - 'generic "G4 · kỳ 3 · n được nhận: 0"'
+        - 'generic "G4 · kỳ 4 · n được nhận: 4"'
+        - 'generic "G4 · kỳ 5 · n được nhận: 4"'
+        - 'generic "G4 · kỳ 6 · n được nhận: 2"'
+        - 'generic "G4 · kỳ 7 · n được nhận: 2"'
+        - 'generic "G4 · kỳ 8 · n được nhận: 1"'
+        - 'generic "G4 · kỳ 9 · n được nhận: 0"'
+        - 'generic "G4 · kỳ 10 · n được nhận: 0"'
+        - 'generic "G4 · kỳ 11 · n được nhận: 0"'
+        - 'generic "G4 · kỳ 0 · B tồn cuối kỳ: 1"'
+        - 'generic "G4 · kỳ 1 · B tồn cuối kỳ: 1"'
+        - 'generic "G4 · kỳ 2 · B tồn cuối kỳ: 3"'
+        - 'generic "G4 · kỳ 3 · B tồn cuối kỳ: 5"'
+        - 'generic "G4 · kỳ 4 · B tồn cuối kỳ: 3"'
+        - 'generic "G4 · kỳ 5 · B tồn cuối kỳ: 1"'
+        - 'generic "G4 · kỳ 6 · B tồn cuối kỳ: 1"'
+        - 'generic "G4 · kỳ 7 · B tồn cuối kỳ: 1"'
+        - 'generic "G4 · kỳ 8 · B tồn cuối kỳ: 0"'
+        - 'generic "G4 · kỳ 9 · B tồn cuối kỳ: 0"'
+        - 'generic "G4 · kỳ 10 · B tồn cuối kỳ: 0"'
+        - 'generic "G4 · kỳ 11 · B tồn cuối kỳ: 0"'
+        - generic: "0"
+        - generic: "1"
+        - generic: "2"
+        - generic: "3"
+        - generic: "4"
+        - generic: "5"
+        - generic: "6"
+        - generic: "7"
+        - generic: "8"
+        - generic: "9"
+        - generic: "10"
+        - generic: "11"
+        - generic: Kỳ
+    - article:
+      - heading "G5 — q, n và tồn đọng" [level=3]
+      - 'img "Biểu đồ nguồn G5: quota, số được nhận và tồn cuối kỳ từ kỳ 0 đến 11"':
+        - generic: "0"
+        - generic: "2"
+        - generic: "4"
+        - 'generic "G5 · kỳ 0 · q quota: 4"'
+        - 'generic "G5 · kỳ 1 · q quota: 4"'
+        - 'generic "G5 · kỳ 2 · q quota: 0"'
+        - 'generic "G5 · kỳ 3 · q quota: 0"'
+        - 'generic "G5 · kỳ 4 · q quota: 4"'
+        - 'generic "G5 · kỳ 5 · q quota: 4"'
+        - 'generic "G5 · kỳ 6 · q quota: 4"'
+        - 'generic "G5 · kỳ 7 · q quota: 4"'
+        - 'generic "G5 · kỳ 8 · q quota: 4"'
+        - 'generic "G5 · kỳ 9 · q quota: 4"'
+        - 'generic "G5 · kỳ 10 · q quota: 4"'
+        - 'generic "G5 · kỳ 11 · q quota: 4"'
+        - 'generic "G5 · kỳ 0 · n được nhận: 1"'
+        - 'generic "G5 · kỳ 1 · n được nhận: 1"'
+        - 'generic "G5 · kỳ 2 · n được nhận: 0"'
+        - 'generic "G5 · kỳ 3 · n được nhận: 0"'
+        - 'generic "G5 · kỳ 4 · n được nhận: 3"'
+        - 'generic "G5 · kỳ 5 · n được nhận: 1"'
+        - 'generic "G5 · kỳ 6 · n được nhận: 1"'
+        - 'generic "G5 · kỳ 7 · n được nhận: 1"'
+        - 'generic "G5 · kỳ 8 · n được nhận: 0"'
+        - 'generic "G5 · kỳ 9 · n được nhận: 0"'
+        - 'generic "G5 · kỳ 10 · n được nhận: 0"'
+        - 'generic "G5 · kỳ 11 · n được nhận: 0"'
+        - 'generic "G5 · kỳ 0 · B tồn cuối kỳ: 0"'
+        - 'generic "G5 · kỳ 1 · B tồn cuối kỳ: 0"'
+        - 'generic "G5 · kỳ 2 · B tồn cuối kỳ: 1"'
+        - 'generic "G5 · kỳ 3 · B tồn cuối kỳ: 2"'
+        - 'generic "G5 · kỳ 4 · B tồn cuối kỳ: 0"'
+        - 'generic "G5 · kỳ 5 · B tồn cuối kỳ: 0"'
+        - 'generic "G5 · kỳ 6 · B tồn cuối kỳ: 0"'
+        - 'generic "G5 · kỳ 7 · B tồn cuối kỳ: 0"'
+        - 'generic "G5 · kỳ 8 · B tồn cuối kỳ: 0"'
+        - 'generic "G5 · kỳ 9 · B tồn cuối kỳ: 0"'
+        - 'generic "G5 · kỳ 10 · B tồn cuối kỳ: 0"'
+        - 'generic "G5 · kỳ 11 · B tồn cuối kỳ: 0"'
+        - generic: "0"
+        - generic: "1"
+        - generic: "2"
+        - generic: "3"
+        - generic: "4"
+        - generic: "5"
+        - generic: "6"
+        - generic: "7"
+        - generic: "8"
+        - generic: "9"
+        - generic: "10"
+        - generic: "11"
+        - generic: Kỳ
+    - paragraph: Mỗi biểu đồ tự chia thang dọc theo dữ liệu nhóm; so sánh nhóm bằng giá trị nguồn, không chỉ bằng độ cao đường. Đường nối giúp đọc các quan sát rời rạc theo kỳ.
+    - generic "Xem dữ liệu biểu đồ của tất cả nhóm"
+  - region "Chỉ số toàn bộ chân trời":
+    - paragraph: 02 / TOÀN BỘ TRƯỜNG HỢP
+    - heading "Chỉ số toàn bộ chân trời" [level=2]
+    - paragraph: E2 / E-MIT restricted · Không đổi khi chọn kỳ
+    - generic: 144 chuyến
+    - generic: Cost_ctl
+    - strong: 547.941,33
+    - generic: đơn vị proxy · tập chịu điều tiết
+    - generic: Cost_all
+    - strong: 588.347,67
+    - generic: đơn vị proxy · mọi chuyến
+    - generic: TD_all
+    - strong: "3.721"
+    - generic: phút · tổng độ trễ mọi chuyến
+    - generic: L
+    - strong: "45"
+    - generic: quota² · biến động theo thời gian
+    - generic: J
+    - strong: 547.986,33
+    - generic: đơn vị hỗn hợp · theo hàm mục tiêu
+    - generic: Độ trễ lớn nhất
+    - strong: "134"
+    - generic: phút · mọi chuyến
+    - generic: AF_ctl / AF_all
+    - strong: "112"
+    - generic: chuyến chịu trễ / 144 chuyến mọi tập
+    - generic: Chưa hoàn tất
+    - strong: "0"
+    - generic: chuyến trong kết quả nguồn
+    - paragraph: "Cost là chi phí proxy, không phải tiền. L mô tả biến động quota theo thời gian, gồm bước phục hồi đầu; không đo công bằng giữa nhóm. J kết hợp các đại lượng khác đơn vị; α = 1, β = 1. Cohort chịu điều tiết: 112. TD_ctl: 3.464 phút · độ trễ trung bình toàn bộ: 25,84 phút."
+    - strong: E-MIT restricted
+    - paragraph: Ba pha giữ selected totals; không chứng minh tối ưu toàn cục.
+    - paragraph: Need* là bản thích nghi theo chia sẻ năng lực sector cho TSN; cần phân biệt với thuật toán Need nguyên bản. E-MIT restricted chưa được chứng minh tối ưu toàn cục.
+    - heading "Hai cách đọc phục hồi" [level=3]
+    - article:
+      - generic: A
+      - heading "Lần đầu tồn cuối kỳ bằng 0" [level=3]
+      - paragraph: Mốc đầu tiên sau phục hồi mà tồn cuối kỳ bằng 0, theo định nghĩa trong nguồn.
+      - strong: 300 phút từ phục hồi
+      - paragraph: "Biên thời gian: 540 phút"
+    - article:
+      - generic: B
+      - heading "Hết phần tồn đọng vượt nền bền vững" [level=3]
+      - paragraph: Mốc phần tồn đọng vượt nền đã hết và không tái xuất hiện trong phần quan sát còn lại, theo nguồn.
+      - strong: 300 phút từ phục hồi
+      - paragraph: "Biên thời gian: 540 phút"
+    - paragraph: "Năng lực phục hồi tại phút 240. Mốc lịch cuối được quan sát: phút 504. Hai định nghĩa trả lời hai câu hỏi khác nhau; không thay thế cho nhau."
+    - heading "Mức sử dụng" [level=3]
+    - region "Bảng tỷ lệ sử dụng":
+      - table "Tỷ lệ nguồn theo cửa sổ quan sát":
+        - caption: Tỷ lệ nguồn theo cửa sổ quan sát
+        - rowgroup:
+          - row "Cửa sổ n / tổng q Sử dụng quota n / năng lực sector Sử dụng sector":
+            - columnheader "Cửa sổ"
+            - columnheader "n / tổng q"
+            - columnheader "Sử dụng quota"
+            - columnheader "n / năng lực sector"
+            - columnheader "Sử dụng sector"
+        - rowgroup:
+          - row "Toàn bộ chân trời 144 / 254 56,69% 144 / 254 56,69%":
+            - rowheader "Toàn bộ chân trời"
+            - cell "144 / 254"
+            - cell "56,69%"
+            - cell "144 / 254"
+            - cell "56,69%"
+          - row "Giai đoạn suy giảm 24 / 24 100% 24 / 24 100%":
+            - rowheader "Giai đoạn suy giảm"
+            - cell "24 / 24"
+            - cell "100%"
+            - cell "24 / 24"
+            - cell "100%"
+          - row "Giai đoạn phục hồi 88 / 184 47,83% 88 / 184 47,83%":
+            - rowheader "Giai đoạn phục hồi"
+            - cell "88 / 184"
+            - cell "47,83%"
+            - cell "88 / 184"
+            - cell "47,83%"
+    - paragraph: Tử số, mẫu số và tỷ lệ đều lấy từ nguồn. “N/A” là giá trị nguồn không xác định; không được coi là 0%.
+    - generic "Chỉ số toàn bộ từng nhóm" [active]
+    - region "Kết quả toàn bộ theo nhóm":
+      - table:
+        - rowgroup:
+          - row "Nhóm N_all / N_ctl TD_all (phút) Cost_all (proxy) Trễ TB / lớn nhất (phút) Tồn cuối lớn nhất q = 0 khi suy giảm (phút) Dùng q khi suy giảm":
+            - columnheader "Nhóm"
+            - columnheader "N_all / N_ctl"
+            - columnheader "TD_all (phút)"
+            - columnheader "Cost_all (proxy)"
+            - columnheader "Trễ TB / lớn nhất (phút)"
+            - columnheader "Tồn cuối lớn nhất"
+            - columnheader "q = 0 khi suy giảm (phút)"
+            - columnheader "Dùng q khi suy giảm"
+        - rowgroup:
+          - row "G1 40 / 31 896 139.290,67 22,4 / 32 3 0 100%":
+            - rowheader "G1"
+            - cell "40 / 31"
+            - cell "896"
+            - cell "139.290,67"
+            - cell "22,4 / 32"
+            - cell "3"
+            - cell "0"
+            - cell "100%"
+          - row "G2 40 / 31 976 154.920,27 24,4 / 31 3 0 100%":
+            - rowheader "G2"
+            - cell "40 / 31"
+            - cell "976"
+            - cell "154.920,27"
+            - cell "24,4 / 31"
+            - cell "3"
+            - cell "0"
+            - cell "100%"
+          - row "G3 40 / 31 876 139.882,4 21,9 / 30 3 0 100%":
+            - rowheader "G3"
+            - cell "40 / 31"
+            - cell "876"
+            - cell "139.882,4"
+            - cell "21,9 / 30"
+            - cell "3"
+            - cell "0"
+            - cell "100%"
+          - row "G4 16 / 13 764 119.858,67 47,75 / 134 5 120 N/A":
+            - rowheader "G4"
+            - cell "16 / 13"
+            - cell "764"
+            - cell "119.858,67"
+            - cell "47,75 / 134"
+            - cell "5"
+            - cell "120"
+            - cell "N/A"
+          - row "G5 8 / 6 209 34.395,67 26,13 / 88 2 120 N/A":
+            - rowheader "G5"
+            - cell "8 / 6"
+            - cell "209"
+            - cell "34.395,67"
+            - cell "26,13 / 88"
+            - cell "2"
+            - cell "120"
+            - cell "N/A"
+  - region "Ba phương pháp · E2":
+    - paragraph: 03 / ĐỐI CHIẾU CÙNG KỊCH BẢN
+    - heading "Ba phương pháp · E2" [level=2]
+    - paragraph: Chỉ số toàn bộ chân trời · Cost_all · đơn vị proxy
+    - img "So sánh Cost_all · đơn vị proxy của ba phương pháp, từ chỉ số toàn bộ chân trời":
+      - generic: E-MIT restricted
+      - generic: 588.347,67
+      - generic: Rate · integerized
+      - generic: 933.537,27
+      - generic: Need* · TSN adaptation
+      - generic: "737.835"
+    - region "Bảng so sánh ba phương pháp":
+      - table "Các giá trị lấy trực tiếp từ sáu kết quả đóng băng":
+        - caption: Các giá trị lấy trực tiếp từ sáu kết quả đóng băng
+        - rowgroup:
+          - row "Phương pháp Cost_ctl (proxy) Cost_all (proxy) TD_all (phút) L (quota²) J (hỗn hợp) Trễ lớn nhất (phút) Phục hồi A / B (phút)":
+            - columnheader "Phương pháp"
+            - columnheader "Cost_ctl (proxy)"
+            - columnheader "Cost_all (proxy)"
+            - columnheader "TD_all (phút)"
+            - columnheader "L (quota²)"
+            - columnheader "J (hỗn hợp)"
+            - columnheader "Trễ lớn nhất (phút)"
+            - columnheader "Phục hồi A / B (phút)"
+        - rowgroup:
+          - row "E-MIT restricted Đang chọn 547.941,33 588.347,67 3.721 45 547.986,33 134 300 / 300":
+            - rowheader "E-MIT restricted Đang chọn":
+              - text: E-MIT restricted
+              - generic: Đang chọn
+            - cell "547.941,33"
+            - cell "588.347,67"
+            - cell "3.721"
+            - cell "45"
+            - cell "547.986,33"
+            - cell "134"
+            - cell "300 / 300"
+          - row "Rate · integerized 893.130,93 933.537,27 5.890 25 893.155,93 78 360 / 360":
+            - rowheader "Rate · integerized"
+            - cell "893.130,93"
+            - cell "933.537,27"
+            - cell "5.890"
+            - cell "25"
+            - cell "893.155,93"
+            - cell "78"
+            - cell "360 / 360"
+          - row "Need* · TSN adaptation 697.428,67 737.835 4.654 27 697.455,67 74 300 / 300":
+            - rowheader "Need* · TSN adaptation"
+            - cell "697.428,67"
+            - cell "737.835"
+            - cell "4.654"
+            - cell "27"
+            - cell "697.455,67"
+            - cell "74"
+            - cell "300 / 300"
+    - strong: Giới hạn của đối chiếu
+    - paragraph: Trong E1, Rate và Need* cho kết quả trùng nhau trong bản benchmark này. Kết quả E1/E2 là bằng chứng có điều kiện của mô hình tổng hợp; không suy ra ưu thế tổng quát, công bằng hay năng lực vận hành thực tế của phương pháp.
+    - generic "Truy vết chỉ số của trường hợp đang chọn"
+    - term: Tệp nguồn
+    - definition: results/scientific_review/SCIENTIFIC_RESULTS_EXPLORATORY.json
+    - term: SHA-256 nguồn
+    - definition:
+      - code: 54f52961cdb319dba6562eef133e20ff906bf5f863b1cecd94a15aab0aacb60b
+    - term: Con trỏ dữ liệu
+    - definition:
+      - code: /primary/4
+    - term: Objective signature
+    - definition:
+      - code: ed383a1aa01dd57d33a53034f4751d5830a00a1825a1c31ad48c978de2b471de
+  - region "Điều gì thay đổi giữa E1 và E2?":
+    - paragraph: 04 / ĐỌC ĐÚNG KỊCH BẢN
+    - heading "Điều gì thay đổi giữa E1 và E2?" [level=2]
+    - region "So sánh cấu hình E1 và E2":
+      - table "Cấu hình tổng hợp được cố định trong snapshot":
+        - caption: Cấu hình tổng hợp được cố định trong snapshot
+        - rowgroup:
+          - row "Đặc điểm E1 E2":
+            - columnheader "Đặc điểm"
+            - columnheader "E1"
+            - columnheader "E2"
+        - rowgroup:
+          - row "D theo G1 → G5 4 / 4 / 4 / 3 / 3 5 / 5 / 5 / 2 / 1":
+            - rowheader "D theo G1 → G5"
+            - cell "4 / 4 / 4 / 3 / 3"
+            - cell "5 / 5 / 5 / 2 / 1"
+          - row "Số chuyến theo G1 → G5 32 / 32 / 32 / 24 / 24 40 / 40 / 40 / 16 / 8":
+            - rowheader "Số chuyến theo G1 → G5"
+            - cell "32 / 32 / 32 / 24 / 24"
+            - cell "40 / 40 / 40 / 16 / 8"
+          - row "Số cohort chịu điều tiết 113 112":
+            - rowheader "Số cohort chịu điều tiết"
+            - cell "113"
+            - cell "112"
+          - row "ATR72 theo G1 → G5 4 / 3 / 3 / 3 / 3 5 / 4 / 4 / 2 / 1":
+            - rowheader "ATR72 theo G1 → G5"
+            - cell "4 / 3 / 3 / 3 / 3"
+            - cell "5 / 4 / 4 / 2 / 1"
+          - row "Trần nhóm G1 → G5 5 / 5 / 5 / 4 / 4 5 / 5 / 5 / 4 / 4":
+            - rowheader "Trần nhóm G1 → G5"
+            - cell "5 / 5 / 5 / 4 / 4"
+            - cell "5 / 5 / 5 / 4 / 4"
+          - 'row "Cơ cấu máy bay A320: 128 · ATR72: 16 A320: 128 · ATR72: 16"':
+            - rowheader "Cơ cấu máy bay"
+            - 'cell "A320: 128 · ATR72: 16"'
+            - 'cell "A320: 128 · ATR72: 16"'
+    - 'heading "Đọc riêng E2 / E-MIT restricted: G4 và G5" [level=3]'
+    - paragraph: Trong giai đoạn suy giảm, G4 có 120 phút quota bằng 0 và độ trễ lớn nhất 134 phút; G5 có 120 phút quota bằng 0 và độ trễ lớn nhất 88 phút. Quota bằng 0 là kết quả phân bổ của trường hợp này, không đồng nghĩa nhu cầu bằng 0. Tồn đọng và độ trễ phải được đọc cùng nhau.
+    - paragraph: "Sử dụng quota suy giảm của G4: N/A · G5: N/A. Khi tổng quota bằng 0, tỷ lệ nguồn là N/A."
+  - region "Nguồn & tính toàn vẹn":
+    - paragraph: 05 / TRUY VẾT
+    - heading "Nguồn & tính toàn vẹn" [level=2]
+    - paragraph: Dữ liệu chỉ được hiển thị sau khi khớp SHA-256 với manifest cục bộ. Kiểm tra này xác nhận tệp khớp bản đóng băng; không xác nhận tính đúng đắn khoa học của mô hình.
+    - term: Benchmark
+    - definition:
+      - code: TSN_SIM_BENCHMARK_V1_CONDITIONAL_20261027
+    - term: Snapshot SHA-256
+    - definition:
+      - code: 65a8f023d1eda3def237b15e47e5eaf736dbe75d708693236541f05075892715
+    - term: audit
+    - definition:
+      - text: results/e1_e2_audit/AUDIT_RESULTS_EXPLORATORY.json
+      - code: 087f3e5869328b54848ad338982ae08faab5199da517e0f9e8e8178be194d905
+    - term: report_data
+    - definition:
+      - text: results/report_package_v1/REPORT_DATA_EXPLORATORY.json
+      - code: 7ad116b58a246ff6ea7fb05cc9c9e3465a3c34cc41fbbce4b1d885e74822ae65
+    - term: scientific
+    - definition:
+      - text: results/scientific_review/SCIENTIFIC_RESULTS_EXPLORATORY.json
+      - code: 54f52961cdb319dba6562eef133e20ff906bf5f863b1cecd94a15aab0aacb60b
+- contentinfo:
+  - paragraph: TSN · Mô hình nghiên cứu tổng hợp
+  - paragraph: Bản nháp phục vụ trao đổi với giảng viên hướng dẫn.

@@ -1,0 +1,844 @@
+{
+  "research_status": "ENGINEERING_SMOKE_TEST_NOT_RESEARCH_RESULT",
+  "fixture_id": "TEST_ONLY_E0_ALL_NORMAL_SLOT_ALIGNED",
+  "purpose": "Verify zero avoidable delay using normal slot-aligned requests for all five abstract research groups.",
+  "scope_note": "TEST_ONLY all-normal engineering fixture distinct from degraded E1. Not a baseline, approved timing rule, operational capacity claim, or research result.",
+  "request_rule": "TEST_ONLY active periods 0..7, with each group request at period_start + k*60/K_g for k=0..D_g-1.",
+  "config": {
+    "period_length_min": 60,
+    "sector_capacities": [
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23
+    ],
+    "group_caps": {
+      "G1": 5,
+      "G2": 5,
+      "G3": 5,
+      "G4": 4,
+      "G5": 4
+    },
+    "shared_groups": [
+      "G4",
+      "G5"
+    ],
+    "shared_budget": 8
+  },
+  "quota_plan": [
+    {
+      "G1": 5,
+      "G2": 5,
+      "G3": 5,
+      "G4": 4,
+      "G5": 4
+    },
+    {
+      "G1": 5,
+      "G2": 5,
+      "G3": 5,
+      "G4": 4,
+      "G5": 4
+    },
+    {
+      "G1": 5,
+      "G2": 5,
+      "G3": 5,
+      "G4": 4,
+      "G5": 4
+    },
+    {
+      "G1": 5,
+      "G2": 5,
+      "G3": 5,
+      "G4": 4,
+      "G5": 4
+    },
+    {
+      "G1": 5,
+      "G2": 5,
+      "G3": 5,
+      "G4": 4,
+      "G5": 4
+    },
+    {
+      "G1": 5,
+      "G2": 5,
+      "G3": 5,
+      "G4": 4,
+      "G5": 4
+    },
+    {
+      "G1": 5,
+      "G2": 5,
+      "G3": 5,
+      "G4": 4,
+      "G5": 4
+    },
+    {
+      "G1": 5,
+      "G2": 5,
+      "G3": 5,
+      "G4": 4,
+      "G5": 4
+    },
+    {
+      "G1": 5,
+      "G2": 5,
+      "G3": 5,
+      "G4": 4,
+      "G5": 4
+    },
+    {
+      "G1": 5,
+      "G2": 5,
+      "G3": 5,
+      "G4": 4,
+      "G5": 4
+    },
+    {
+      "G1": 5,
+      "G2": 5,
+      "G3": 5,
+      "G4": 4,
+      "G5": 4
+    },
+    {
+      "G1": 5,
+      "G2": 5,
+      "G3": 5,
+      "G4": 4,
+      "G5": 4
+    }
+  ],
+  "flights": [
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P00_F01",
+      "group_id": "G1",
+      "requested_min": 0
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P00_F02",
+      "group_id": "G1",
+      "requested_min": 12
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P00_F03",
+      "group_id": "G1",
+      "requested_min": 24
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P00_F04",
+      "group_id": "G1",
+      "requested_min": 36
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P00_F01",
+      "group_id": "G2",
+      "requested_min": 0
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P00_F02",
+      "group_id": "G2",
+      "requested_min": 12
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P00_F03",
+      "group_id": "G2",
+      "requested_min": 24
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P00_F04",
+      "group_id": "G2",
+      "requested_min": 36
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P00_F01",
+      "group_id": "G3",
+      "requested_min": 0
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P00_F02",
+      "group_id": "G3",
+      "requested_min": 12
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P00_F03",
+      "group_id": "G3",
+      "requested_min": 24
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P00_F04",
+      "group_id": "G3",
+      "requested_min": 36
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P00_F01",
+      "group_id": "G4",
+      "requested_min": 0
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P00_F02",
+      "group_id": "G4",
+      "requested_min": 15
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P00_F03",
+      "group_id": "G4",
+      "requested_min": 30
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P00_F01",
+      "group_id": "G5",
+      "requested_min": 0
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P00_F02",
+      "group_id": "G5",
+      "requested_min": 15
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P00_F03",
+      "group_id": "G5",
+      "requested_min": 30
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P01_F01",
+      "group_id": "G1",
+      "requested_min": 60
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P01_F02",
+      "group_id": "G1",
+      "requested_min": 72
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P01_F03",
+      "group_id": "G1",
+      "requested_min": 84
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P01_F04",
+      "group_id": "G1",
+      "requested_min": 96
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P01_F01",
+      "group_id": "G2",
+      "requested_min": 60
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P01_F02",
+      "group_id": "G2",
+      "requested_min": 72
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P01_F03",
+      "group_id": "G2",
+      "requested_min": 84
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P01_F04",
+      "group_id": "G2",
+      "requested_min": 96
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P01_F01",
+      "group_id": "G3",
+      "requested_min": 60
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P01_F02",
+      "group_id": "G3",
+      "requested_min": 72
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P01_F03",
+      "group_id": "G3",
+      "requested_min": 84
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P01_F04",
+      "group_id": "G3",
+      "requested_min": 96
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P01_F01",
+      "group_id": "G4",
+      "requested_min": 60
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P01_F02",
+      "group_id": "G4",
+      "requested_min": 75
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P01_F03",
+      "group_id": "G4",
+      "requested_min": 90
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P01_F01",
+      "group_id": "G5",
+      "requested_min": 60
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P01_F02",
+      "group_id": "G5",
+      "requested_min": 75
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P01_F03",
+      "group_id": "G5",
+      "requested_min": 90
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P02_F01",
+      "group_id": "G1",
+      "requested_min": 120
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P02_F02",
+      "group_id": "G1",
+      "requested_min": 132
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P02_F03",
+      "group_id": "G1",
+      "requested_min": 144
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P02_F04",
+      "group_id": "G1",
+      "requested_min": 156
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P02_F01",
+      "group_id": "G2",
+      "requested_min": 120
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P02_F02",
+      "group_id": "G2",
+      "requested_min": 132
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P02_F03",
+      "group_id": "G2",
+      "requested_min": 144
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P02_F04",
+      "group_id": "G2",
+      "requested_min": 156
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P02_F01",
+      "group_id": "G3",
+      "requested_min": 120
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P02_F02",
+      "group_id": "G3",
+      "requested_min": 132
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P02_F03",
+      "group_id": "G3",
+      "requested_min": 144
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P02_F04",
+      "group_id": "G3",
+      "requested_min": 156
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P02_F01",
+      "group_id": "G4",
+      "requested_min": 120
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P02_F02",
+      "group_id": "G4",
+      "requested_min": 135
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P02_F03",
+      "group_id": "G4",
+      "requested_min": 150
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P02_F01",
+      "group_id": "G5",
+      "requested_min": 120
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P02_F02",
+      "group_id": "G5",
+      "requested_min": 135
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P02_F03",
+      "group_id": "G5",
+      "requested_min": 150
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P03_F01",
+      "group_id": "G1",
+      "requested_min": 180
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P03_F02",
+      "group_id": "G1",
+      "requested_min": 192
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P03_F03",
+      "group_id": "G1",
+      "requested_min": 204
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P03_F04",
+      "group_id": "G1",
+      "requested_min": 216
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P03_F01",
+      "group_id": "G2",
+      "requested_min": 180
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P03_F02",
+      "group_id": "G2",
+      "requested_min": 192
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P03_F03",
+      "group_id": "G2",
+      "requested_min": 204
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P03_F04",
+      "group_id": "G2",
+      "requested_min": 216
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P03_F01",
+      "group_id": "G3",
+      "requested_min": 180
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P03_F02",
+      "group_id": "G3",
+      "requested_min": 192
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P03_F03",
+      "group_id": "G3",
+      "requested_min": 204
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P03_F04",
+      "group_id": "G3",
+      "requested_min": 216
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P03_F01",
+      "group_id": "G4",
+      "requested_min": 180
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P03_F02",
+      "group_id": "G4",
+      "requested_min": 195
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P03_F03",
+      "group_id": "G4",
+      "requested_min": 210
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P03_F01",
+      "group_id": "G5",
+      "requested_min": 180
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P03_F02",
+      "group_id": "G5",
+      "requested_min": 195
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P03_F03",
+      "group_id": "G5",
+      "requested_min": 210
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P04_F01",
+      "group_id": "G1",
+      "requested_min": 240
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P04_F02",
+      "group_id": "G1",
+      "requested_min": 252
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P04_F03",
+      "group_id": "G1",
+      "requested_min": 264
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P04_F04",
+      "group_id": "G1",
+      "requested_min": 276
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P04_F01",
+      "group_id": "G2",
+      "requested_min": 240
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P04_F02",
+      "group_id": "G2",
+      "requested_min": 252
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P04_F03",
+      "group_id": "G2",
+      "requested_min": 264
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P04_F04",
+      "group_id": "G2",
+      "requested_min": 276
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P04_F01",
+      "group_id": "G3",
+      "requested_min": 240
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P04_F02",
+      "group_id": "G3",
+      "requested_min": 252
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P04_F03",
+      "group_id": "G3",
+      "requested_min": 264
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P04_F04",
+      "group_id": "G3",
+      "requested_min": 276
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P04_F01",
+      "group_id": "G4",
+      "requested_min": 240
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P04_F02",
+      "group_id": "G4",
+      "requested_min": 255
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P04_F03",
+      "group_id": "G4",
+      "requested_min": 270
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P04_F01",
+      "group_id": "G5",
+      "requested_min": 240
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P04_F02",
+      "group_id": "G5",
+      "requested_min": 255
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P04_F03",
+      "group_id": "G5",
+      "requested_min": 270
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P05_F01",
+      "group_id": "G1",
+      "requested_min": 300
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P05_F02",
+      "group_id": "G1",
+      "requested_min": 312
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P05_F03",
+      "group_id": "G1",
+      "requested_min": 324
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P05_F04",
+      "group_id": "G1",
+      "requested_min": 336
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P05_F01",
+      "group_id": "G2",
+      "requested_min": 300
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P05_F02",
+      "group_id": "G2",
+      "requested_min": 312
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P05_F03",
+      "group_id": "G2",
+      "requested_min": 324
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P05_F04",
+      "group_id": "G2",
+      "requested_min": 336
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P05_F01",
+      "group_id": "G3",
+      "requested_min": 300
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P05_F02",
+      "group_id": "G3",
+      "requested_min": 312
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P05_F03",
+      "group_id": "G3",
+      "requested_min": 324
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P05_F04",
+      "group_id": "G3",
+      "requested_min": 336
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P05_F01",
+      "group_id": "G4",
+      "requested_min": 300
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P05_F02",
+      "group_id": "G4",
+      "requested_min": 315
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P05_F03",
+      "group_id": "G4",
+      "requested_min": 330
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P05_F01",
+      "group_id": "G5",
+      "requested_min": 300
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P05_F02",
+      "group_id": "G5",
+      "requested_min": 315
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P05_F03",
+      "group_id": "G5",
+      "requested_min": 330
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P06_F01",
+      "group_id": "G1",
+      "requested_min": 360
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P06_F02",
+      "group_id": "G1",
+      "requested_min": 372
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P06_F03",
+      "group_id": "G1",
+      "requested_min": 384
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P06_F04",
+      "group_id": "G1",
+      "requested_min": 396
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P06_F01",
+      "group_id": "G2",
+      "requested_min": 360
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P06_F02",
+      "group_id": "G2",
+      "requested_min": 372
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P06_F03",
+      "group_id": "G2",
+      "requested_min": 384
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P06_F04",
+      "group_id": "G2",
+      "requested_min": 396
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P06_F01",
+      "group_id": "G3",
+      "requested_min": 360
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P06_F02",
+      "group_id": "G3",
+      "requested_min": 372
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P06_F03",
+      "group_id": "G3",
+      "requested_min": 384
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P06_F04",
+      "group_id": "G3",
+      "requested_min": 396
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P06_F01",
+      "group_id": "G4",
+      "requested_min": 360
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P06_F02",
+      "group_id": "G4",
+      "requested_min": 375
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P06_F03",
+      "group_id": "G4",
+      "requested_min": 390
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P06_F01",
+      "group_id": "G5",
+      "requested_min": 360
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P06_F02",
+      "group_id": "G5",
+      "requested_min": 375
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P06_F03",
+      "group_id": "G5",
+      "requested_min": 390
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P07_F01",
+      "group_id": "G1",
+      "requested_min": 420
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P07_F02",
+      "group_id": "G1",
+      "requested_min": 432
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P07_F03",
+      "group_id": "G1",
+      "requested_min": 444
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G1_P07_F04",
+      "group_id": "G1",
+      "requested_min": 456
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P07_F01",
+      "group_id": "G2",
+      "requested_min": 420
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P07_F02",
+      "group_id": "G2",
+      "requested_min": 432
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P07_F03",
+      "group_id": "G2",
+      "requested_min": 444
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G2_P07_F04",
+      "group_id": "G2",
+      "requested_min": 456
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P07_F01",
+      "group_id": "G3",
+      "requested_min": 420
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P07_F02",
+      "group_id": "G3",
+      "requested_min": 432
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P07_F03",
+      "group_id": "G3",
+      "requested_min": 444
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G3_P07_F04",
+      "group_id": "G3",
+      "requested_min": 456
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P07_F01",
+      "group_id": "G4",
+      "requested_min": 420
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P07_F02",
+      "group_id": "G4",
+      "requested_min": 435
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G4_P07_F03",
+      "group_id": "G4",
+      "requested_min": 450
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P07_F01",
+      "group_id": "G5",
+      "requested_min": 420
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P07_F02",
+      "group_id": "G5",
+      "requested_min": 435
+    },
+    {
+      "flight_id": "TEST_ONLY_E0_G5_P07_F03",
+      "group_id": "G5",
+      "requested_min": 450
+    }
+  ]
+}

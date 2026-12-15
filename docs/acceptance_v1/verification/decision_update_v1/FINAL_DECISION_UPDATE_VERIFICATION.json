@@ -1,0 +1,658 @@
+{
+  "S06_accessed": false,
+  "actual_decisions": {
+    "C01": "RESEARCHER_CONFIRMED_IN_PRINCIPLE",
+    "C02": "RATIONALE_SUBMITTED_PENDING_RESEARCHER_DECISION",
+    "C03": "RESEARCHER_ACCEPTED_WITH_CONDITIONS",
+    "C04": "RATIONALE_SUBMITTED_PENDING_RESEARCHER_DECISION",
+    "C05": "RESEARCHER_ACCEPTED_WITH_CONDITIONS",
+    "C06": "RESEARCHER_ACCEPTED_WITH_CONDITIONS",
+    "C07": "RATIONALE_SUBMITTED_PENDING_RESEARCHER_DECISION",
+    "C08": "RATIONALE_SUBMITTED_PENDING_RESEARCHER_DECISION",
+    "C09": "RESEARCHER_ACCEPTED_WITH_CONDITIONS",
+    "C10": "RESEARCHER_ACCEPTED_WITH_CONDITIONS",
+    "C11": "RESEARCHER_ACCEPTED_WITH_CONDITIONS",
+    "C12": "AUTHORIZED_FOR_SUPERVISOR_DRAFT_DISCUSSION_ONLY"
+  },
+  "all_assumptions_finally_accepted": false,
+  "all_new_writes_confined_to": "Five requested Markdown files and verification/decision_update_v1/",
+  "decision_authority": "Current user-provided request; not Codex recommendations or test results.",
+  "doc_links": [
+    {
+      "anchor": null,
+      "document": "RESEARCHER_DECISION_RECORD_V1.md",
+      "target": "docs/acceptance_v1/verification/decision_update_v1/USER_DECISION_REQUEST.txt"
+    },
+    {
+      "anchor": null,
+      "document": "RESEARCHER_DECISION_RECORD_V1.md",
+      "target": "docs/acceptance_v1/verification/decision_update_v1/REQUEST_PROVENANCE.json"
+    },
+    {
+      "anchor": null,
+      "document": "RESEARCHER_DECISION_RECORD_V1.md",
+      "target": "docs/acceptance_v1/C01_C11_DECISION_MATRIX.md"
+    },
+    {
+      "anchor": null,
+      "document": "RESEARCHER_DECISION_RECORD_V1.md",
+      "target": "docs/acceptance_v1/verification/decision_update_v1/PRE_DECISION_UPDATE_MANIFEST.json"
+    },
+    {
+      "anchor": null,
+      "document": "RESEARCHER_DECISION_RECORD_V1.md",
+      "target": "docs/acceptance_v1/LEVEL2_SUPERVISOR_DRAFT_RELEASE.md"
+    },
+    {
+      "anchor": null,
+      "document": "RESEARCHER_DECISION_RECORD_V1.md",
+      "target": "docs/acceptance_v1/FINAL_ACCEPTANCE_SUMMARY_V1.md"
+    },
+    {
+      "anchor": null,
+      "document": "RESEARCHER_DECISION_RECORD_V1.md",
+      "target": "docs/acceptance_v1/RESEARCHER_SIGNOFF_SHEET.md"
+    },
+    {
+      "anchor": null,
+      "document": "RESEARCHER_DECISION_RECORD_V1.md",
+      "target": "docs/acceptance_v1/C02_C04_C07_C08_RATIONALE_ADDENDUM.md"
+    },
+    {
+      "anchor": null,
+      "document": "RESEARCHER_DECISION_RECORD_V1.md",
+      "target": "docs/acceptance_v1/LEVEL1_ACCEPTANCE_UPDATED.md"
+    },
+    {
+      "anchor": null,
+      "document": "RESEARCHER_DECISION_RECORD_V1.md",
+      "target": "docs/acceptance_v1/REMAINING_SIGNOFF_ACTIONS.md"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "docs/acceptance_v1/RESEARCHER_DECISION_RECORD_V1.md"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "config/scenario.json"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "config/provenance.csv"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "config/E2_SKEW_EXPLORATORY.json"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "references/star_library_18.csv"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "references/representative_STAR_five_unapproved.csv"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "references/Huang_et_al_2019.pdf"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "config/research_contract_v2_BALANCED_REVIEW.json"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "config/E2_SKEW_EXPLORATORY.json"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "data/research_cost_BALANCED_A320_ATR72_144_V2_REVIEW.csv"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "data/e2/costs_E2_EXPLORATORY.csv"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "tsn_sim/objectives.py"
+    },
+    {
+      "anchor": "c03--cơ-cấu-aircraft-và-vị-trí-proxy-theo-id",
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "docs/acceptance_v1/C01_C11_DECISION_MATRIX.md"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "results/scientific_review/SCIENTIFIC_RESULTS_EXPLORATORY.json"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "results/scientific_review/COST_COMPONENTS_EXPLORATORY.csv"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "results/scientific_review/verification/cost_case_oracle.json"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "docs/SCIENTIFIC_REVIEW_REPORT.md"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "tsn_sim/baselines.py"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "results/e1_e2_audit/BASELINE_CONSISTENCY_EXPLORATORY.csv"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "results/e2_exploratory/E2_ROUNDING_EXPLORATORY.csv"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "references/Huang_et_al_2019.pdf"
+    },
+    {
+      "anchor": "c08--l-j-trọng-số-và-bất-nhất-nguồn",
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "docs/acceptance_v1/C01_C11_DECISION_MATRIX.md"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "results/e1_e2_audit/AUDIT_RESULTS_EXPLORATORY.json"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "docs/acceptance_v1/RESEARCHER_DECISION_RECORD_V1.md"
+    },
+    {
+      "anchor": null,
+      "document": "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+      "target": "docs/acceptance_v1/REMAINING_SIGNOFF_ACTIONS.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL1_ACCEPTANCE_UPDATED.md",
+      "target": "docs/acceptance_v1/RESEARCHER_DECISION_RECORD_V1.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL1_ACCEPTANCE_UPDATED.md",
+      "target": "docs/acceptance_v1/C02_C04_C07_C08_RATIONALE_ADDENDUM.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL1_ACCEPTANCE_UPDATED.md",
+      "target": "docs/acceptance_v1/LEVEL2_SUPERVISOR_DRAFT_RELEASE.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL1_ACCEPTANCE_UPDATED.md",
+      "target": "docs/acceptance_v1/verification/decision_update_v1/FINAL_DECISION_UPDATE_VERIFICATION.json"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/acceptance_v1/RESEARCHER_DECISION_RECORD_V1.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/acceptance_v1/C02_C04_C07_C08_RATIONALE_ADDENDUM.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/acceptance_v1/LEVEL1_ACCEPTANCE_UPDATED.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/acceptance_v1/REMAINING_SIGNOFF_ACTIONS.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "references/Huang_et_al_2019.pdf"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "config/research_contract_v2_BALANCED_REVIEW.json"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "config/E2_SKEW_EXPLORATORY.json"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/E2_RESEARCH_REPORT.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/scientific_review/SCIENTIFIC_RESULTS_EXPLORATORY.json"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/scientific_review/verification/phase1_oracle.json"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/HUANG_STEP02_DISCREPANCIES.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/e1_e2_audit/AUDIT_RESULTS_EXPLORATORY.json"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/STEP03_METHOD_DECISIONS.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/E2_RESEARCH_REPORT.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/scientific_review/verification/FINAL_SCIENTIFIC_VERIFICATION.json"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/verification/FINAL_REPORT_PACKAGE_VERIFICATION.json"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/acceptance_v1/verification/PRE_ACCEPTANCE_MANIFEST.json"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/acceptance_v1/verification/FINAL_TECHNICAL_VERIFICATION.json"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/acceptance_v1/verification/ARTIFACT_CONSISTENCY.json"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/acceptance_v1/verification/decision_update_v1/PRE_DECISION_UPDATE_MANIFEST.json"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/acceptance_v1/verification/decision_update_v1/FINAL_DECISION_UPDATE_VERIFICATION.json"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/COMPARISON_EXPLORATORY.csv"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/FAIRNESS_GROUPS_EXPLORATORY.csv"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/FAIRNESS_SUMMARY_EXPLORATORY.csv"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/scientific_review/UNUSED_DEGRADED_SLOTS_EXPLORATORY.csv"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/UTILIZATION_EXPLORATORY.csv"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/RECOVERY_SECTOR_EXPLORATORY.csv"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/RECOVERY_GROUP_EXPLORATORY.csv"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/BETA_COST_L_EXPLORATORY.csv"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/scientific_review/verification/cost_case_oracle.json"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/HUANG_STEP02_DISCREPANCIES.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/SCIENTIFIC_REVIEW_REPORT.md"
+    },
+    {
+      "anchor": "c08--l-j-trọng-số-và-bất-nhất-nguồn",
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/acceptance_v1/C01_C11_DECISION_MATRIX.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/acceptance_v1/RESEARCH_ASSUMPTIONS_AND_LIMITATIONS.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "references/Huang_et_al_2019.pdf"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/acceptance_v1/C02_C04_C07_C08_RATIONALE_ADDENDUM.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/acceptance_v1/verification/decision_update_v1/USER_DECISION_REQUEST.txt"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/acceptance_v1/RESEARCHER_DECISION_RECORD_V1.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/SCIENTIFIC_RESEARCH_ACCEPTANCE_PENDING.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/acceptance_v1/RESEARCHER_DECISION_RECORD_V1.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/acceptance_v1/REMAINING_SIGNOFF_ACTIONS.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/acceptance_v1/LEVEL2_REPORT_RELEASE_REVIEW.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/figures/F01_COST_TD_COMPARISON.png"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/figures/F01_COST_TD_COMPARISON.svg"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/figures/F02_E1_EMIT_GROUP_DYNAMICS.png"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/figures/F02_E1_EMIT_GROUP_DYNAMICS.svg"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/figures/F03_E1_RATE_GROUP_DYNAMICS.png"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/figures/F03_E1_RATE_GROUP_DYNAMICS.svg"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/figures/F04_E1_NEEDSTAR_GROUP_DYNAMICS.png"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/figures/F04_E1_NEEDSTAR_GROUP_DYNAMICS.svg"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/figures/F05_E2_EMIT_GROUP_DYNAMICS.png"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/figures/F05_E2_EMIT_GROUP_DYNAMICS.svg"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/figures/F06_E2_RATE_GROUP_DYNAMICS.png"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/figures/F06_E2_RATE_GROUP_DYNAMICS.svg"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/figures/F07_E2_NEEDSTAR_GROUP_DYNAMICS.png"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/figures/F07_E2_NEEDSTAR_GROUP_DYNAMICS.svg"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/figures/F08_COST_L_BETA_POINTS.png"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/figures/F08_COST_L_BETA_POINTS.svg"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/figures/F09_BETA_RESPONSE.png"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "results/report_package_v1/figures/F09_BETA_RESPONSE.svg"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/SCIENTIFIC_REVIEW_REPORT.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/E1_E2_AUDIT_REPORT.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/E2_RESEARCH_REPORT.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/TSN_RESEARCH_CONTRACT_R1_R6_v1_REVIEW.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "config/research_contract_v2_BALANCED_REVIEW.json"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/SCIENTIFIC_RESEARCH_ACCEPTANCE_PENDING.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "RESEARCH_CONTRACT_V1_APPROVAL_DRAFT.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/acceptance_v1/RESEARCHER_DECISION_RECORD_V1.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/acceptance_v1/C02_C04_C07_C08_RATIONALE_ADDENDUM.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/acceptance_v1/LEVEL1_ACCEPTANCE_UPDATED.md"
+    },
+    {
+      "anchor": null,
+      "document": "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+      "target": "docs/acceptance_v1/REMAINING_SIGNOFF_ACTIONS.md"
+    },
+    {
+      "anchor": null,
+      "document": "REMAINING_SIGNOFF_ACTIONS.md",
+      "target": "docs/acceptance_v1/RESEARCHER_DECISION_RECORD_V1.md"
+    },
+    {
+      "anchor": null,
+      "document": "REMAINING_SIGNOFF_ACTIONS.md",
+      "target": "docs/acceptance_v1/C02_C04_C07_C08_RATIONALE_ADDENDUM.md"
+    },
+    {
+      "anchor": null,
+      "document": "REMAINING_SIGNOFF_ACTIONS.md",
+      "target": "docs/acceptance_v1/CLAIMS_AND_EVIDENCE_MATRIX.md"
+    },
+    {
+      "anchor": null,
+      "document": "REMAINING_SIGNOFF_ACTIONS.md",
+      "target": "docs/acceptance_v1/LEVEL2_SUPERVISOR_DRAFT_RELEASE.md"
+    }
+  ],
+  "final_research_release_authorized": false,
+  "formal_signature_date": null,
+  "frozen_artifacts": {
+    "arithmetic_checks": 1356,
+    "failures": 0,
+    "figures": 9,
+    "plotted_values": 1218,
+    "raw_input_frozen_schedule_checks": 6666,
+    "table_rows": 533,
+    "tables": 10,
+    "visual_reviews": "Historical9PNGreviews; images unchanged, no new visual review claimed."
+  },
+  "historical_unit_tests_passed": 233,
+  "level1_status": "PARTIALLY_ACCEPTED_WITH_CONDITIONS_PENDING_FOUR_DECISIONS",
+  "local_links_and_anchors_checked": 115,
+  "new_addendum_frozen_numeric_values_checked": 72,
+  "new_files_sha256": {
+    "docs/acceptance_v1/C02_C04_C07_C08_RATIONALE_ADDENDUM.md": "9034deffcdcd433e7212fd27dcbd3621e50cda14882e72f9399cc224ec232295",
+    "docs/acceptance_v1/LEVEL1_ACCEPTANCE_UPDATED.md": "8f7f8477646630ab26ab5c4b451d8c72366f711ed1637ec63d002579d37e3acc",
+    "docs/acceptance_v1/LEVEL2_SUPERVISOR_DRAFT_RELEASE.md": "5cc8415814e55aa539e2f069a105065af94de20e3ed5a997f0f61bd36757492f",
+    "docs/acceptance_v1/REMAINING_SIGNOFF_ACTIONS.md": "cc10d5d4407a342ddc3788cc4962ef124b37bd8e16d243a2c34b7b731dd8522e",
+    "docs/acceptance_v1/RESEARCHER_DECISION_RECORD_V1.md": "d9267e17b7d3bafaeb2ec976254850dc21079307d5c7bae4658718b81a7d125e",
+    "docs/acceptance_v1/verification/decision_update_v1/DOSSIER_READ_INDEX.json": "9651482acbc6b313926b127858046d65bcb2c107085f9b456de2666fb563b1f4",
+    "docs/acceptance_v1/verification/decision_update_v1/FROZEN_ARTIFACT_CHECK.log": "8cc32fe7d30088334b0712b12c9a499029cc9d5943b21b55c47082bf424f8ca2",
+    "docs/acceptance_v1/verification/decision_update_v1/PRE_DECISION_UPDATE_MANIFEST.json": "a50047062dcb3053f37d184431609e3265cfc228ebd19f2c12f7fad7a638bd9d",
+    "docs/acceptance_v1/verification/decision_update_v1/REQUEST_PROVENANCE.json": "5c201e216a15e62de26e97047ffc6ff99f8259616b6d979cb87839cfeb9dcccf",
+    "docs/acceptance_v1/verification/decision_update_v1/USER_DECISION_REQUEST.txt": "b701f4a8630bca86183afad42d0e87995804875894c39185be8be25499b97d70",
+    "docs/acceptance_v1/verification/decision_update_v1/WORK_PLAN.md": "974c528ade955c996abb26c6ee66c5f5b05d2664ad620b25fc14db66ded7b977",
+    "docs/acceptance_v1/verification/decision_update_v1/verify_decision_update.py": "700fabfd131b4562e6d6790de208b8bb016f497ae850c1d0836262dc186c48d2"
+  },
+  "new_optimizer_run": false,
+  "new_requested_documents": [
+    "RESEARCHER_DECISION_RECORD_V1.md",
+    "C02_C04_C07_C08_RATIONALE_ADDENDUM.md",
+    "LEVEL1_ACCEPTANCE_UPDATED.md",
+    "LEVEL2_SUPERVISOR_DRAFT_RELEASE.md",
+    "REMAINING_SIGNOFF_ACTIONS.md"
+  ],
+  "new_scientific_experiment": false,
+  "new_simulation_results": false,
+  "new_unit_test_run": false,
+  "old_document_or_code_or_input_changed": false,
+  "old_result_writers_called": false,
+  "pending_final_release": "C12_FINAL_RESEARCH_CONCLUSIONS",
+  "pending_items": [
+    "C02",
+    "C04",
+    "C07",
+    "C08"
+  ],
+  "post_manifest_sha256": "934fd3637840ecf107267bc744b9e2038e85c9fa4a7d73c211e9eaeecd08caf7",
+  "protected_file_count": 332,
+  "protected_file_mismatches": [],
+  "research_status": "EXPLORATORY_NOT_FINAL",
+  "researcher_signature": null,
+  "source_dossier_files_read": 27,
+  "supervisor_QA_count": 18,
+  "supervisor_approval": null,
+  "supervisor_draft_discussion_authorized": true,
+  "supervisor_existing_tables_identical": true,
+  "technical_document_check": "PASS"
+}

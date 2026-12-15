@@ -1,0 +1,14 @@
+﻿id,field,evidence_class,value_or_basis,source,status
+P01,period_length_min,USER_APPROVED_SYNTHETIC,60 minutes,"user conversation, 2026-10-25",LOCKED
+P02,sector_normal,USER_APPROVED_SYNTHETIC,23 flights/period,"user conversation, 2026-10-25",LOCKED
+P03,sector_reduced,USER_APPROVED_SYNTHETIC,"12 flights/period during j=2,3","user conversation, 2026-10-25",LOCKED
+P04,group_caps,USER_APPROVED_SYNTHETIC,"5,5,5,4,4","user conversation, 2026-10-25",LOCKED
+P05,group_demand,USER_APPROVED_SYNTHETIC,"4,4,4,3,3 across j=0..7","user conversation, 2026-10-25",LOCKED
+P06,shared_budget_and_rho,USER_APPROVED_SYNTHETIC,"B45=8, rho=0.5, no borrowing","user conversation, 2026-10-25",LOCKED
+P07,demand_and_evaluation_windows,USER_APPROVED_SYNTHETIC,"8 demand periods, 12 total periods","user conversation, 2026-10-25",LOCKED
+P08,arrival_requested_times,MODEL_DESIGN_CANDIDATE,stratified midpoint + group offsets,TSN_DATA_01_v0_2/scenario_draft.json,PROVISIONAL
+P09,research_gates,CALCULATED_FROM_AIP_REFERENCE,"M_G1..M_G5, abstract research gates",TSN_COR_05/ENTRY_GATE_ASSUMPTIONS.md,REFERENCE_ONLY
+P10,representative_STAR,AIP_STAR_WITH_RESEARCH_SELECTION,one candidate STAR per group,TSN_DATA_01_v0_2/active_routes_draft_5.csv,REFERENCE_NOT_APPROVED
+P11,VDTI_via_SAPEN,USER_VERIFIED,route reference; not automatically an assigned flight,"user conversation, 2026-10-25",REFERENCE_ONLY
+P12,travel_time_ETOT_CTOT,DEFERRED,not a mandatory field in this flow-allocation phase,"user direction to focus on flow allocation, 2026-10-25",OUT_OF_SCOPE
+P13,aircraft_class_cost_L_J,DEFERRED,not frozen for TSN; metric contract required,S06 reserved as readonly source; Huang 2019,PENDING

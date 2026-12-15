@@ -1,0 +1,44 @@
+{
+  "alpha": 1,
+  "beta_sweep": {
+    "betas": [
+      1,
+      3,
+      10,
+      30,
+      100,
+      300,
+      1000
+    ],
+    "capacity": 12,
+    "methods": [
+      "EMIT",
+      "RATE",
+      "NEED_STAR"
+    ]
+  },
+  "capacity_sweep": {
+    "beta": 1,
+    "capacity": [
+      4,
+      22
+    ],
+    "scenarios": [
+      "E1",
+      "E2"
+    ]
+  },
+  "code_sha256": "137d03e78f0e03cf43339385d0db778085f9f67b74539f6bec2bbe049e3cb31f",
+  "decision_record": "docs/DECISIONS_20261027_TSN_LIVE.md",
+  "input_sha256": {
+    "cohort": "078dddca92b091f688c91acc7b65b8f3dd35cc9c8a76a7751c3d27ff5d828f37",
+    "config/scenario.json": "55b6d4c9a447460190c2c8a8c4a399a0e68fd87b22f0195a51081a33a3d40bda",
+    "contract": "d47ddf6c5e7f2db3a151606e3202bd8551ed2c48c855a5efbea93f7d99b2de2e",
+    "cost": "e006df37fd539f7fe126fb0f0d49c1066c17031335bf08b7a00ba748058fc9c4",
+    "data/capacity_by_period.csv": "7d4c2bd3866e8436ed0a82c1259009e950906728ad6b3ef13d58426b11707615",
+    "data/flights_E1_timing_provisional_144.csv": "7e71b2ef30e2bffb1cc97473bcc19f0cf9c5605b9ea774051927a3ea07406bf6",
+    "data/groups.csv": "df9a7599ef2d7c83244c32c69834aceef13a67687c9b2ff8117aacc7854e15a0"
+  },
+  "metrics_note": "Cost_ctl/L/J on the frozen control cohort; *_excess = vs all-normal schedule of the same requests (replaces AF).",
+  "research_status": "EXPLORATORY_NOT_FINAL_LIVE_RECOMPUTED"
+}

@@ -1,0 +1,163 @@
+{
+  "figure_count": 9,
+  "figure_file_count": 18,
+  "figure_files_identical_two_runs": 18,
+  "figure_files_sha256": {
+    "results/report_package_v1/figures/F01_COST_TD_COMPARISON.png": "f4700e2a97673687cd1bec976060f625b188ef42076e720aca87a815a1c94e59",
+    "results/report_package_v1/figures/F01_COST_TD_COMPARISON.svg": "64e5861e9d12b18e7dd08769740f85e88e9b04c18135cb51add7d3bb6a0c87a6",
+    "results/report_package_v1/figures/F02_E1_EMIT_GROUP_DYNAMICS.png": "52b8b38b88d26e5b22748fb69934bbe28105b3c29e2382661e3f71674dbb2f4c",
+    "results/report_package_v1/figures/F02_E1_EMIT_GROUP_DYNAMICS.svg": "055a519b90233ac63571ac543da3984c2f78bdcefe4bf60b194796f1904e877d",
+    "results/report_package_v1/figures/F03_E1_RATE_GROUP_DYNAMICS.png": "8fdeb420bf2deae22e44c8d1104ad484382d629b2d9feaba444f6e5b5aec86e7",
+    "results/report_package_v1/figures/F03_E1_RATE_GROUP_DYNAMICS.svg": "f58081b3a4087ceed2bfc597b15c9a2d331005d98b821d6b52a0709311c8c159",
+    "results/report_package_v1/figures/F04_E1_NEEDSTAR_GROUP_DYNAMICS.png": "64fd923e9a124eb6b4e913d5fb9b01fe8be7e18f88a7672062e076b877da46bb",
+    "results/report_package_v1/figures/F04_E1_NEEDSTAR_GROUP_DYNAMICS.svg": "e61ddbf3ba443ef0a9214b86655cef97c8b86eaaed69652c061cad7f77379e4c",
+    "results/report_package_v1/figures/F05_E2_EMIT_GROUP_DYNAMICS.png": "06cdbbe9ff4c5f0f8d43c39d9ec745a70e28b93c3832a1b6eb6a25751462c764",
+    "results/report_package_v1/figures/F05_E2_EMIT_GROUP_DYNAMICS.svg": "bd5ecc76bb9fba832dbf975c313c6dbb7de06c4af3ee2503b80ef71b9e24541a",
+    "results/report_package_v1/figures/F06_E2_RATE_GROUP_DYNAMICS.png": "3cbb18633501488d1e027ed3abe57a2d55afe21c9a3763b830654c3b1320f3d7",
+    "results/report_package_v1/figures/F06_E2_RATE_GROUP_DYNAMICS.svg": "429cdf55b628dbe3e11e26d3db39df7b20e73d0e7b212af3b2cda07e8ab2ad45",
+    "results/report_package_v1/figures/F07_E2_NEEDSTAR_GROUP_DYNAMICS.png": "fdfc496e24948e0ca7c9b4341aac15fa7889b28bec344795eea20f9dcc566bf8",
+    "results/report_package_v1/figures/F07_E2_NEEDSTAR_GROUP_DYNAMICS.svg": "6dac6609f5dfb678ef329b0b707dc14b36a4105715a84401e0dda82ad0b5d1ca",
+    "results/report_package_v1/figures/F08_COST_L_BETA_POINTS.png": "e1a96ffbfb8f0892a887a31b9eec00ada9c6fab8e53e7acc4f50b73b9d393d68",
+    "results/report_package_v1/figures/F08_COST_L_BETA_POINTS.svg": "b4078fc6931ddf1f2ad932fdfbfa4c877814b418fbc82db1ab5fe3a8f43cf378",
+    "results/report_package_v1/figures/F09_BETA_RESPONSE.png": "5cae94b8b868342a1318c0723df2ed5c3593e7d291cec8437c125a9f8fe273a7",
+    "results/report_package_v1/figures/F09_BETA_RESPONSE.svg": "2357c01f78c90cfdf1a9aa83a49bce09272e5ea7ea83e17bbc9de95943fe4754"
+  },
+  "figures": [
+    {
+      "dimensions": [
+        2400,
+        1800
+      ],
+      "figure_id": "F01_COST_TD_COMPARISON",
+      "source_values_match": true,
+      "status_stamp_pixels_top_bottom": [
+        1851,
+        1603
+      ],
+      "units_calculation_provenance_present": true,
+      "visual_review": "PASS: native PNG inspected; titles, axes, legends, sources and status legible"
+    },
+    {
+      "dimensions": [
+        2400,
+        1800
+      ],
+      "figure_id": "F02_E1_EMIT_GROUP_DYNAMICS",
+      "source_values_match": true,
+      "status_stamp_pixels_top_bottom": [
+        1851,
+        1603
+      ],
+      "units_calculation_provenance_present": true,
+      "visual_review": "PASS: native PNG inspected; titles, axes, legends, sources and status legible"
+    },
+    {
+      "dimensions": [
+        2400,
+        1800
+      ],
+      "figure_id": "F03_E1_RATE_GROUP_DYNAMICS",
+      "source_values_match": true,
+      "status_stamp_pixels_top_bottom": [
+        1851,
+        1603
+      ],
+      "units_calculation_provenance_present": true,
+      "visual_review": "PASS: native PNG inspected; titles, axes, legends, sources and status legible"
+    },
+    {
+      "dimensions": [
+        2400,
+        1800
+      ],
+      "figure_id": "F04_E1_NEEDSTAR_GROUP_DYNAMICS",
+      "source_values_match": true,
+      "status_stamp_pixels_top_bottom": [
+        1851,
+        1603
+      ],
+      "units_calculation_provenance_present": true,
+      "visual_review": "PASS: native PNG inspected; titles, axes, legends, sources and status legible"
+    },
+    {
+      "dimensions": [
+        2400,
+        1800
+      ],
+      "figure_id": "F05_E2_EMIT_GROUP_DYNAMICS",
+      "source_values_match": true,
+      "status_stamp_pixels_top_bottom": [
+        1851,
+        1603
+      ],
+      "units_calculation_provenance_present": true,
+      "visual_review": "PASS: native PNG inspected; titles, axes, legends, sources and status legible"
+    },
+    {
+      "dimensions": [
+        2400,
+        1800
+      ],
+      "figure_id": "F06_E2_RATE_GROUP_DYNAMICS",
+      "source_values_match": true,
+      "status_stamp_pixels_top_bottom": [
+        1851,
+        1603
+      ],
+      "units_calculation_provenance_present": true,
+      "visual_review": "PASS: native PNG inspected; titles, axes, legends, sources and status legible"
+    },
+    {
+      "dimensions": [
+        2400,
+        1800
+      ],
+      "figure_id": "F07_E2_NEEDSTAR_GROUP_DYNAMICS",
+      "source_values_match": true,
+      "status_stamp_pixels_top_bottom": [
+        1851,
+        1603
+      ],
+      "units_calculation_provenance_present": true,
+      "visual_review": "PASS: native PNG inspected; titles, axes, legends, sources and status legible"
+    },
+    {
+      "dimensions": [
+        2400,
+        1800
+      ],
+      "figure_id": "F08_COST_L_BETA_POINTS",
+      "source_values_match": true,
+      "status_stamp_pixels_top_bottom": [
+        1851,
+        1603
+      ],
+      "units_calculation_provenance_present": true,
+      "visual_review": "PASS: native PNG inspected; titles, axes, legends, sources and status legible"
+    },
+    {
+      "dimensions": [
+        2400,
+        1800
+      ],
+      "figure_id": "F09_BETA_RESPONSE",
+      "source_values_match": true,
+      "status_stamp_pixels_top_bottom": [
+        1851,
+        1603
+      ],
+      "units_calculation_provenance_present": true,
+      "visual_review": "PASS: native PNG inspected; titles, axes, legends, sources and status legible"
+    }
+  ],
+  "metadata_source_units_calculation_labels_verified": true,
+  "new_simulation_run": false,
+  "protected_old_files_unchanged": 243,
+  "renderer_script_sha256": "1f45b060b0e28939d1e7028b7e2ac432a03b73bc2cf25cf5049f427a5b508aa3",
+  "research_approval_granted": false,
+  "research_status": "EXPLORATORY_NOT_FINAL",
+  "source_report_sha256": "7ad116b58a246ff6ea7fb05cc9c9e3465a3c34cc41fbbce4b1d885e74822ae65",
+  "source_values_verified": true,
+  "verification_script_sha256": "c6f7a9e21155d95ca95f6000257f26f29ec03c4de9412a9140c74d39a29b4226",
+  "visual_review_count": 9
+}

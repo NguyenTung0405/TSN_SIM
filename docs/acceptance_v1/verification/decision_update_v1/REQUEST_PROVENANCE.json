@@ -1,0 +1,25 @@
+{
+  "C01": "RESEARCHER_CONFIRMED_IN_PRINCIPLE",
+  "C12_scope": "SUPERVISOR_EXPLORATORY_DRAFT_DISCUSSION_ONLY",
+  "conditional_acceptance": [
+    "C03",
+    "C05",
+    "C06",
+    "C09",
+    "C10",
+    "C11"
+  ],
+  "final_research_release_authorized": false,
+  "formal_signature_date": null,
+  "pending_rationale_decisions": [
+    "C02",
+    "C04",
+    "C07",
+    "C08"
+  ],
+  "research_status": "EXPLORATORY_NOT_FINAL",
+  "researcher_signature": null,
+  "source": "Current user attached request: grouped conditional acceptance and DRAFT discussion permission",
+  "source_sha256": "b701f4a8630bca86183afad42d0e87995804875894c39185be8be25499b97d70",
+  "supervisor_approval": null
+}

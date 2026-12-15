@@ -1,0 +1,32 @@
+/* Thanh trên chung của mọi trang E-MIT (câu chuyện, S06, Tân Sơn Nhất, hồ sơ kỹ thuật).
+   Cần theme.css (hoặc :root có đủ biến màu). Trang Tân Sơn Nhất phải chạy khi mở file trực tiếp nên
+   chép nguyên khối giữa hai dấu mốc vào styles.css của nó; test kiểm hai bản giống hệt nhau. */
+/* topbar:begin */
+.top { position: relative; display: flex; align-items: center; gap: 18px; padding: 10px 22px; background: var(--surface); border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: center; gap: 9px; color: var(--ink); text-decoration: none; font-size: 18px; letter-spacing: .3px; white-space: nowrap; }
+.brand b { white-space: nowrap; }
+.logo { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 9px; background: var(--emit); color: #fff; font-size: 16px; }
+.acts { display: flex; gap: 2px; margin: 0 auto; flex-wrap: nowrap; justify-content: center; }
+.act { display: flex; align-items: center; gap: 6px; padding: 6px 10px 6px 6px; border: 1px solid transparent; border-radius: 999px; background: transparent; color: var(--ink-3); font: inherit; font-size: 14px; cursor: pointer; text-decoration: none; white-space: nowrap; }
+.act b { display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid var(--line-strong); font-size: 12px; font-weight: 600; }
+.act:hover { background: var(--surface-2); }
+.act.done { color: var(--ink-2); } .act.done b { background: var(--ink-3); border-color: var(--ink-3); color: var(--surface); }
+.act.on { color: var(--ink); border-color: var(--line-strong); background: var(--surface-2); font-weight: 600; }
+.act.on b { background: var(--emit); border-color: var(--emit); color: #fff; }
+.theme { display: flex; align-items: center; gap: 8px; padding: 7px 12px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--surface); color: var(--ink); font: inherit; font-size: 13.5px; cursor: pointer; }
+.theme:hover { background: var(--surface-2); }
+.theme .lbl { white-space: nowrap; }
+.theme .ico { width: 14px; height: 14px; border-radius: 50%; background: var(--ink); box-shadow: inset -4px -2px 0 0 var(--surface); }
+:root[data-theme="light"] .theme .ico { background: var(--weather); box-shadow: 0 0 0 3px var(--weather-soft); }
+.top .tools { display: flex; gap: 8px; }
+.acts[hidden] + .tools { margin-left: auto; }
+.progress { position: absolute; left: 0; bottom: -1px; height: 3px; width: 100%; background: transparent; }
+.progress i { display: block; height: 100%; width: calc(var(--p, 0) * 100%); background: var(--emit); transition: width .35s ease; }
+@media (max-width: 1100px) { .top { gap: 10px; padding: 10px 14px; } .act { padding: 6px 8px 6px 5px; } .act b { width: 20px; height: 20px; } }
+@media (max-width: 900px) {
+  .top { flex-wrap: wrap; gap: 8px 10px; padding: 8px 12px; }
+  .acts { order: 3; width: 100%; margin: 0; justify-content: flex-start; }
+  .act span { display: none; } .act.on span { display: inline; }
+  .theme .lbl { display: none; }
+}
+/* topbar:end */

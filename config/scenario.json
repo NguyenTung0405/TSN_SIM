@@ -1,0 +1,71 @@
+{
+  "scenario_id": "TSN_PA_A_E1_FLOW144_V03",
+  "dataset_version": "v0.3-review",
+  "scope": "TSN_SIM_ONLY_NO_S06_MODIFICATION",
+  "model_level": "SYNTHETIC_FLOW_ALLOCATION_ONLY",
+  "target_sector": "TSN_ARR",
+  "destination": "VVTS",
+  "runway_reference": "25L/R",
+  "aip_reference_date": "2026-10-01",
+  "aip_status": "REFERENCE_VINTAGE_NOT_REAL_TRAFFIC",
+  "airspace_context": "VVLT RWY 23L reference only; not simulated",
+  "group_policy": "PA_A_5_GROUPS",
+  "admission_event": "ABSTRACT_RESEARCH_GATE",
+  "time_unit": "minute",
+  "time_origin_min": 0,
+  "period_length_min": 60,
+  "active_demand_periods": 8,
+  "total_evaluation_periods": 12,
+  "demand_cutoff_min": 480,
+  "capacity_restore_min": 240,
+  "evaluation_limit_min": 720,
+  "normal_sector_capacity_per_period": 23,
+  "reduced_sector_capacity_per_period": 12,
+  "reduced_periods_zero_based": [
+    2,
+    3
+  ],
+  "normal_group_caps": {
+    "G1": 5,
+    "G2": 5,
+    "G3": 5,
+    "G4": 4,
+    "G5": 4
+  },
+  "demand_per_active_period_by_group": {
+    "G1": 4,
+    "G2": 4,
+    "G3": 4,
+    "G4": 3,
+    "G5": 3
+  },
+  "shared_budget_g4_g5_per_period": 8,
+  "split_rho_g4": 0.5,
+  "rho_policy": "FIXED_PRECOMMITTED_NO_G4_G5_BORROWING",
+  "period_interval": "LEFT_CLOSED_RIGHT_OPEN",
+  "flight_order": "REQUEST_TIME_THEN_FLIGHT_ID",
+  "demand_timing": {
+    "rule_id": "MIDPOINT_STRATIFIED_STAGGER_V02",
+    "formula": "60*j+(r+0.5)*60/D_i+offset_i; j=0..7; r=0..D_i-1",
+    "offset_min_by_group": {
+      "G1": -2.0,
+      "G2": -1.0,
+      "G3": 0.0,
+      "G4": 1.0,
+      "G5": 2.0
+    },
+    "distribution_type": "DETERMINISTIC",
+    "approval_status": "PROVISIONAL_RESEARCHER_REVIEW_PENDING",
+    "purpose": "STATIC_DATA_QA_AND_FIRST_ENGINEERING_SMOKE_TEST_ONLY"
+  },
+  "flight_route_policy": "GROUP_ONLY_WITH_OPTIONAL_STAR_CONTEXT; STAR_SELECTION_NOT_OPERATIONALLY_VERIFIED",
+  "aircraft_passenger_cost": "EXCLUDED_FROM_INPUT_V03; COST_METRIC_NOT_YET_READY",
+  "tau_etot_ctot": "OUT_OF_SCOPE_IN_FIRST_TSNSIM_RUN",
+  "solver_and_scheduler_contract": "PENDING_IMPLEMENTATION_IN_INDEPENDENT_TSN_SIM",
+  "metric_L_J_contract": "PENDING_DEFINITION_BEFORE_COMPARATIVE_RESULTS",
+  "capacity_source_class": "USER_APPROVED_SYNTHETIC_NOT_PUBLISHED_ATS_CAPACITY",
+  "demand_source_class": "USER_APPROVED_SYNTHETIC_NOT_ACTUAL_TRAFFIC",
+  "input_release_status": "NUMERIC_SCENARIO_LOCKED_TIMING_PROVISIONAL_SIMULATION_NOT_RUN",
+  "reference_method": "Huang et al (2019) three-stage E-MIT; TSN implementation independent from S06",
+  "code_policy": "NEVER_MODIFY_IMPORT_OR_OVERWRITE_S06"
+}

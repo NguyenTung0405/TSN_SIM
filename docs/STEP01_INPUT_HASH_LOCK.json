@@ -1,0 +1,26 @@
+{
+  "config/scenario.json": {
+    "before_sha256": "55b6d4c9a447460190c2c8a8c4a399a0e68fd87b22f0195a51081a33a3d40bda",
+    "packaged_sha256": "55b6d4c9a447460190c2c8a8c4a399a0e68fd87b22f0195a51081a33a3d40bda"
+  },
+  "data/groups.csv": {
+    "before_sha256": "df9a7599ef2d7c83244c32c69834aceef13a67687c9b2ff8117aacc7854e15a0",
+    "packaged_sha256": "df9a7599ef2d7c83244c32c69834aceef13a67687c9b2ff8117aacc7854e15a0"
+  },
+  "data/capacity_by_period.csv": {
+    "before_sha256": "7d4c2bd3866e8436ed0a82c1259009e950906728ad6b3ef13d58426b11707615",
+    "packaged_sha256": "7d4c2bd3866e8436ed0a82c1259009e950906728ad6b3ef13d58426b11707615"
+  },
+  "data/flights_E1_timing_provisional_144.csv": {
+    "before_sha256": "7e71b2ef30e2bffb1cc97473bcc19f0cf9c5605b9ea774051927a3ea07406bf6",
+    "packaged_sha256": "7e71b2ef30e2bffb1cc97473bcc19f0cf9c5605b9ea774051927a3ea07406bf6"
+  },
+  "tests/validate_inputs.py": {
+    "before_sha256": "8c49a16bf414fa1f3edf0b2fa2a4da009b3a7d944d39be2784e0039971a00e99",
+    "packaged_sha256": "8c49a16bf414fa1f3edf0b2fa2a4da009b3a7d944d39be2784e0039971a00e99"
+  },
+  "tests/test_validator.py": {
+    "before_sha256": "8dab97095601756687d9bf4300b117a29e9c328fa8d7f9bd25aec29fa72ec092",
+    "packaged_sha256": "8dab97095601756687d9bf4300b117a29e9c328fa8d7f9bd25aec29fa72ec092"
+  }
+}

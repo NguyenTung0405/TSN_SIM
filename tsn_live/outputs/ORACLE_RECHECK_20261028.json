@@ -1,0 +1,115 @@
+{
+ "all_match": true,
+ "current_code_sha256": "137d03e78f0e03cf43339385d0db778085f9f67b74539f6bec2bbe049e3cb31f",
+ "note": "Re-evaluation (not re-enumeration) of each stored oracle optimum and the E-MIT objective with the current code. Files stamped with an older hash were enumerated before engine.py changed only in text strings and the hash definition; the tsn_sim scheduler and metrics are unchanged.",
+ "rows": [
+  {
+   "file": "ORACLE_E1_cap12.json",
+   "match": true,
+   "recomputed_emit_J": 393012.9666666667,
+   "recomputed_min_J": 393012.9666666667,
+   "stored_code_sha256": "8b855c39bcb0",
+   "stored_emit_J": 393012.9666666667,
+   "stored_min_J": 393012.9666666667
+  },
+  {
+   "file": "ORACLE_E1_cap16.json",
+   "match": true,
+   "recomputed_emit_J": 188382.16666666666,
+   "recomputed_min_J": 188382.16666666666,
+   "stored_code_sha256": "137d03e78f0e",
+   "stored_emit_J": 188382.16666666666,
+   "stored_min_J": 188382.16666666666
+  },
+  {
+   "file": "ORACLE_E1_cap19.json",
+   "match": true,
+   "recomputed_emit_J": 128615.83333333333,
+   "recomputed_min_J": 127401.43333333333,
+   "stored_code_sha256": "137d03e78f0e",
+   "stored_emit_J": 128615.83333333333,
+   "stored_min_J": 127401.43333333333
+  },
+  {
+   "file": "ORACLE_E1_cap20.json",
+   "match": true,
+   "recomputed_emit_J": 125925.43333333333,
+   "recomputed_min_J": 124881.83333333333,
+   "stored_code_sha256": "137d03e78f0e",
+   "stored_emit_J": 125925.43333333333,
+   "stored_min_J": 124881.83333333333
+  },
+  {
+   "file": "ORACLE_E1_cap21.json",
+   "match": true,
+   "recomputed_emit_J": 123841.23333333334,
+   "recomputed_min_J": 122797.63333333333,
+   "stored_code_sha256": "137d03e78f0e",
+   "stored_emit_J": 123841.23333333334,
+   "stored_min_J": 122797.63333333333
+  },
+  {
+   "file": "ORACLE_E1_cap22.json",
+   "match": true,
+   "recomputed_emit_J": 123114.56666666667,
+   "recomputed_min_J": 122070.96666666666,
+   "stored_code_sha256": "137d03e78f0e",
+   "stored_emit_J": 123114.56666666667,
+   "stored_min_J": 122070.96666666666
+  },
+  {
+   "file": "ORACLE_E1_cap5.json",
+   "match": true,
+   "recomputed_emit_J": 1023692.3666666667,
+   "recomputed_min_J": 1020315.7666666667,
+   "stored_code_sha256": "137d03e78f0e",
+   "stored_emit_J": 1023692.3666666667,
+   "stored_min_J": 1020315.7666666667
+  },
+  {
+   "file": "ORACLE_E1_cap8.json",
+   "match": true,
+   "recomputed_emit_J": 715780.5,
+   "recomputed_min_J": 715780.5,
+   "stored_code_sha256": "137d03e78f0e",
+   "stored_emit_J": 715780.5,
+   "stored_min_J": 715780.5
+  },
+  {
+   "file": "ORACLE_E2_cap12.json",
+   "match": true,
+   "recomputed_emit_J": 547986.3333333334,
+   "recomputed_min_J": 547986.3333333334,
+   "stored_code_sha256": "8b855c39bcb0",
+   "stored_emit_J": 547986.3333333334,
+   "stored_min_J": 547986.3333333334
+  },
+  {
+   "file": "ORACLE_E2_cap16.json",
+   "match": true,
+   "recomputed_emit_J": 188202.73333333334,
+   "recomputed_min_J": 188202.73333333334,
+   "stored_code_sha256": "137d03e78f0e",
+   "stored_emit_J": 188202.73333333334,
+   "stored_min_J": 188202.73333333334
+  },
+  {
+   "file": "ORACLE_E2_cap19.json",
+   "match": true,
+   "recomputed_emit_J": 146537.73333333334,
+   "recomputed_min_J": 144801.73333333334,
+   "stored_code_sha256": "137d03e78f0e",
+   "stored_emit_J": 146537.73333333334,
+   "stored_min_J": 144801.73333333334
+  },
+  {
+   "file": "ORACLE_E2_cap8.json",
+   "match": true,
+   "recomputed_emit_J": 988154.8,
+   "recomputed_min_J": 987731.4,
+   "stored_code_sha256": "137d03e78f0e",
+   "stored_emit_J": 988154.8,
+   "stored_min_J": 987731.4
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+  "aircraft_proxy": {
+    "assignment": {
+      "ATR72_group_total_rule": "Hamilton proportional to E2 demand, lexicographic ties: 5,4,4,2,1",
+      "ATR72_groups_by_period_zero_based": [
+        [
+          "G1",
+          "G2"
+        ],
+        [
+          "G3",
+          "G1"
+        ],
+        [
+          "G2",
+          "G3"
+        ],
+        [
+          "G1",
+          "G4"
+        ],
+        [
+          "G2",
+          "G3"
+        ],
+        [
+          "G1",
+          "G5"
+        ],
+        [
+          "G2",
+          "G4"
+        ],
+        [
+          "G3",
+          "G1"
+        ]
+      ],
+      "flights_per_demand_period": {
+        "A320": 16,
+        "ATR72": 2
+      },
+      "selection_rule": "sort (requested_min,flight_id); index=(prior selected occurrences+sorted group index)%group demand"
+    },
+    "cost_inputs_csv": "data/e2/costs_E2_EXPLORATORY.csv",
+    "counts": {
+      "A320": 128,
+      "ATR72": 16
+    },
+    "counts_by_group": {
+      "G1": {
+        "A320": 35,
+        "ATR72": 5
+      },
+      "G2": {
+        "A320": 36,
+        "ATR72": 4
+      },
+      "G3": {
+        "A320": 36,
+        "ATR72": 4
+      },
+      "G4": {
+        "A320": 14,
+        "ATR72": 2
+      },
+      "G5": {
+        "A320": 7,
+        "ATR72": 1
+      }
+    },
+    "physical_types": {
+      "A320": {
+        "cost_per_hour": 2916,
+        "paper_economic_proxy": "M",
+        "passengers": 150,
+        "pax_cost_each_per_hour": 50
+      },
+      "ATR72": {
+        "cost_per_hour": 208,
+        "paper_economic_proxy": "L_NOT_WAKE",
+        "passengers": 30,
+        "pax_cost_each_per_hour": 50
+      }
+    },
+    "provenance": "V2 hourly economic/passenger assumptions retained; new independent E2 ID rotation; EXPLORATORY_NOT_FINAL",
+    "unit": "PAPER_COST_UNIT_PER_HOUR_NOT_VND_OR_USD"
+  },
+  "baseline": "Same E2 requests with all normal capacities 23; diagnostic reference only",
+  "baseline_definitions": {
+    "integerization": "Largest remainder descending fractional part and lexicographic group order; integer allocations do not exceed sector/group/shared caps; same rule across both periods.",
+    "need_based_tsn_star": "Explicit TSN adaptation: q_raw_i=C_reduced*beta_i with beta=new demand share per reduced period, bounded by K_i and integerized by deterministic largest remainder. NOT IDENTICAL to printed Need-based equation.",
+    "need_paper_literal_diagnostic": "Huang Section 6.2(ii), as printed: q_raw_i=beta_i*K_i, beta_i=group period new demand/total new demand; nearest-integer rounding half-up; unused sector capacity allowed and flagged as a methodological interpretation.",
+    "rate_based": "Huang Section 6.2(i): lambda=C_reduced/C_normal; targets=lambda*K_i, integerized with deterministic largest remainder, respect group and sector caps."
+  },
+  "censored_policy": "No complete Cost or TD if any unfinished. Report identities and unfinished counts.",
+  "claim_limit": "EXPLORATORY_NOT_FINAL",
+  "contract_version": "TSN_E2_SKEW_R1_R6_EXPLORATORY_v1",
+  "control_cohort": {
+    "cohort_inputs_csv": "data/e2/control_cohort_E2_EXPLORATORY.csv",
+    "definition": "requested_min>=120 OR same-E2 all-normal scheduled_min>=120; frozen before optimizer",
+    "frozen_before_optimization": true,
+    "frozen_count": 112,
+    "metric_name": "Cost_ctl_proxy_TSN_not_literal_Huang_Fctl",
+    "onset_min": 120,
+    "policy": "TSN_FROZEN_ONSET_AND_SAME_E2_NORMAL_REFERENCE_CARRY_IN_EXPLORATORY",
+    "reference_scope_warning": "Includes all post-onset demand; not proven identical to dynamic Huang T_fc/F_ctl"
+  },
+  "decisions": {
+    "R1": "EXPLORATORY_NOT_FINAL_INDEPENDENT_E2_SKEW_DEMAND_MIDPOINT_TIMING",
+    "R2": "EXPLORATORY_NOT_FINAL_128_A320_16_ATR72_HAMILTON_5_4_4_2_1",
+    "R3": "EXPLORATORY_NOT_FINAL_SAME_E2_NORMAL_REFERENCE_COHORT_FROZEN_BEFORE_OPTIMIZATION",
+    "R4": "EXPLORATORY_NOT_FINAL_EQ12_FIRST_RECOVERY_NO_ONSET",
+    "R5": "EXPLORATORY_NOT_FINAL_ALPHA1_BETA1_MIXED_UNIT_J_NOT_MONEY",
+    "R6": "EXPLORATORY_NOT_FINAL_EXPLICIT_TSN_ADAPTATIONS_NOT_OPERATIONAL_CTOT"
+  },
+  "flight_delay_proxy": "abstract admission delay in minutes, NOT CTOT ground delay",
+  "input_immutability": "Separate E2 inputs frozen before optimization; source E1 inputs remain unchanged",
+  "paper": "Huang et al 2019, 10.1155/2019/6059608",
+  "quota": {
+    "G4_G5_budget": "4+4=8 fixed, no borrowing",
+    "max_cap_operator": "<= (TSN interpretation vs printed <)"
+  },
+  "research_status": "EXPLORATORY_NOT_FINAL",
+  "scenario": {
+    "active_demand_periods": 8,
+    "admission_event": "ABSTRACT_RESEARCH_GATE",
+    "aip_reference_date": "2026-10-01",
+    "aip_status": "REFERENCE_VINTAGE_NOT_REAL_TRAFFIC",
+    "aircraft_passenger_cost": "V2_ECONOMIC_ASSUMPTIONS_EXPLORATORY_NOT_FINAL",
+    "airspace_context": "VVLT RWY 23L reference only; not simulated",
+    "capacity_restore_min": 240,
+    "capacity_source_class": "EXPLORATORY_NOT_FINAL_SYNTHETIC_NOT_PUBLISHED_ATS_CAPACITY",
+    "code_policy": "NEVER_MODIFY_IMPORT_OR_OVERWRITE_S06",
+    "dataset_version": "E2_EXPLORATORY_v1",
+    "demand_cutoff_min": 480,
+    "demand_per_active_period_by_group": {
+      "G1": 5,
+      "G2": 5,
+      "G3": 5,
+      "G4": 2,
+      "G5": 1
+    },
+    "demand_source_class": "EXPLORATORY_NOT_FINAL_SYNTHETIC_NOT_ACTUAL_TRAFFIC",
+    "demand_timing": {
+      "approval_status": "EXPLORATORY_NOT_FINAL",
+      "distribution_type": "DETERMINISTIC",
+      "formula": "60*j+(r+0.5)*60/D_i+offset_i; j=0..7; r=0..D_i-1",
+      "offset_min_by_group": {
+        "G1": -2.0,
+        "G2": -1.0,
+        "G3": 0.0,
+        "G4": 1.0,
+        "G5": 2.0
+      },
+      "purpose": "INDEPENDENT_E2_EXPLORATORY_NOT_FINAL",
+      "rule_id": "MIDPOINT_STRATIFIED_STAGGER_V02"
+    },
+    "destination": "VVTS",
+    "evaluation_limit_min": 720,
+    "flight_order": "REQUEST_TIME_THEN_FLIGHT_ID",
+    "flight_route_policy": "GROUP_ONLY_WITH_OPTIONAL_STAR_CONTEXT; STAR_SELECTION_NOT_OPERATIONALLY_VERIFIED",
+    "group_policy": "PA_A_5_GROUPS",
+    "input_release_status": "EXPLORATORY_NOT_FINAL",
+    "metric_L_J_contract": "PENDING_DEFINITION_BEFORE_COMPARATIVE_RESULTS",
+    "model_level": "SYNTHETIC_FLOW_ALLOCATION_ONLY",
+    "normal_group_caps": {
+      "G1": 5,
+      "G2": 5,
+      "G3": 5,
+      "G4": 4,
+      "G5": 4
+    },
+    "normal_sector_capacity_per_period": 23,
+    "period_interval": "LEFT_CLOSED_RIGHT_OPEN",
+    "period_length_min": 60,
+    "reduced_periods_zero_based": [
+      2,
+      3
+    ],
+    "reduced_sector_capacity_per_period": 12,
+    "reference_method": "Huang et al (2019) three-stage E-MIT; TSN implementation independent from S06",
+    "research_status": "EXPLORATORY_NOT_FINAL",
+    "rho_policy": "FIXED_PRECOMMITTED_NO_G4_G5_BORROWING",
+    "runway_reference": "25L/R",
+    "scenario_id": "TSN_E2_SKEW144_EXPLORATORY",
+    "scope": "TSN_SIM_ONLY_NO_S06_MODIFICATION",
+    "shared_budget_g4_g5_per_period": 8,
+    "solver_and_scheduler_contract": "PENDING_IMPLEMENTATION_IN_INDEPENDENT_TSN_SIM",
+    "split_rho_g4": 0.5,
+    "target_sector": "TSN_ARR",
+    "tau_etot_ctot": "OUT_OF_SCOPE_IN_FIRST_TSNSIM_RUN",
+    "time_origin_min": 0,
+    "time_unit": "minute",
+    "total_evaluation_periods": 12
+  },
+  "scope": "TSN_SIM_INDEPENDENT_NO_S06",
+  "source_e1_sha256": {
+    "config/research_contract_v1_REVIEW.json": "44692fab550ddb95e54fb22a38f131a0f019a56f44703bea739ad781988895bb",
+    "config/research_contract_v2_BALANCED_REVIEW.json": "d47ddf6c5e7f2db3a151606e3202bd8551ed2c48c855a5efbea93f7d99b2de2e",
+    "config/scenario.json": "55b6d4c9a447460190c2c8a8c4a399a0e68fd87b22f0195a51081a33a3d40bda",
+    "data/capacity_by_period.csv": "7d4c2bd3866e8436ed0a82c1259009e950906728ad6b3ef13d58426b11707615",
+    "data/control_cohort_TSNR3_FIXED113_REVIEW.csv": "078dddca92b091f688c91acc7b65b8f3dd35cc9c8a76a7751c3d27ff5d828f37",
+    "data/flights_E1_timing_provisional_144.csv": "7e71b2ef30e2bffb1cc97473bcc19f0cf9c5605b9ea774051927a3ea07406bf6",
+    "data/groups.csv": "df9a7599ef2d7c83244c32c69834aceef13a67687c9b2ff8117aacc7854e15a0",
+    "data/research_cost_BALANCED_A320_ATR72_144_V2_REVIEW.csv": "e006df37fd539f7fe126fb0f0d49c1066c17031335bf08b7a00ba748058fc9c4",
+    "docs/STEP01_INPUT_HASH_LOCK.json": "3f21ee39f185e823263bac8c01df088188df4df17225b093fccb9efe897076e3"
+  },
+  "source_math": {
+    "J": "Eqs 6 and 14",
+    "L": "Eq 12",
+    "cost": "Eqs 9-11",
+    "time_control": "Eqs 1-4 Section 2.2"
+  },
+  "stability": {
+    "convention": "IMBALANCE_PLUS_FIRST_RECOVERY",
+    "formula_zero_based": "sum_g[(q[g,3]-q[g,2])**2+(K[g]-q[g,3])**2]",
+    "source": "Huang Eq12, T_imb=2; q at first restored period equals K"
+  },
+  "stage3": "Huang restricted three-stage optimum conditional on Stage1 totals; not global Eq6 optimum",
+  "status": "EXPLORATORY_NOT_FINAL",
+  "weights": {
+    "alpha": 1,
+    "beta": 1,
+    "sensitivity_beta_trial_only": [
+      0,
+      1,
+      100,
+      1000
+    ]
+  }
+}

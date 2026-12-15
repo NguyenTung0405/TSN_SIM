@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="vi" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>E-MIT · Bộ thí nghiệm Huang (S06)</title>
+<link rel="stylesheet" href="/portal/theme.css">
+<link rel="stylesheet" href="/portal/topbar.css">
+<link rel="stylesheet" href="/portal/story/s06.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/" aria-label="E-MIT, về câu chuyện"><span class="logo" aria-hidden="true">✈</span><b>E-MIT</b></a>
+  <nav class="acts" aria-label="Các chặng của câu chuyện">
+    <a class="act done" href="/#act-0"><b>1</b><span>Bài toán</span></a>
+    <a class="act done" href="/#act-1"><b>2</b><span>Cách xử lý</span></a>
+    <a class="act done" href="/#act-2"><b>3</b><span>So sánh</span></a>
+    <a class="act done" href="/#act-3"><b>4</b><span>Chứng minh</span></a>
+    <a class="act on" href="/#act-4" aria-current="step"><b>5</b><span>Tái lập</span></a>
+    <a class="act" href="/#act-5"><b>6</b><span>Tân Sơn Nhất</span></a>
+  </nav>
+  <button id="theme" class="theme" type="button" aria-pressed="false" title="Đổi nền sáng / tối"><span class="ico" aria-hidden="true"></span><span class="lbl">Nền sáng</span></button>
+</header>
+
+<main class="page">
+  <p class="eyebrow">Tái lập Huang · thí nghiệm S06</p>
+  <h1>Đổi điều kiện, xem E-MIT so với hai phương án đối chứng</h1>
+  <p id="lede" class="lede">Cùng một bộ chuyến bay, đổi năng lực hoặc thời gian suy giảm rồi chạy lại ba phương án.</p>
+  <p class="honest"><b>Lưu ý:</b> số liệu từng chuyến là tổng hợp theo Bảng 4 (không phải dữ liệu của tác giả), nên đây chưa phải tái lập định lượng Bảng 5.</p>
+
+  <section class="bar" aria-label="Chọn thí nghiệm">
+    <div id="suites" class="seg" role="tablist" aria-label="Nhóm thí nghiệm"></div>
+    <button id="run-all" class="btn ghost" type="button">Chạy toàn bộ</button>
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+    <progress id="prog" value="0" max="1" hidden></progress>
+  </section>
+  <p id="error" class="error" hidden></p>
+
+  <section class="panel" aria-label="Kết quả">
+    <div class="panel-head">
+      <div id="metrics" class="chips" role="group" aria-label="Chỉ tiêu"></div>
+      <div id="legend" class="legend" aria-hidden="true"></div>
+    </div>
+    <div id="empty" class="empty" hidden></div>
+    <div id="chart-box">
+      <svg id="chart" class="chart" role="img" aria-label="Biểu đồ so sánh ba phương án"></svg>
+      <h2 id="gap-title" class="sub">E-MIT hơn hoặc kém phương án đối chứng tốt hơn</h2>
+      <svg id="gap" class="chart gap" role="img" aria-label="Chênh lệch của E-MIT so với phương án đối chứng tốt hơn"></svg>
+    </div>
+    <ul id="verdict" class="verdict"></ul>
+  </section>
+
+  <section id="case" class="panel case" aria-label="Ca đang chọn" hidden></section>
+
+  <section class="panel tools" aria-label="Bảng số và kiểm tra">
+    <details id="table-box"><summary>Bảng số tất cả ca của nhóm này</summary><div id="table" class="otable-wrap"></div></details>
+    <div class="row">
+      <button id="oracle" class="btn" type="button">Kiểm tra E-MIT bằng vét cạn</button>
+      <button id="csv" class="btn ghost" type="button">↓ CSV</button>
+      <button id="json" class="btn ghost" type="button">↓ JSON</button>
+    </div>
+    <div id="oracle-out" class="oracle" hidden></div>
+  </section>
+</main>
+<p id="live" class="sr" aria-live="polite"></p>
+<script type="module" src="/portal/story/s06.js"></script>
+</body>
+</html>

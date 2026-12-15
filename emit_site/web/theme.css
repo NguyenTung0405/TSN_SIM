@@ -1,0 +1,49 @@
+/* Bảng màu chung cho toàn bộ web E-MIT. Sáng và tối được chọn riêng, không đảo ngược nhau.
+   Màu phương pháp giống nhau ở mọi màn hình: E-MIT xanh dương, Rate-based cam, Need-based xanh lá.
+   Màu hổ phách chỉ dành cho "năng lực bị giảm". */
+:root, :root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f3f2ee;
+  --surface: #fdfdfb;
+  --surface-2: #ecebe6;
+  --line: #d9d7d0;
+  --line-strong: #b4b2a8;
+  --ink: #15171a;
+  --ink-2: #4a4e54;
+  --ink-3: #686c72;
+  --emit: #1f6fd0;
+  --rate: #d4561f;
+  --need: #138a60;
+  --weather: #c98a06;
+  --weather-soft: rgba(201, 138, 6, .16);
+  --lane-a: #6a58d8;
+  --lane-b: #c23d86;
+  --bad: #c43d2f;
+  --focus: #1f6fd0;
+  --shadow: 0 1px 2px rgba(20, 22, 26, .06), 0 8px 28px rgba(20, 22, 26, .07);
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0b1520;
+  --surface: #112030;
+  --surface-2: #17293b;
+  --line: #27394b;
+  --line-strong: #3c566c;
+  --ink: #eaf2f7;
+  --ink-2: #b2c5d1;
+  --ink-3: #8aa2b0;
+  --emit: #5aa2f0;
+  --rate: #f0875a;
+  --need: #3fc593;
+  --weather: #f2b13c;
+  --weather-soft: rgba(242, 177, 60, .18);
+  --lane-a: #9a8cff;
+  --lane-b: #f07ab5;
+  --bad: #ff8b7d;
+  --focus: #7db6f5;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 32px rgba(0, 0, 0, .35);
+}
+:root {
+  --sans: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --radius: 14px;
+}

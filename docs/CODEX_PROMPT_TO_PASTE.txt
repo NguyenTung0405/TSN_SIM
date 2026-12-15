@@ -1,0 +1,16 @@
+Implement Step 02 of my independent TSN_SIM research project, using ONLY this folder as the writable workspace. READ the following documents before editing anything:
+1) docs/CODEX_STEP02_START_HERE.md
+2) docs/HUANG_METHOD_CHECKS.md
+3) docs/STEP02_ACCEPTANCE.md
+4) docs/NEXT_STEP_CONTRACT.md
+5) references/Huang_et_al_2019.pdf (especially paper sections 3 and 4, Algorithms 1 and 2, and figures 4 and 7)
+
+Treat scenario.json, groups.csv, capacity_by_period.csv and flights_E1_timing_provisional_144.csv as immutable inputs. Do not import, copy, open for writing or modify S06 or any application outside TSN_SIM. No GUI, no flight-path/CTOT implementation, no ad-hoc capacity or cost values.
+
+First, run the existing validator and unit tests and report results. Next produce a brief implementation plan and execute STEP02-A: an independent flow scheduler with quota input, slotting, admission and backlog conservation, zero-quota handling, cross-period carryover, 12-period censoring, strict invariant checks and tests. Crucially paper Eq. (5) MIT differs from Eq. (8) slot duration; verify both against the PDF. Use stable request-time and flight-ID ordering.
+
+Then implement STEP02-B as faithfully as supported by Huang's 3 stages: total-capacity DP (Algorithm 1), per-group integer candidate allocations (Algorithm 2), and constrained search over group candidate strategies (Section 4.3). Keep Cost and L objective functions pluggable, clearly cite source equation numbers in comments/docs, and add brute-force oracles for small toy cases. The sector has five groups; G4/G5 caps are 4+4 from the shared budget 8; no cross-borrowing. During degraded periods (zero-based 2,3), allocate capacity 12; normal periods use group caps 5,5,5,4,4.
+
+Critical approval gate: the 144-flight input file has NO researcher-approved per-flight aircraft cost/passenger fields. Do not substitute 0, optimize on an unnamed surrogate or claim research-grade E-MIT optimality/Cost/L/J. You may use explicitly named TEST_ONLY fixtures for unit testing. Implement as far as possible, then write an `IMPLEMENTATION_BLOCKERS.md` stating exactly what research assumptions must be approved before reporting optimizer results. Preserve E1 a_f timing as PROVISIONAL and provide separate feasible E0 test fixture. Do NOT fabricate baselines; Rate-based and Need-based* belong to Step 03 unless specifically needed for an interface. Any exploratory outputs must be clearly labeled ENGINEERING_SMOKE_TEST_NOT_RESEARCH_RESULT.
+
+For this turn: write code, tests and docs in TSN_SIM only, run them, and summarize (1) what is genuinely implemented and verified, (2) what still requires approval, (3) any discrepancy with the paper. If a paper ambiguity changes algorithm correctness, document it rather than inventing a workaround.

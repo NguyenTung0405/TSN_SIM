@@ -1,0 +1,17 @@
+{
+  "metrics": {
+    "AF_all_count": 144,
+    "AF_ctl_count": 113,
+    "Cost_all": 408456.06666666665,
+    "Cost_ctl": 378280.7,
+    "J": 378349.7,
+    "L": 69,
+    "TD_all_min": 2760.0,
+    "TD_ctl_min": 2556.5,
+    "status": "COMPLETE",
+    "unfinished_count": 0,
+    "unfinished_ids": []
+  },
+  "status": "PASS",
+  "v1_trial_and_sensitivity_identical": true
+}

@@ -1,0 +1,305 @@
+{
+  "L_components": {
+    "first_recovery": 31,
+    "internal_degraded": 38,
+    "onset_included": false,
+    "total": 69
+  },
+  "aircraft": {
+    "counts": {
+      "A320": 128,
+      "ATR72": 16
+    },
+    "hourly_rates": {
+      "A320": 10416,
+      "ATR72": 1708
+    },
+    "per_group": {
+      "G1": {
+        "A320": 32
+      },
+      "G2": {
+        "A320": 32
+      },
+      "G3": {
+        "A320": 24,
+        "ATR72": 8
+      },
+      "G4": {
+        "A320": 16,
+        "ATR72": 8
+      },
+      "G5": {
+        "A320": 24
+      }
+    },
+    "review_status": "PROPOSED_EVERY_NINTH_ID_NOT_RESEARCH_APPROVED"
+  },
+  "all_config_data_assets_unchanged": {
+    "config/provenance.csv": "acc20271d247e23d51105439f5f231b4d82447a392dd46e02c8f16d5dd43177b",
+    "config/research_contract_v1_REVIEW.json": "44692fab550ddb95e54fb22a38f131a0f019a56f44703bea739ad781988895bb",
+    "config/scenario.json": "55b6d4c9a447460190c2c8a8c4a399a0e68fd87b22f0195a51081a33a3d40bda",
+    "data/capacity_by_period.csv": "7d4c2bd3866e8436ed0a82c1259009e950906728ad6b3ef13d58426b11707615",
+    "data/control_cohort_TSNR3_FIXED113_REVIEW.csv": "078dddca92b091f688c91acc7b65b8f3dd35cc9c8a76a7751c3d27ff5d828f37",
+    "data/flights_E1_timing_provisional_144.csv": "7e71b2ef30e2bffb1cc97473bcc19f0cf9c5605b9ea774051927a3ea07406bf6",
+    "data/groups.csv": "df9a7599ef2d7c83244c32c69834aceef13a67687c9b2ff8117aacc7854e15a0",
+    "data/research_cost_MIXED_A320_ATR72_144_V1_REVIEW.csv": "8f192b2ef6e16b770137b5f10ef48e95c74b305c99f87e314a07e4397e15506e"
+  },
+  "clean_source_verification": {
+    "exit_code": 0,
+    "five_artifacts_match_primary_workspace": true,
+    "sensitivity_exit_code": 0,
+    "tests_run": 95,
+    "trial_exit_code": 0
+  },
+  "cohort": {
+    "all_normal_uses_same_requests": true,
+    "carry_in": [
+      "TSNF032",
+      "TSNF033",
+      "TSNF034",
+      "TSNF035",
+      "TSNF036"
+    ],
+    "excluded": 31,
+    "frozen_before_optimization": true,
+    "post_onset": 108,
+    "size": 113
+  },
+  "commands": [
+    "python -B tests/validate_inputs.py --root .",
+    "python -B -m unittest discover -s tests -p 'test_*.py' -v",
+    "python -B -m tsn_sim.research_trial --root .",
+    "python -B -m tsn_sim.research_sensitivity --root ."
+  ],
+  "date_Asia_Saigon": "2026-10-26",
+  "exact_independent_costs": {
+    "E1": {
+      "Cost_all": "6126841/15",
+      "Cost_ctl": "3782807/10",
+      "TD_all_min": "2760",
+      "TD_ctl_min": "5113/2"
+    },
+    "all_normal": {
+      "Cost_all": "2187892/15",
+      "Cost_ctl": "1156841/10",
+      "TD_all_min": "984",
+      "TD_ctl_min": "1561/2"
+    }
+  },
+  "legacy_manifest_note": {
+    "four_locked_inputs_match": true,
+    "test_validator_changed_this_audit": false,
+    "test_validator_hash_differs_from_Step01_manifest": true
+  },
+  "locked_input_sha256": {
+    "config/scenario.json": "55b6d4c9a447460190c2c8a8c4a399a0e68fd87b22f0195a51081a33a3d40bda",
+    "data/capacity_by_period.csv": "7d4c2bd3866e8436ed0a82c1259009e950906728ad6b3ef13d58426b11707615",
+    "data/flights_E1_timing_provisional_144.csv": "7e71b2ef30e2bffb1cc97473bcc19f0cf9c5605b9ea774051927a3ea07406bf6",
+    "data/groups.csv": "df9a7599ef2d7c83244c32c69834aceef13a67687c9b2ff8117aacc7854e15a0"
+  },
+  "paper_sha256": "a584e9b387920e97b5d12830bc31a53b86267cafb0c76c8bfcce2e7b4375be89",
+  "pending_research_decisions": [
+    "Approve aircraft-ID allocation/proportions128/16 and G3/G4 concentration",
+    "Approve fixed113 TSN F_ctl proxy or define separately named dynamic T_fc cohort"
+  ],
+  "primary": {
+    "AF_all_count": 144,
+    "AF_ctl_count": 113,
+    "Cost_all": 408456.06666666665,
+    "Cost_ctl": 378280.7,
+    "J": 378349.7,
+    "L": 69,
+    "TD_all_min": 2760.0,
+    "TD_ctl_min": 2556.5,
+    "status": "COMPLETE",
+    "unfinished_count": 0,
+    "unfinished_ids": []
+  },
+  "reproducibility": {
+    "byte_identical": true,
+    "file_count": 5,
+    "initial_5_artifacts_reproduced_before_edits": true,
+    "main_JSON_and_3_CSV_identical_to_initial": true,
+    "paired_runs": 2,
+    "sensitivity_difference_from_initial": "units description only; results array unchanged",
+    "sha256": {
+      "results/research_trial/E1_cost_scope_comparison_exploratory.csv": "5e7daecbabd6c92b0878bee475ae184a618eabca398c024642da419c7f3214aa",
+      "results/research_trial/E1_flight_costs_exploratory.csv": "1929acb74694c164045ee8e663ec7ec7e14e4096312da0bd53c92cfed475ac81",
+      "results/research_trial/E1_group_period_quotas_exploratory.csv": "b2308e62402b9ec52310efa8259e8d2c53dc11875fd170d8754a2c990c4c4bb1",
+      "results/research_trial/TSN_BETA_SENSITIVITY_DIAGNOSTIC.json": "fb5539cf6a0e90ff4650ca97a6199c5179b94d5ee5a25aaf9019824b121f7888",
+      "results/research_trial/TSN_R3_E1_DIAGNOSTIC.json": "a03383fef6a3043b6bc729db6424ac8f9835e69977feec75e686103ac6e2f354"
+    }
+  },
+  "research_status": "EXPLORATORY_MODEL_DIAGNOSTIC_NOT_FINAL_RESEARCH_RESULT",
+  "restricted_oracle": {
+    "cartesian_combinations": 3000,
+    "feasible_combinations": 362,
+    "global_Eq6_optimum_claimed": false,
+    "matches_stage3": true
+  },
+  "same_E1_requests_all_normal": {
+    "AF_all_count": 144,
+    "AF_ctl_count": 113,
+    "Cost_all": 145859.46666666667,
+    "Cost_ctl": 115684.1,
+    "TD_all_min": 984.0,
+    "TD_ctl_min": 780.5,
+    "status": "COMPLETE",
+    "unfinished_ids": []
+  },
+  "sensitivity": [
+    {
+      "Cost_ctl_proxy": 378280.7,
+      "J": 378280.7,
+      "L": 69.0,
+      "allocation": {
+        "G1": [
+          4,
+          2
+        ],
+        "G2": [
+          4,
+          2
+        ],
+        "G3": [
+          0,
+          5
+        ],
+        "G4": [
+          1,
+          2
+        ],
+        "G5": [
+          3,
+          1
+        ]
+      },
+      "alpha": 1,
+      "beta": 0,
+      "status": "FEASIBLE"
+    },
+    {
+      "Cost_ctl_proxy": 378280.7,
+      "J": 378349.7,
+      "L": 69.0,
+      "allocation": {
+        "G1": [
+          4,
+          2
+        ],
+        "G2": [
+          4,
+          2
+        ],
+        "G3": [
+          0,
+          5
+        ],
+        "G4": [
+          1,
+          2
+        ],
+        "G5": [
+          3,
+          1
+        ]
+      },
+      "alpha": 1,
+      "beta": 1,
+      "status": "FEASIBLE"
+    },
+    {
+      "Cost_ctl_proxy": 378280.7,
+      "J": 385180.7,
+      "L": 69.0,
+      "allocation": {
+        "G1": [
+          4,
+          2
+        ],
+        "G2": [
+          4,
+          2
+        ],
+        "G3": [
+          0,
+          5
+        ],
+        "G4": [
+          1,
+          2
+        ],
+        "G5": [
+          3,
+          1
+        ]
+      },
+      "alpha": 1,
+      "beta": 100,
+      "status": "FEASIBLE"
+    },
+    {
+      "Cost_ctl_proxy": 384393.1,
+      "J": 411393.1,
+      "L": 27.0,
+      "allocation": {
+        "G1": [
+          3,
+          3
+        ],
+        "G2": [
+          3,
+          3
+        ],
+        "G3": [
+          3,
+          2
+        ],
+        "G4": [
+          1,
+          2
+        ],
+        "G5": [
+          2,
+          2
+        ]
+      },
+      "alpha": 1,
+      "beta": 1000,
+      "status": "FEASIBLE"
+    }
+  ],
+  "source_code_sha256": {
+    "tsn_sim/__init__.py": "70df529fbccc08266a0a91eec9a613ccb6257e57737ac83f910f453c96e09c13",
+    "tsn_sim/__main__.py": "c2391eff172f13a3395c510221dc0c1bcd79f1481400af17f1224ba6a7bdc0da",
+    "tsn_sim/emit.py": "439b1b4dfdb012da367163c6d4e5181e42fef252057f5c92664eb020e49007cf",
+    "tsn_sim/io.py": "303373f203619ca84f32eb1b9b397ce713ee720439117109b48160860fd6c9cd",
+    "tsn_sim/objectives.py": "a3fd59c3d7f1abd5c012b9afec116e5c835b955900fa2ac35a9f47fb33a4c562",
+    "tsn_sim/research_sensitivity.py": "6b618e278915498a0cf8bdb0b89b3b6c21f708e61a19f68fe5b86f72cf8abb44",
+    "tsn_sim/research_trial.py": "59b5226739d5d4d47e382ad8c91486ebad9dbc65f2449cbf2a789f473e43d928",
+    "tsn_sim/scheduler.py": "77693076d32e4afe89d4aa8aea09e387f13ee7ef768c1bab4107543c815dec7a"
+  },
+  "static_checks": {
+    "exit_code": 0,
+    "passed": 25
+  },
+  "status": "PASS_ENGINEERING_REVIEW_RESEARCH_APPROVALS_PENDING",
+  "test_code_sha256": {
+    "tests/run_engineering_smoke.py": "f1585a9937587dd965593b23deff87bf4b86189af9fe8574cf55c573dbaf288d",
+    "tests/test_emit.py": "e36ed3227609dc6d7f184b26dfc55d14d3344a1dc7cff47a18d17ceff4165920",
+    "tests/test_integration.py": "e1d679d5e5270ca06dfed1a552d416571e7275a1c434a6f49320abffb8f902f8",
+    "tests/test_objectives.py": "0b68ed872bcbb67762f668199e7ecc2e1ac0b52e5e3b4062387b78a4f0415f1b",
+    "tests/test_research_audit.py": "d54950278124098097421a34e1b7405480b88d593a44d00d20f28336207fa532",
+    "tests/test_research_contract.py": "d4e308ffabfa2271a0ed9decd9cd7ceb7b2f53cc1a47a8a70d74d89879c44ec7",
+    "tests/test_scheduler.py": "c9e8094edeb40434038131a3bc5e0a89a187e9efa37b651496acc29f80244167",
+    "tests/test_validator.py": "c5b2d8f48ebab917685f42252592579ee90285de60b9e086843025cf941a11d1",
+    "tests/validate_inputs.py": "8c49a16bf414fa1f3edf0b2fa2a4da009b3a7d944d39be2784e0039971a00e99"
+  },
+  "unit_tests": {
+    "errors": 0,
+    "exit_code": 0,
+    "failures": 0,
+    "tests_run": 95
+  }
+}

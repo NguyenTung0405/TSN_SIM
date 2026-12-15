@@ -1,0 +1,192 @@
+{
+  "E1_reproducibility": {
+    "byte_identical": true,
+    "matches_actual_archive_outputs": {
+      "STEP03_EXPLORATORY_COMPARISON.json": true,
+      "STEP03_FLIGHT_SCHEDULES_EXPLORATORY.csv": true,
+      "STEP03_METHOD_METRICS_EXPLORATORY.csv": true,
+      "STEP03_PERIOD_BACKLOG_EXPLORATORY.csv": true,
+      "STEP03_QUOTA_PLANS_EXPLORATORY.csv": true
+    },
+    "runs": 2,
+    "sha256": {
+      "STEP03_EXPLORATORY_COMPARISON.json": "61117508e23819dfc5c83f7bd70011603db7eae3d9b7cd5ef10405fc05c094fa",
+      "STEP03_FLIGHT_SCHEDULES_EXPLORATORY.csv": "7d7bd053ab39004c80d8f06ee2918be163ae7b6790a55db4fb285af4c7a4815f",
+      "STEP03_METHOD_METRICS_EXPLORATORY.csv": "cb4b8ee53f1dcadb8a950a0a97f90b60d6de6438d43847c7f5fee16e267f7c4b",
+      "STEP03_PERIOD_BACKLOG_EXPLORATORY.csv": "2dceb4dce9c4058f063f6d774fb91dd1b0c333173752de9c295bc4f3b6153d93",
+      "STEP03_QUOTA_PLANS_EXPLORATORY.csv": "d6e89e6342159c4ebf3e3c89fbece573796419c3f78f1548c952357aefa81053"
+    }
+  },
+  "additional_files_corrected_locally": [
+    "tsn_sim/baselines.py",
+    "tsn_sim/research_step03.py"
+  ],
+  "backup_sha256": "a9ebac3cfe93a948cac2a480a28a17bc522f27a3c6fc3bebb693c39de0b4f627",
+  "backup_verified": true,
+  "backup_zip": "C:\\Users\\Tung Nguyen\\Documents\\VAA\\VAA DOC\\Học kỳ 10 2627\\Chuyên đề quản lý hoạt động bay\\code\\TSN_SIM_BACKUPS\\TSN_SIM_before_STEP03_20261026_3e4f6f96.zip",
+  "cold_source": {
+    "E1_exit_code": 0,
+    "same_five_artifact_hashes": true,
+    "tests_run": 121
+  },
+  "date_Asia_Saigon": "2026-10-26",
+  "final_imported_files_sha256": {
+    "README_STEP03_FIRST.md": "a6680f721f69ee0c8e40148f5e5463ce5a0fd928b7037913b2dc70ca71e92ae9",
+    "config/research_contract_v2_BALANCED_REVIEW.json": "d47ddf6c5e7f2db3a151606e3202bd8551ed2c48c855a5efbea93f7d99b2de2e",
+    "data/research_cost_BALANCED_A320_ATR72_144_V2_REVIEW.csv": "e006df37fd539f7fe126fb0f0d49c1066c17031335bf08b7a00ba748058fc9c4",
+    "docs/CODEX_PROMPT_STEP03_REVIEW.txt": "2026ca70cf1d924d883e348779168cbfd1cdefb8d338e1fd6a192f24f3dcdf64",
+    "docs/STEP03_METHOD_DECISIONS.md": "986b419c48983128974af9e6053e81f137df3270b6e43638f9294efb83ef08bf",
+    "docs/STEP03_TRIAL_QA.md": "189310e3769731844c9e720e4b1fd30c967db9c1892fd06157c551ed38e919e9",
+    "scripts/generate_balanced_cost.py": "3c5917e1c85c64529957639f3c2e1fab576125c323cb8430475bf0f902abd0da",
+    "tests/test_step03_provisional.py": "510cca3373bcfde2728ab36897fd01a8e001eb4aaa9b61a052cb77037aaeea43",
+    "tsn_sim/baselines.py": "b71efa28b46e49b40f1d54b4fd6f15a894a021675cc8e9d116a4a4bf3945995d",
+    "tsn_sim/research_step03.py": "c98b5e728f58c8173798f180a1d60513579ce7910b3576ac65d04c984f064f46"
+  },
+  "imported_step03_tests": 19,
+  "local_regression_tests": 7,
+  "methods": {
+    "EMIT_HUANG_THREE_STAGE_RESTRICTED": {
+      "AF_all_count": 144,
+      "AF_ctl_count": 113,
+      "Cost_all": 424872.93333333335,
+      "Cost_ctl": 392955.9666666667,
+      "J": 393012.9666666667,
+      "L": 57,
+      "TD_all_min": 2730.0,
+      "TD_ctl_min": 2526.5,
+      "all_backlog_first_zero_period_after_degradation": 8,
+      "max_backlog": 17,
+      "status": "COMPLETE",
+      "unfinished_count_at_horizon": 0,
+      "unfinished_ids": []
+    },
+    "NEED_PAPER_LITERAL_ROUNDING_DIAGNOSTIC": {
+      "AF_all_count": 144,
+      "AF_ctl_count": 113,
+      "Cost_all": 1052166.7333333334,
+      "Cost_ctl": 1020249.7666666667,
+      "J": 1020315.7666666667,
+      "L": 66,
+      "TD_all_min": 6672.0,
+      "TD_ctl_min": 6468.5,
+      "all_backlog_first_zero_period_after_degradation": 8,
+      "max_backlog": 31,
+      "status": "COMPLETE",
+      "unfinished_count_at_horizon": 0,
+      "unfinished_ids": []
+    },
+    "NEED_SECTOR_SHARE_TSN_STAR": {
+      "AF_all_count": 144,
+      "AF_ctl_count": 113,
+      "Cost_all": 444022.6,
+      "Cost_ctl": 412105.63333333336,
+      "J": 412130.63333333336,
+      "L": 25,
+      "TD_all_min": 2796.0,
+      "TD_ctl_min": 2592.5,
+      "all_backlog_first_zero_period_after_degradation": 8,
+      "max_backlog": 17,
+      "status": "COMPLETE",
+      "unfinished_count_at_horizon": 0,
+      "unfinished_ids": []
+    },
+    "RATE_HUANG_INTEGERIZED": {
+      "AF_all_count": 144,
+      "AF_ctl_count": 113,
+      "Cost_all": 444022.6,
+      "Cost_ctl": 412105.63333333336,
+      "J": 412130.63333333336,
+      "L": 25,
+      "TD_all_min": 2796.0,
+      "TD_ctl_min": 2592.5,
+      "all_backlog_first_zero_period_after_degradation": 8,
+      "max_backlog": 17,
+      "status": "COMPLETE",
+      "unfinished_count_at_horizon": 0,
+      "unfinished_ids": []
+    }
+  },
+  "new_data_generator_byte_reproduced": true,
+  "normal_same_requests": {
+    "AF_all_count": 144,
+    "AF_ctl_count": 113,
+    "Cost_all": 153986.93333333332,
+    "Cost_ctl": 122069.96666666666,
+    "TD_all_min": 984.0,
+    "TD_ctl_min": 780.5,
+    "status": "COMPLETE",
+    "unfinished_ids": []
+  },
+  "old_R1_R6_E1": {
+    "metrics": {
+      "AF_all_count": 144,
+      "AF_ctl_count": 113,
+      "Cost_all": 408456.06666666665,
+      "Cost_ctl": 378280.7,
+      "J": 378349.7,
+      "L": 69,
+      "TD_all_min": 2760.0,
+      "TD_ctl_min": 2556.5,
+      "status": "COMPLETE",
+      "unfinished_count": 0,
+      "unfinished_ids": []
+    },
+    "trial_and_sensitivity_identical": true
+  },
+  "original_files_preserved": 67,
+  "original_project": "C:\\Users\\Tung Nguyen\\Documents\\VAA\\VAA DOC\\Học kỳ 10 2627\\Chuyên đề quản lý hoạt động bay\\code\\TSN_SIM_Codex_FULL\\TSN_SIM",
+  "original_project_unchanged": true,
+  "original_test_suite_preserved": 95,
+  "research_status": "ENGINEERING_PRELIMINARY_NOT_FINAL_HUANG_METHOD_COMPARISON",
+  "scientific_limits": [
+    "Need* beta*Cw is TSN adaptation, not printed beta*K_i",
+    "Integerization not specified by Huang; literal diagnostic uses5/12 and violates Eq7 equality",
+    "Rate/Need* coincide on balanced E1; separate E2 proposal required before final conclusions",
+    "Fixed113 gate-delay proxy differs from dynamic F_ctl/CTOT",
+    "E-MIT optimum conditional on Stage1 totals only",
+    "Approval strings in archive retained as provenance, not independent proof of research approval"
+  ],
+  "source_code_sha256": {
+    "tsn_sim/__init__.py": "70df529fbccc08266a0a91eec9a613ccb6257e57737ac83f910f453c96e09c13",
+    "tsn_sim/__main__.py": "c2391eff172f13a3395c510221dc0c1bcd79f1481400af17f1224ba6a7bdc0da",
+    "tsn_sim/baselines.py": "b71efa28b46e49b40f1d54b4fd6f15a894a021675cc8e9d116a4a4bf3945995d",
+    "tsn_sim/emit.py": "439b1b4dfdb012da367163c6d4e5181e42fef252057f5c92664eb020e49007cf",
+    "tsn_sim/io.py": "303373f203619ca84f32eb1b9b397ce713ee720439117109b48160860fd6c9cd",
+    "tsn_sim/objectives.py": "a3fd59c3d7f1abd5c012b9afec116e5c835b955900fa2ac35a9f47fb33a4c562",
+    "tsn_sim/research_sensitivity.py": "6b618e278915498a0cf8bdb0b89b3b6c21f708e61a19f68fe5b86f72cf8abb44",
+    "tsn_sim/research_step03.py": "c98b5e728f58c8173798f180a1d60513579ce7910b3576ac65d04c984f064f46",
+    "tsn_sim/research_trial.py": "59b5226739d5d4d47e382ad8c91486ebad9dbc65f2449cbf2a789f473e43d928",
+    "tsn_sim/scheduler.py": "77693076d32e4afe89d4aa8aea09e387f13ee7ef768c1bab4107543c815dec7a"
+  },
+  "source_input_sha256": {
+    "config/scenario.json": "55b6d4c9a447460190c2c8a8c4a399a0e68fd87b22f0195a51081a33a3d40bda",
+    "data/capacity_by_period.csv": "7d4c2bd3866e8436ed0a82c1259009e950906728ad6b3ef13d58426b11707615",
+    "data/flights_E1_timing_provisional_144.csv": "7e71b2ef30e2bffb1cc97473bcc19f0cf9c5605b9ea774051927a3ea07406bf6",
+    "data/groups.csv": "df9a7599ef2d7c83244c32c69834aceef13a67687c9b2ff8117aacc7854e15a0"
+  },
+  "static_checks": {
+    "exit_code": 0,
+    "passed": 25
+  },
+  "status": "PASS_ADDITIVE_INTEGRATION",
+  "test_code_sha256": {
+    "tests/run_engineering_smoke.py": "f1585a9937587dd965593b23deff87bf4b86189af9fe8574cf55c573dbaf288d",
+    "tests/test_emit.py": "e36ed3227609dc6d7f184b26dfc55d14d3344a1dc7cff47a18d17ceff4165920",
+    "tests/test_integration.py": "e1d679d5e5270ca06dfed1a552d416571e7275a1c434a6f49320abffb8f902f8",
+    "tests/test_objectives.py": "0b68ed872bcbb67762f668199e7ecc2e1ac0b52e5e3b4062387b78a4f0415f1b",
+    "tests/test_research_audit.py": "d54950278124098097421a34e1b7405480b88d593a44d00d20f28336207fa532",
+    "tests/test_research_contract.py": "d4e308ffabfa2271a0ed9decd9cd7ceb7b2f53cc1a47a8a70d74d89879c44ec7",
+    "tests/test_scheduler.py": "c9e8094edeb40434038131a3bc5e0a89a187e9efa37b651496acc29f80244167",
+    "tests/test_step03_local_integration.py": "b11cc992cc28aa95b5a4b06c44bb5de376449841a44cb3b56b94c0202925fbc3",
+    "tests/test_step03_provisional.py": "510cca3373bcfde2728ab36897fd01a8e001eb4aaa9b61a052cb77037aaeea43",
+    "tests/test_validator.py": "c5b2d8f48ebab917685f42252592579ee90285de60b9e086843025cf941a11d1",
+    "tests/validate_inputs.py": "8c49a16bf414fa1f3edf0b2fa2a4da009b3a7d944d39be2784e0039971a00e99"
+  },
+  "unit_tests": {
+    "errors": 0,
+    "exit_code": 0,
+    "failures": 0,
+    "tests_run": 121
+  },
+  "working_project": "C:\\Users\\Tung Nguyen\\Documents\\VAA\\VAA DOC\\Học kỳ 10 2627\\Chuyên đề quản lý hoạt động bay\\code\\TSN_SIM_STEP03_BALANCED_INTEGRATED_20261026_3e4f6f96\\TSN_SIM"
+}

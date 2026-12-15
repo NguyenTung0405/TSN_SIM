@@ -1,0 +1,391 @@
+{
+  "count": 27,
+  "files_read": [
+    {
+      "bytes": 3181,
+      "file": "docs/acceptance_v1/ACCEPTANCE_WORK_PLAN.md",
+      "headings": [
+        "# Kế hoạch hoàn thiện hồ sơ nghiệm thu TSN_SIM hai cấp",
+        "## Cấp1",
+        "## Cấp2, sau cấp1",
+        "## Các rủi ro cần đọc đúng"
+      ],
+      "sha256": "c04e4ce07434ff2d9257fb34a131efb56ca79dfa8e7b5ac50a61d29c5764f258"
+    },
+    {
+      "bytes": 43736,
+      "file": "docs/acceptance_v1/C01_C11_DECISION_MATRIX.md",
+      "headings": [
+        "# Ma trận quyết định nghiên cứu C01–C11",
+        "## C01 — Mục tiêu và phạm vi",
+        "## C02 — Scenario, năng lực, nhu cầu và lịch yêu cầu",
+        "## C03 — Cơ cấu aircraft và vị trí proxy theo ID",
+        "## C04 — Chi phí, hành khách, ánh xạ kinh tế và đơn vị",
+        "## C05 — Cohort cố định và hai scope chi phí",
+        "## C06 — DP, v(0), tie và miền ba pha",
+        "## C07 — Đối chứng, rounding và tie",
+        "## C08 — L, J, trọng số và bất nhất nguồn",
+        "## C09 — Hai định nghĩa hồi phục",
+        "## C10 — Phục vụ nhóm, quota0 và sử dụng năng lực",
+        "## C11 — Tối ưu toàn cục và khả năng khái quát"
+      ],
+      "sha256": "1cb742e3a39573f38d5b258ca42dabc78d4bedf3897e22fd6fb95f94c6ed9351"
+    },
+    {
+      "bytes": 13154,
+      "file": "docs/acceptance_v1/CLAIMS_AND_EVIDENCE_MATRIX.md",
+      "headings": [
+        "# Ma trận kết luận và bằng chứng — nghiệm thu cấp2",
+        "## 1. Quy ước và nguồn",
+        "## 2. Ma trận kết luận K01–K28",
+        "## 3. Cách dùng ma trận khi ký C12"
+      ],
+      "sha256": "b89371c8ab97c18ee7e5d4c00fddcdddb7ba5721a3403ebe849dc755f85490c2"
+    },
+    {
+      "bytes": 10740,
+      "file": "docs/acceptance_v1/FINAL_ACCEPTANCE_SUMMARY_V1.md",
+      "headings": [
+        "# Tổng kết hồ sơ nghiệm thu nghiên cứu TSN_SIM hai cấp — v1",
+        "## 1. Kết quả kiểm tra cấp1",
+        "## 2. Trạng thái C01–C12",
+        "## 3. Kết quả kiểm tra cấp2",
+        "## 4. Các kết luận có đủ bằng chứng trong phạm vi đã định nghĩa",
+        "## 5. Những kết luận chưa được phép công bố",
+        "## 6. Kiểm thử và bảo toàn",
+        "## 7. Tài liệu đã tạo trong thư mục riêng",
+        "## 8. Quyết định cuối cần người nghiên cứu/GVHD xác nhận"
+      ],
+      "sha256": "f9474f78a2c24475365442d2f8ffc9a12856e834550f3ba3dd8397c81d5b6bb4"
+    },
+    {
+      "bytes": 11600,
+      "file": "docs/acceptance_v1/LEVEL1_RESEARCH_ACCEPTANCE_REVIEW.md",
+      "headings": [
+        "# Rà soát nghiệm thu nghiên cứu cấp1",
+        "## 1. Phạm vi, thứ tự bằng chứng và cách đánh giá",
+        "## 2. Kết luận theo mục",
+        "## 3. Những căn cứ đã có và những căn cứ chưa có",
+        "## 4. Khác biệt/bất nhất phát hiện và cách xử lý",
+        "## 5. Điều kiện trước phát hành và trạng thái bàn giao cấp1"
+      ],
+      "sha256": "35ff245f5a902c4cca4b83250f7ceaf4e34ebf30d26b537492dcd82db5f96367"
+    },
+    {
+      "bytes": 9331,
+      "file": "docs/acceptance_v1/LEVEL2_REPORT_RELEASE_REVIEW.md",
+      "headings": [
+        "# Review điều kiện phát hành báo cáo — nghiệm thu cấp2",
+        "## 1. Quyết định C12 hiện tại",
+        "## 2. Đối chiếu các điều kiện báo cáo",
+        "## 3. Kết luận đủ căn cứ và giới hạn sử dụng",
+        "## 4. Những điểm cần giải trình trước khi người nghiên cứu quyết định",
+        "## 5. Candidate và trình tự bàn giao"
+      ],
+      "sha256": "49d1e34f360054cb699efddcbb40473674d664ee60ae162012b981eb1455b288"
+    },
+    {
+      "bytes": 25427,
+      "file": "docs/acceptance_v1/RESEARCH_ASSUMPTIONS_AND_LIMITATIONS.md",
+      "headings": [
+        "# Giả định và giới hạn nghiên cứu TSN_SIM trong hồ sơ nghiệm thu v1\r",
+        "## 1. Phạm vi, nguồn và tính đại diện — C01–C02\r",
+        "## 2. Type theo nhóm, kỳ và ID; chi phí/hành khách — C03–C04\r",
+        "## 3. Cohort, Cost và event — C05\r",
+        "## 4. MIT, slot, caps và ba pha — C06/C11\r",
+        "## 5. L/J và bất nhất mới của nguồn — C08\r",
+        "## 6. Đối chứng và thông tin sử dụng — C07\r",
+        "## 7. Chỉ tiêu, hai recovery, nhóm và capacity — C09–C10\r",
+        "## 8. Globality, khái quát và nguyên nhân suy giảm — C11\r",
+        "## 9. Điều kiện công bố và trạng thái hiện tại — C12\r"
+      ],
+      "sha256": "fcbb7722855b194d537359036ee5cf2263e48f681ce2b203a750bbf4630b4663"
+    },
+    {
+      "bytes": 15663,
+      "file": "docs/acceptance_v1/RESEARCH_CONTRACT_V1_ACCEPTANCE_PROPOSAL.md",
+      "headings": [
+        "# Hợp đồng nghiên cứu TSN_SIM — đề xuất nghiệm thu v1, lớp bổ sung\r",
+        "## Quan hệ với bản gốc và thứ tự thẩm quyền\r",
+        "## 1. Mục tiêu, phạm vi và câu hỏi — C01\r",
+        "## 2. Benchmark và timing — C02\r",
+        "## 3. Aircraft proxy, vị trí ID và hành khách — C03–C04\r",
+        "## 4. Cost, fixed cohort và tham chiếu — C05\r",
+        "## 5. MIT/slot, ba pha, DP và objective — C06/C08/C11\r",
+        "## 6. Đối chứng, rounding và thông tin — C07\r",
+        "## 7. Chỉ tiêu, hồi phục, nhóm và capacity — C09–C10\r",
+        "## 8. Tiêu chí nghiệm thu và nội dung công bố — C11–C12\r",
+        "## 9. Sổ quyết định mới và điều kiện phát hành — C01–C12\r"
+      ],
+      "sha256": "add6e1ee1e7af81bd63d51ce11f0d24f776b0e791c6088ac04caa73bf2e62aa7"
+    },
+    {
+      "bytes": 6253,
+      "file": "docs/acceptance_v1/RESEARCHER_SIGNOFF_SHEET.md",
+      "headings": [
+        "# Phiếu quyết định nghiệm thu TSN_SIM hai cấp",
+        "## 1. C01 đã ghi nhận, không mở rộng phạm vi",
+        "## 2. Quyết định cấp1",
+        "## 3. Quyết định cấp2 — C12"
+      ],
+      "sha256": "1af921e38a57285ab770e40581cfc0b02988c6126451e5ae86f25ac10bb64a80"
+    },
+    {
+      "bytes": 60119,
+      "file": "docs/acceptance_v1/SUPERVISOR_RELEASE_CANDIDATE.md",
+      "headings": [
+        "# Bản trình GVHD — ứng viên phát hành chuyên đề TSN_SIM",
+        "## 1. Câu hỏi nghiên cứu và phương pháp tiếp cận",
+        "## 2. Mô hình và thiết kế hai kịch bản",
+        "### 2.1. Cấu trúc chung",
+        "### 2.2. Thời điểm yêu cầu và ý nghĩa của E1–E2",
+        "### 2.3. Proxy kinh tế và phạm vi chi phí",
+        "## 3. Các phương pháp và hàm mục tiêu",
+        "### 3.1. Scheduler dùng chung",
+        "### 3.2. E-MIT ba pha trong miền restricted",
+        "### 3.3. Hai đối chứng chính và chẩn đoán Need literal",
+        "## 4. Quy trình mô phỏng và quy trình dùng bằng chứng",
+        "## 5. Chỉ tiêu và cách đọc đúng",
+        "## 6. Kiểm chứng tính đúng và khả năng tái lập",
+        "## 7. Kết quả và đánh đổi trong hai fixture",
+        "### 7.1. Kết quả sector của ba phương pháp chính",
+        "### 7.2. Quota 0 và gánh nặng của G4/G5 trong E2",
+        "### 7.3. Phân biệt thiếu phân bổ và slot đã cấp nhưng trống",
+        "### 7.4. Hồi phục phụ thuộc cách đo",
+        "### 7.5. Nhạy beta: đánh đổi Cost–L, không thêm fairness",
+        "### 7.6. Nhạy cơ cấu kinh tế và vị trí type theo ID",
+        "## 8. Các sai khác cần ghi rõ khi dẫn Huang (2019)",
+        "### Bổ sung kiểm toán cấp1: Eq.(12) và Table7 chưa thống nhất endpoint",
+        "## 9. Giới hạn, điều kiện áp dụng và nghiệm thu",
+        "## 10. Câu hỏi có thể gặp từ GVHD và câu trả lời có căn cứ",
+        "### 1. Mục tiêu của bộ thí nghiệm này đã được giới hạn như thế nào?",
+        "### 2. Vì sao cần E2 khi đã có E1?",
+        "### 3. Need* có phải đúng công thức Need-based trong bài báo không?",
+        "### 4. Tại sao E2 cấp 0 cho G4/G5? Có phải bỏ mất chi phí hai nhóm?",
+        "### 5. Max delay 134 phút có mâu thuẫn với hai kỳ quota 0 dài 120 phút không?",
+        "### 6. Nếu mọi chuyến cuối cùng đều được nhận, có thể gọi kết quả công bằng không?",
+        "### 7. Vì sao Rate/Need* có quota nhưng không dùng hết trong E2?",
+        "### 8. Vì sao AF luôn 144? AF có đo ảnh hưởng suy giảm không?",
+        "### 9. Mean delay phải lấy TD/144 hay TD/AF?",
+        "### 10. Vì sao E1 hồi phục 420 hoặc 540 tùy bảng?",
+        "### 11. Tăng beta có làm các nhóm được đối xử công bằng hơn không?",
+        "### 12. E-MIT đang tối ưu toàn cục hay chưa?",
+        "### 13. Vì sao chọn cohort 113/112 thay toàn bộ 144?",
+        "### 14. Tỷ trọng 128/16 có đủ xác định tác động của chi phí không?",
+        "### 15. Có thể so J E1 với E2, hoặc J giữa các ca giá, để nói kịch bản nào tốt hơn không?",
+        "### 16. Với 233 tests PASS, có thể nghiệm thu nghiên cứu và áp dụng khai thác chưa?",
+        "### 17. Mô hình có áp dụng được khi năng lực suy giảm vì nguyên nhân khác thời tiết không?",
+        "### 18. Quy trình sử dụng mô hình trong một tình huống điều tiết giả định gồm những bước nào?",
+        "## 11. Danh mục bằng chứng và bảng/hình dùng khi chỉnh báo cáo"
+      ],
+      "sha256": "bafb5bf342bdea7a7c060b553c3800afe735d6acdef9c423fdc09331af0a4c31"
+    },
+    {
+      "bytes": 15915,
+      "file": "docs/acceptance_v1/verification/artifact_check.log",
+      "sha256": "8cc32fe7d30088334b0712b12c9a499029cc9d5943b21b55c47082bf424f8ca2"
+    },
+    {
+      "bytes": 15531,
+      "file": "docs/acceptance_v1/verification/ARTIFACT_CONSISTENCY.json",
+      "json_top_level_keys": [
+        "E1_Rate_NeedStar_group_periods_and_schedule_identical",
+        "additional_raw_schedule_checks",
+        "additional_raw_schedule_failures",
+        "arithmetic_scope",
+        "audit_status",
+        "checker_sha256",
+        "data_dictionary_matches_frozen_metadata",
+        "figure_count",
+        "figures",
+        "frozen_report_matches_in_memory_constructor",
+        "independent_arithmetic_checks",
+        "independent_arithmetic_failures",
+        "manual_visual_review_count",
+        "max_delay_witnesses",
+        "new_optimization_run",
+        "new_simulation_run",
+        "plotted_numeric_values_checked",
+        "raw_schedule_scope",
+        "reported_prose_issues",
+        "reproduce",
+        "research_approval_granted_by_this_audit",
+        "research_status",
+        "scope",
+        "source_count",
+        "source_hashes",
+        "table_count",
+        "table_rows",
+        "tables",
+        "unused_degraded_slot_witnesses"
+      ],
+      "sha256": "e260f89bcf04a666574616f939895a86911a30965dc121123b9841cedc0a8db8"
+    },
+    {
+      "bytes": 17977,
+      "file": "docs/acceptance_v1/verification/check_artifact_consistency.py",
+      "sha256": "a88638d5ab24d32e64edf0afabd45f8f14bc987021200b21998745909551d045"
+    },
+    {
+      "bytes": 15915,
+      "file": "docs/acceptance_v1/verification/final_artifact_check.log",
+      "sha256": "8cc32fe7d30088334b0712b12c9a499029cc9d5943b21b55c47082bf424f8ca2"
+    },
+    {
+      "bytes": 46,
+      "file": "docs/acceptance_v1/verification/final_E1_validation.log",
+      "sha256": "7ed4101930c106586903de8272cf18d4c8d40550c6064807032d3a5608179a90"
+    },
+    {
+      "bytes": 702,
+      "file": "docs/acceptance_v1/verification/final_E2_validation.log",
+      "sha256": "d9ae1b3e19a8da8be1c10d25d5ea980d7ec7ba606f6edbfdc555c4ad431d9acf"
+    },
+    {
+      "bytes": 66109,
+      "file": "docs/acceptance_v1/verification/FINAL_TECHNICAL_VERIFICATION.json",
+      "json_top_level_keys": [
+        "C12_actual_status",
+        "S06_accessed",
+        "actual_decisions",
+        "algorithms_inputs_costs_cohorts_baselines_changed",
+        "all_writes_confined_to",
+        "artifact_failures",
+        "candidate_primary_numeric_cells_checked",
+        "checks",
+        "claims_classification_counts",
+        "doc_links",
+        "figures",
+        "formal_approval_date",
+        "independent_arithmetic_checks",
+        "level1_review_status",
+        "level2_document_status",
+        "local_links_and_anchors_checked",
+        "matrix_dimensions_verified",
+        "new_document_count_requested",
+        "new_files_count",
+        "new_files_sha256",
+        "new_research_optimization_run",
+        "new_research_simulation_results",
+        "new_source_discrepancy",
+        "new_work_plan_count",
+        "old_result_writers_called",
+        "original_draft_sha256",
+        "plotted_values",
+        "post_manifest_sha256",
+        "protected_file_mismatches",
+        "protected_files_unchanged",
+        "raw_input_frozen_schedule_checks",
+        "ready_to_publish_final_research_conclusions",
+        "research_approval_granted_by_this_work",
+        "research_status",
+        "researcher_signature",
+        "review_method",
+        "supervisor_QA_count",
+        "supervisor_approval",
+        "table_rows",
+        "tables",
+        "technical_status",
+        "unit_tests_may_run_existing_cases_in_memory",
+        "visual_PNG_reviews"
+      ],
+      "sha256": "370c1560d687f8b36bc02dd37cba97cc6cf19801b083f3f4c047dbe156deece8"
+    },
+    {
+      "bytes": 35566,
+      "file": "docs/acceptance_v1/verification/final_tests.log",
+      "sha256": "83348e89bb1684c7c65f2eca87212ee908aee44c93ab7fdd4d2d4701e057456b"
+    },
+    {
+      "bytes": 46,
+      "file": "docs/acceptance_v1/verification/initial_E1_validation.log",
+      "sha256": "7ed4101930c106586903de8272cf18d4c8d40550c6064807032d3a5608179a90"
+    },
+    {
+      "bytes": 702,
+      "file": "docs/acceptance_v1/verification/initial_E2_validation.log",
+      "sha256": "d9ae1b3e19a8da8be1c10d25d5ea980d7ec7ba606f6edbfdc555c4ad431d9acf"
+    },
+    {
+      "bytes": 35566,
+      "file": "docs/acceptance_v1/verification/initial_tests.log",
+      "sha256": "054912dc19053e8d189a8972144a4ec319271296e069323e1fe3b81a41429206"
+    },
+    {
+      "bytes": 1381,
+      "file": "docs/acceptance_v1/verification/LEVEL1_HANDOFF.json",
+      "json_top_level_keys": [
+        "C01",
+        "C02_C12",
+        "REVISE_items",
+        "formal_approval_date",
+        "independent_gate_review",
+        "level1_files_sha256",
+        "next_stage",
+        "protected_files_unchanged",
+        "recommendation_counts",
+        "research_status",
+        "researcher_approval_granted_by_review",
+        "researcher_signature",
+        "stage",
+        "supervisor_approval"
+      ],
+      "sha256": "c2129d9e3bfcebd5754e467ad2999987b3c0bc51ab4c962acd16a96e2179d735"
+    },
+    {
+      "bytes": 41827,
+      "file": "docs/acceptance_v1/verification/POST_ACCEPTANCE_MANIFEST.json",
+      "json_top_level_keys": [
+        "excluded_self_referential_files",
+        "new_files_sha256",
+        "outside_acceptance_folder_added_modified_or_removed",
+        "protected_file_count",
+        "protected_files_sha256",
+        "research_status"
+      ],
+      "sha256": "4abcda79cef558b87dd81070cbfe143b342d2ba1c46a32631f79da83a2f9d99b"
+    },
+    {
+      "bytes": 38709,
+      "file": "docs/acceptance_v1/verification/PRE_ACCEPTANCE_MANIFEST.json",
+      "json_top_level_keys": [
+        "approval_note",
+        "exclusions",
+        "local_record_date",
+        "phase",
+        "protected_file_count",
+        "protected_files_sha256",
+        "research_status",
+        "scope"
+      ],
+      "sha256": "2b53f631456b7a1d2fa8b181f5205c2348cc969829808f0bfa83f348759e4fa5"
+    },
+    {
+      "bytes": 480,
+      "file": "docs/acceptance_v1/verification/REQUEST_PROVENANCE.json",
+      "json_top_level_keys": [
+        "approval_level",
+        "attachment_path",
+        "formal_approval_date",
+        "research_status",
+        "researcher_signature",
+        "sha256",
+        "source",
+        "supervisor_approval"
+      ],
+      "sha256": "2739de64818dd12d7218ab9867ebd058caf0f6880481fc999ff7b054907bb586"
+    },
+    {
+      "bytes": 8735,
+      "file": "docs/acceptance_v1/verification/REQUEST_USER_PROVIDED.txt",
+      "sha256": "fda5b25e4ddb21029ae0fe0c25073c3a6b27e63cc0424ec77d9dbc35017cda66"
+    },
+    {
+      "bytes": 9618,
+      "file": "docs/acceptance_v1/verification/verify_acceptance_package.py",
+      "sha256": "208466b91943f0185e481a7ed1cead7a6edefb7e7c222f6c810b705d81ff75dc"
+    }
+  ],
+  "research_status": "EXPLORATORY_NOT_FINAL",
+  "source_version_note": "Historical pending statuses are retained; current user decision will be recorded as a new layer, not inferred from tests."
+}

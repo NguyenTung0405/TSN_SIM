@@ -1,0 +1,5 @@
+{
+  "only_endpoint": "/api/health",
+  "results": [],
+  "solver_endpoints_called": false
+}

@@ -1,0 +1,26 @@
+{
+  "artifact_sha256": {
+    "config/E2_SKEW_EXPLORATORY.json": "e409331a4787d3133159859a1030dcf00015e4308a79b45fb11bdec0523cf5bc",
+    "data/e2/control_cohort_E2_EXPLORATORY.csv": "b6dc963e11cb359a3ea7a919dac27c735e96cf3c12e08cbf41caaa4cee43fa94",
+    "data/e2/costs_E2_EXPLORATORY.csv": "34e7a144f3b1cef7ecda25b06de5010230206bda29502eba8410882a9f5ca124",
+    "data/e2/flights_E2_EXPLORATORY.csv": "d916988417d9fa70a612f169193b34cbaa285c59de0ccf27cef413546e6e2189"
+  },
+  "cohort_count": 112,
+  "flight_count": 144,
+  "frozen_before_optimization": true,
+  "generation_rule": "PRECOMMITTED_E2_SKEW_MIDPOINT_ATR_ROTATION_v1",
+  "research_status": "EXPLORATORY_NOT_FINAL",
+  "scenario_id": "TSN_E2_SKEW144_EXPLORATORY",
+  "schema_version": "E2_FROZEN_INPUT_MANIFEST_v1",
+  "source_e1_sha256": {
+    "config/research_contract_v1_REVIEW.json": "44692fab550ddb95e54fb22a38f131a0f019a56f44703bea739ad781988895bb",
+    "config/research_contract_v2_BALANCED_REVIEW.json": "d47ddf6c5e7f2db3a151606e3202bd8551ed2c48c855a5efbea93f7d99b2de2e",
+    "config/scenario.json": "55b6d4c9a447460190c2c8a8c4a399a0e68fd87b22f0195a51081a33a3d40bda",
+    "data/capacity_by_period.csv": "7d4c2bd3866e8436ed0a82c1259009e950906728ad6b3ef13d58426b11707615",
+    "data/control_cohort_TSNR3_FIXED113_REVIEW.csv": "078dddca92b091f688c91acc7b65b8f3dd35cc9c8a76a7751c3d27ff5d828f37",
+    "data/flights_E1_timing_provisional_144.csv": "7e71b2ef30e2bffb1cc97473bcc19f0cf9c5605b9ea774051927a3ea07406bf6",
+    "data/groups.csv": "df9a7599ef2d7c83244c32c69834aceef13a67687c9b2ff8117aacc7854e15a0",
+    "data/research_cost_BALANCED_A320_ATR72_144_V2_REVIEW.csv": "e006df37fd539f7fe126fb0f0d49c1066c17031335bf08b7a00ba748058fc9c4",
+    "docs/STEP01_INPUT_HASH_LOCK.json": "3f21ee39f185e823263bac8c01df088188df4df17225b093fccb9efe897076e3"
+  }
+}

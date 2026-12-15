@@ -1,0 +1,29 @@
+{
+  "C01": "RESEARCHER_CONFIRMED_IN_PRINCIPLE",
+  "C02_C11": {
+    "C02": "RESEARCHER_ACCEPTED_WITH_CONDITIONS",
+    "C03": "RESEARCHER_ACCEPTED_WITH_CONDITIONS",
+    "C04": "RESEARCHER_ACCEPTED_WITH_CONDITIONS",
+    "C05": "RESEARCHER_ACCEPTED_WITH_CONDITIONS",
+    "C06": "RESEARCHER_ACCEPTED_WITH_CONDITIONS",
+    "C07": "RESEARCHER_ACCEPTED_WITH_CONDITIONS",
+    "C08": "RESEARCHER_ACCEPTED_WITH_CONDITIONS",
+    "C09": "RESEARCHER_ACCEPTED_WITH_CONDITIONS",
+    "C10": "RESEARCHER_ACCEPTED_WITH_CONDITIONS",
+    "C11": "RESEARCHER_ACCEPTED_WITH_CONDITIONS"
+  },
+  "C12": "AUTHORIZED_FOR_SUPERVISOR_DRAFT_DISCUSSION_ONLY",
+  "final_research_release_authorized": false,
+  "formal_signature_date": null,
+  "incorporated_documents_sha256": {
+    "docs/acceptance_v1/C01_C11_DECISION_MATRIX.md": "1cb742e3a39573f38d5b258ca42dabc78d4bedf3897e22fd6fb95f94c6ed9351",
+    "docs/acceptance_v1/C02_C04_C07_C08_RATIONALE_ADDENDUM.md": "9034deffcdcd433e7212fd27dcbd3621e50cda14882e72f9399cc224ec232295",
+    "docs/acceptance_v1/RESEARCHER_FINAL_CONDITIONAL_ACCEPTANCE_RECORD_V1.md": "eacf2038a06fbc81a58432cf369838d5e2f48c6ef48340de426cb81a6cb7ca0c"
+  },
+  "research_status": "EXPLORATORY_NOT_FINAL",
+  "researcher_signature": null,
+  "source": "Current direct user request, Part A quoted verbatim with an editorial excerpt header",
+  "source_file": "USER_REQUEST_CURRENT.txt",
+  "source_sha256": "1067cc986414e209efd49dd502f7a38795d2662e1302729f3af65c253b2a68eb",
+  "supervisor_approval": null
+}

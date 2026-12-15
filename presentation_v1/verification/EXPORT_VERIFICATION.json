@@ -1,0 +1,29 @@
+{
+  "TDD_broken_reparse_RED_then_GREEN": true,
+  "TDD_initial_missing_feature_RED": true,
+  "existing_host_files_read_or_imported": false,
+  "exporter_tests_passed": 13,
+  "generated_files_sha256": {
+    "frozen-data.js": "65a8f023d1eda3def237b15e47e5eaf736dbe75d708693236541f05075892715",
+    "snapshot-info.js": "1a74c5326aa4f505057af116358a4e0c93f28b5909c77e7ed503c56957624ef6"
+  },
+  "new_optimizer_run": false,
+  "new_simulation_run": false,
+  "research_status": "EXPLORATORY_NOT_FINAL",
+  "result": {
+    "benchmark_id": "TSN_SIM_BENCHMARK_V1_CONDITIONAL_20261027",
+    "case_count": 6,
+    "data_sha256": "65a8f023d1eda3def237b15e47e5eaf736dbe75d708693236541f05075892715",
+    "frozen_file_count": 346,
+    "group_period_rows": 360,
+    "new_simulation_run": false,
+    "output_dir": "C:\\Users\\Tung Nguyen\\Documents\\VAA\\VAA DOC\\Học kỳ 10 2627\\Chuyên đề quản lý hoạt động bay\\code\\beijing_emit\\web\\story\\tsn-sim",
+    "research_status": "EXPLORATORY_NOT_FINAL",
+    "snapshot_info_sha256": "1a74c5326aa4f505057af116358a4e0c93f28b5909c77e7ed503c56957624ef6"
+  },
+  "scientific_modules_imported": false,
+  "status": "PASS",
+  "test_command": "python -B -m unittest discover -s presentation_v1/tests -v",
+  "test_scope": "Source row equality, frozen-source tamper rejection in internal clone, deterministic wrappers/hash, write boundary, hardlink and broken reparse rejection, no engine/host imports.",
+  "two_exports_identical": true
+}

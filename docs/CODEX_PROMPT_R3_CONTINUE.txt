@@ -1,0 +1,24 @@
+Bạn đang làm trong THƯ MỤC TSN_SIM ĐỘC LẬP, không chỉnh sửa/import S06.
+
+Hãy đọc trước:
+- docs/TSN_RESEARCH_CONTRACT_R1_R6_v1_REVIEW.md
+- config/research_contract_v1_REVIEW.json
+- docs/HUANG_STEP02_DISCREPANCIES.md
+- docs/IMPLEMENTATION_BLOCKERS.md
+- references/Huang_et_al_2019.pdf (Eqs. 1–14 và Algorithms 1–2)
+
+Mục tiêu: kiểm tra và tiếp tục bản tích hợp R1–R6, KHÔNG tự mở rộng sang mô phỏng thời gian bay, ETOT/CTOT hay GUI.
+
+Bộ dữ liệu từ Step 1 (scenario.json, groups.csv, capacity_by_period.csv, flights_E1_timing_provisional_144.csv) là BẤT BIẾN. Đối chiếu SHA256; không xóa hoặc sửa chúng.
+
+Đã có mã mới ở tsn_sim/research_trial.py, tsn_sim/research_sensitivity.py, một mở rộng mục tiêu trong tsn_sim/objectives.py, 10 tests/test_research_contract.py, dữ liệu chi phí A320/ATR72 tổng hợp và danh sách 113 chuyến đóng băng trước khi tối ưu. KHÔNG viết lại các module hiện tại nếu không phát hiện lỗi cụ thể.
+
+Thứ tự làm:
+1. Chạy `python -B tests/validate_inputs.py --root .` và `python -B -m unittest discover -s tests -p 'test_*.py' -v`.
+2. Chạy `python -B -m tsn_sim.research_trial --root .` và `python -B -m tsn_sim.research_sensitivity --root .`, đối chiếu output với docs/TSN_R3_TRIAL_AUDIT.md và JSON/CSV trong results/research_trial/.
+3. Kiểm tra kỹ rằng cùng 144 a_f được dùng trong E1 và all-normal; Cost_ctl sử dụng đúng 113 ID đã precommit; Cost_all tính đủ 144; không bỏ 5 carry-in; không có kiểm soát chọn lại cohort theo kết quả; nếu CENSORED thì cả hai tổng Cost/TD null.
+4. Kiểm tra Eq12 gồm biến động giữa hai kỳ suy giảm VÀ bước sang phục hồi; kiểm tra Eq5 != Eq8; không khẳng định tối ưu toàn cục; không tuyên bố wake separation hoặc CTOT đã được thực thi.
+5. Ghi rõ còn 2 giả định chờ người nghiên cứu chốt riêng: (a) phân bổ 128/16 và 16 ATR72 hiện rơi vào G3/G4, (b) chính sách freeze F_ctl_proxy=113 không phải F_ctl động chính xác của Huang.
+6. TUYỆT ĐỐI KHÔNG tạo baseline Rate-based hoặc Need-based* tưởng tượng, không sửa hệ số hay trọng số nếu chưa có quyết định mới. Bước 3 chỉ bắt đầu sau khi nhất quán phương pháp đối chứng và cùng bộ lịch, Cost, L.
+
+Cuối cùng báo cáo tiếng Việt: điều kiện PASS/FAIL, mã nguồn thay đổi, khác biệt với paper, các assumptions chưa được duyệt; nói rõ mọi dữ liệu hiện tại là EXPLORATORY, KHÔNG PHẢI KẾT QUẢ NGHIÊN CỨU CHÍNH THỨC.

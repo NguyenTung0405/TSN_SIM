@@ -1,0 +1,311 @@
+{
+  "check_count": 38169,
+  "claims_global_Huang_Eq6_optimum": false,
+  "conditional_beta_oracles": {
+    "E1": {
+      "beta_results": [
+        {
+          "Cost_ctl": 392955.9666666667,
+          "Cost_ctl_exact": "11788679/30",
+          "J": 392955.9666666667,
+          "J_exact": "11788679/30",
+          "L": 57,
+          "beta": 0,
+          "rows_G1_to_G5": [
+            [
+              1,
+              5
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "Cost_ctl": 392955.9666666667,
+          "Cost_ctl_exact": "11788679/30",
+          "J": 393012.9666666667,
+          "J_exact": "11790389/30",
+          "L": 57,
+          "beta": 1,
+          "rows_G1_to_G5": [
+            [
+              1,
+              5
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "Cost_ctl": 394697.56666666665,
+          "Cost_ctl_exact": "11840927/30",
+          "J": 398397.56666666665,
+          "J_exact": "11951927/30",
+          "L": 37,
+          "beta": 100,
+          "rows_G1_to_G5": [
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "Cost_ctl": 397600.23333333334,
+          "Cost_ctl_exact": "11928007/30",
+          "J": 424600.23333333334,
+          "J_exact": "12738007/30",
+          "L": 27,
+          "beta": 1000,
+          "rows_G1_to_G5": [
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ],
+      "feasible_combinations": 362,
+      "restricted_minimum_L": 27,
+      "stage1_totals": {
+        "G1": 6,
+        "G2": 5,
+        "G3": 6,
+        "G4": 4,
+        "G5": 3
+      }
+    },
+    "E2": {
+      "beta_results": [
+        {
+          "Cost_ctl": 547941.3333333334,
+          "Cost_ctl_exact": "1643824/3",
+          "J": 547941.3333333334,
+          "J_exact": "1643824/3",
+          "L": 45,
+          "beta": 0,
+          "rows_G1_to_G5": [
+            [
+              5,
+              3
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "Cost_ctl": 547941.3333333334,
+          "Cost_ctl_exact": "1643824/3",
+          "J": 547986.3333333334,
+          "J_exact": "1643959/3",
+          "L": 45,
+          "beta": 1,
+          "rows_G1_to_G5": [
+            [
+              5,
+              3
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "Cost_ctl": 547941.3333333334,
+          "Cost_ctl_exact": "1643824/3",
+          "J": 552441.3333333334,
+          "J_exact": "1657324/3",
+          "L": 45,
+          "beta": 100,
+          "rows_G1_to_G5": [
+            [
+              5,
+              3
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "Cost_ctl": 550118.3333333334,
+          "Cost_ctl_exact": "1650355/3",
+          "J": 585118.3333333334,
+          "J_exact": "1755355/3",
+          "L": 35,
+          "beta": 1000,
+          "rows_G1_to_G5": [
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "feasible_combinations": 7,
+      "restricted_minimum_L": 35,
+      "stage1_totals": {
+        "G1": 8,
+        "G2": 8,
+        "G3": 8,
+        "G4": 0,
+        "G5": 0
+      }
+    }
+  },
+  "failure_count": 0,
+  "failures": [],
+  "imports_tsn_sim": false,
+  "input_sha256": {
+    "E1": {
+      "data/control_cohort_TSNR3_FIXED113_REVIEW.csv": "078dddca92b091f688c91acc7b65b8f3dd35cc9c8a76a7751c3d27ff5d828f37",
+      "data/flights_E1_timing_provisional_144.csv": "7e71b2ef30e2bffb1cc97473bcc19f0cf9c5605b9ea774051927a3ea07406bf6",
+      "data/research_cost_BALANCED_A320_ATR72_144_V2_REVIEW.csv": "e006df37fd539f7fe126fb0f0d49c1066c17031335bf08b7a00ba748058fc9c4",
+      "results/step03_exploratory/STEP03_EXPLORATORY_COMPARISON.json": "61117508e23819dfc5c83f7bd70011603db7eae3d9b7cd5ef10405fc05c094fa"
+    },
+    "E2": {
+      "data/e2/control_cohort_E2_EXPLORATORY.csv": "b6dc963e11cb359a3ea7a919dac27c735e96cf3c12e08cbf41caaa4cee43fa94",
+      "data/e2/costs_E2_EXPLORATORY.csv": "34e7a144f3b1cef7ecda25b06de5010230206bda29502eba8410882a9f5ca124",
+      "data/e2/flights_E2_EXPLORATORY.csv": "d916988417d9fa70a612f169193b34cbaa285c59de0ccf27cef413546e6e2189",
+      "results/e2_exploratory/E2_RESULTS_EXPLORATORY.json": "399d5a53fb7609624f855d884285c21eb69dbd77f56eb2e3843b5ffe2257dd6f"
+    }
+  },
+  "limitations": [
+    "Stage 1 totals are read from frozen reports; no independent Stage 1 optimality claim",
+    "All beta searches are conditional on those totals, never global Eq.(6)",
+    "Frozen schedules are complete; censor/empty-scope helper behavior is reviewed in code/tests",
+    "Recovery is a scheduler observation, not literal Huang Eq.(4)"
+  ],
+  "preservation_after": {
+    "all_preserved": true,
+    "mismatches": [],
+    "protected_count": 133
+  },
+  "preservation_before": {
+    "all_preserved": true,
+    "mismatches": [],
+    "protected_count": 133
+  },
+  "research_status": "EXPLORATORY_NOT_FINAL",
+  "scope": "INDEPENDENT_STDLIB_RAW_CSV_FRACTION_FROZEN_STAGE1_TOTALS",
+  "status": "PASS",
+  "verified_primary_cases": 8,
+  "verified_sensitivity_cases": 32,
+  "writes_only": "independent_audit.json adjacent to this script"
+}

@@ -1,0 +1,40 @@
+{
+  "PNG_dimensions": [
+    2400,
+    1560
+  ],
+  "figure_count": 4,
+  "figures": [
+    {
+      "png": "results/e1_e2_audit/figures/01_group_mean_delay_all.png",
+      "png_sha256": "607e046fe7463c405d490ae2a2c1c8342525b31738cbae9f57d80f3b4aade07a",
+      "svg": "results/e1_e2_audit/figures/01_group_mean_delay_all.svg",
+      "svg_sha256": "27936e4071fb0367555d519213472c5a7c188102e00a56effc5840c6ff51fa7c"
+    },
+    {
+      "png": "results/e1_e2_audit/figures/02_e2_g4_g5_quota_admitted_backlog.png",
+      "png_sha256": "2b8995e5c0865abd644419cae6f364a2a8870fc9881c563bbea6e5abb55b8352",
+      "svg": "results/e1_e2_audit/figures/02_e2_g4_g5_quota_admitted_backlog.svg",
+      "svg_sha256": "ccc16f5d2d0c13de63e7f842cd3838511a8e1ba516c55d9406d4022cdb3622ac"
+    },
+    {
+      "png": "results/e1_e2_audit/figures/03_reduced_sector_allocated_used.png",
+      "png_sha256": "78fb6a25f1339afb0b23f40e821543ca7fb0f6efbc7e96ba5f8f598a8091a12e",
+      "svg": "results/e1_e2_audit/figures/03_reduced_sector_allocated_used.svg",
+      "svg_sha256": "30e6bf167b9d494ed73f479c2ada66a1af5ce42e3ebf1bb315ee981405bb83de"
+    },
+    {
+      "png": "results/e1_e2_audit/figures/04_beta_sensitivity_cost_ctl_L.png",
+      "png_sha256": "31b04356eb00cf39dd319b45c118f3d4a80653d1dda55d99b6a8f03695889966",
+      "svg": "results/e1_e2_audit/figures/04_beta_sensitivity_cost_ctl_L.svg",
+      "svg_sha256": "2406224e04d3a3a37ce220e7b4253bafe09ed8ee218049b1c6626a0405f77f8b"
+    }
+  ],
+  "file_count": 8,
+  "renderer": "ReportLab SVG + embedded-font PDFium PNG",
+  "research_status": "EXPLORATORY_NOT_FINAL",
+  "source_sha256": "087f3e5869328b54848ad338982ae08faab5199da517e0f9e8e8178be194d905",
+  "status": "PASS",
+  "svg_label_checks": true,
+  "two_runs_byte_identical": true
+}

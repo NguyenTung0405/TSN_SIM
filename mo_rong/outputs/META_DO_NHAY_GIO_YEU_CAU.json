@@ -1,0 +1,62 @@
+{
+  "alpha": 1,
+  "beta": 1,
+  "capacities": [
+    10,
+    12,
+    14
+  ],
+  "cohort_rule": "chuyến được nhận từ phút 120 trong lịch năng lực bình thường; tái tạo đúng 113/112 chuyến của bộ gốc",
+  "engine_code_sha256": "137d03e78f0e03cf43339385d0db778085f9f67b74539f6bec2bbe049e3cb31f",
+  "input_sha256": {
+    "E1": {
+      "cohort": "078dddca92b091f688c91acc7b65b8f3dd35cc9c8a76a7751c3d27ff5d828f37",
+      "config/scenario.json": "55b6d4c9a447460190c2c8a8c4a399a0e68fd87b22f0195a51081a33a3d40bda",
+      "contract": "d47ddf6c5e7f2db3a151606e3202bd8551ed2c48c855a5efbea93f7d99b2de2e",
+      "cost": "e006df37fd539f7fe126fb0f0d49c1066c17031335bf08b7a00ba748058fc9c4",
+      "data/capacity_by_period.csv": "7d4c2bd3866e8436ed0a82c1259009e950906728ad6b3ef13d58426b11707615",
+      "data/flights_E1_timing_provisional_144.csv": "7e71b2ef30e2bffb1cc97473bcc19f0cf9c5605b9ea774051927a3ea07406bf6",
+      "data/groups.csv": "df9a7599ef2d7c83244c32c69834aceef13a67687c9b2ff8117aacc7854e15a0"
+    },
+    "E2": {
+      "config/E2_SKEW_EXPLORATORY.json": "e409331a4787d3133159859a1030dcf00015e4308a79b45fb11bdec0523cf5bc",
+      "data/e2/INPUT_MANIFEST.json": "7768a1817d13e03868fe7115738d7951369f2601f70bc123cdf71024e7ec5cdb",
+      "data/e2/control_cohort_E2_EXPLORATORY.csv": "b6dc963e11cb359a3ea7a919dac27c735e96cf3c12e08cbf41caaa4cee43fa94",
+      "data/e2/costs_E2_EXPLORATORY.csv": "34e7a144f3b1cef7ecda25b06de5010230206bda29502eba8410882a9f5ca124",
+      "data/e2/flights_E2_EXPLORATORY.csv": "d916988417d9fa70a612f169193b34cbaa285c59de0ccf27cef413546e6e2189"
+    }
+  },
+  "label": "EXPLORATORY_SENSITIVITY_REQUEST_TIMES",
+  "question": "Kết luận E-MIT < Rate-based và Need-based* có phụ thuộc vào một bộ giờ yêu cầu không",
+  "raw_files": {
+    "RAW_E1_AT_DEU_TRONG_KY_XAO_TAU.csv": {
+      "rows": 603
+    },
+    "RAW_E1_A_DEU_TRONG_KY.csv": {
+      "rows": 603
+    },
+    "RAW_E1_B_DICH_PHA_NHOM.csv": {
+      "rows": 603
+    },
+    "RAW_E2_AT_DEU_TRONG_KY_XAO_TAU.csv": {
+      "rows": 603
+    },
+    "RAW_E2_A_DEU_TRONG_KY.csv": {
+      "rows": 603
+    },
+    "RAW_E2_B_DICH_PHA_NHOM.csv": {
+      "rows": 603
+    }
+  },
+  "sample_0": "bộ gốc, chỉ để đối chiếu, khớp engine.solve; không tính vào thống kê",
+  "scenarios": [
+    "E1",
+    "E2"
+  ],
+  "seed_scheme": "random.Random('TSN-H3|<variant>|<scenario>|<i>'); AT dùng giờ của A, xáo tàu bằng hậu tố '|tau_bay'",
+  "variants": {
+    "AT_DEU_TRONG_KY_XAO_TAU": "Như A, thêm hoán vị loại tàu bay trong nhóm",
+    "A_DEU_TRONG_KY": "Giờ yêu cầu ngẫu nhiên đều trong kỳ (bước 0,1 phút)",
+    "B_DICH_PHA_NHOM": "Mẫu so le gốc, mỗi nhóm dịch pha ngẫu nhiên"
+  }
+}

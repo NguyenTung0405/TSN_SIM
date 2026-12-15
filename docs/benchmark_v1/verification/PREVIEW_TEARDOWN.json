@@ -1,0 +1,7 @@
+{
+  "preview_bind": "127.0.0.1:8797",
+  "listener_present": false,
+  "temporary_browser_tab_closed": true,
+  "owned_preview_stopped": true,
+  "public_deploy": false
+}

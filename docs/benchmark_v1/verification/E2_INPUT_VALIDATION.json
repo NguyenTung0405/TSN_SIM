@@ -1,0 +1,13 @@
+{
+  "cohort_count": 112,
+  "command": "validate",
+  "flight_count": 144,
+  "input_sha256": {
+    "config/E2_SKEW_EXPLORATORY.json": "e409331a4787d3133159859a1030dcf00015e4308a79b45fb11bdec0523cf5bc",
+    "data/e2/INPUT_MANIFEST.json": "7768a1817d13e03868fe7115738d7951369f2601f70bc123cdf71024e7ec5cdb",
+    "data/e2/control_cohort_E2_EXPLORATORY.csv": "b6dc963e11cb359a3ea7a919dac27c735e96cf3c12e08cbf41caaa4cee43fa94",
+    "data/e2/costs_E2_EXPLORATORY.csv": "34e7a144f3b1cef7ecda25b06de5010230206bda29502eba8410882a9f5ca124",
+    "data/e2/flights_E2_EXPLORATORY.csv": "d916988417d9fa70a612f169193b34cbaa285c59de0ccf27cef413546e6e2189"
+  },
+  "research_status": "EXPLORATORY_NOT_FINAL"
+}

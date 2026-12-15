@@ -1,0 +1,4826 @@
+{
+  "arithmetic": "Exact Fraction from raw decimal CSV requests/rates; exact eligible slots and hourly cost /60; exported floats compared at absolute tolerance1e-6.",
+  "case_assignment_counts": [
+    {
+      "all_economic_proxy_counts": {
+        "A320": 128,
+        "ATR72": 16
+      },
+      "case_id": "REFERENCE_V2_OR_E2",
+      "cohort_economic_proxy_counts": {
+        "A320": 101,
+        "ATR72": 12
+      },
+      "cohort_hourly_aircraft_exact": "297012",
+      "cohort_hourly_passenger_exact": "775500",
+      "frozen_cohort_count": 113,
+      "scenario": "E1"
+    },
+    {
+      "all_economic_proxy_counts": {
+        "A320": 128,
+        "ATR72": 16
+      },
+      "case_id": "AIRCRAFT_ONLY_COMPONENT_DIAGNOSTIC",
+      "cohort_economic_proxy_counts": {
+        "A320": 101,
+        "ATR72": 12
+      },
+      "cohort_hourly_aircraft_exact": "297012",
+      "cohort_hourly_passenger_exact": "0",
+      "frozen_cohort_count": 113,
+      "scenario": "E1"
+    },
+    {
+      "all_economic_proxy_counts": {
+        "A320": 144
+      },
+      "case_id": "UNIFORM_A320_ECONOMIC_PROXY_DIAGNOSTIC",
+      "cohort_economic_proxy_counts": {
+        "A320": 113
+      },
+      "cohort_hourly_aircraft_exact": "329508",
+      "cohort_hourly_passenger_exact": "847500",
+      "frozen_cohort_count": 113,
+      "scenario": "E1"
+    },
+    {
+      "all_economic_proxy_counts": {
+        "ATR72": 144
+      },
+      "case_id": "UNIFORM_ATR72_ECONOMIC_PROXY_DIAGNOSTIC",
+      "cohort_economic_proxy_counts": {
+        "ATR72": 113
+      },
+      "cohort_hourly_aircraft_exact": "23504",
+      "cohort_hourly_passenger_exact": "169500",
+      "frozen_cohort_count": 113,
+      "scenario": "E1"
+    },
+    {
+      "all_economic_proxy_counts": {
+        "A320": 128,
+        "ATR72": 16
+      },
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS1",
+      "cohort_economic_proxy_counts": {
+        "A320": 100,
+        "ATR72": 13
+      },
+      "cohort_hourly_aircraft_exact": "294304",
+      "cohort_hourly_passenger_exact": "769500",
+      "frozen_cohort_count": 113,
+      "scenario": "E1"
+    },
+    {
+      "all_economic_proxy_counts": {
+        "A320": 128,
+        "ATR72": 16
+      },
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS2",
+      "cohort_economic_proxy_counts": {
+        "A320": 100,
+        "ATR72": 13
+      },
+      "cohort_hourly_aircraft_exact": "294304",
+      "cohort_hourly_passenger_exact": "769500",
+      "frozen_cohort_count": 113,
+      "scenario": "E1"
+    },
+    {
+      "all_economic_proxy_counts": {
+        "A320": 128,
+        "ATR72": 16
+      },
+      "case_id": "REFERENCE_V2_OR_E2",
+      "cohort_economic_proxy_counts": {
+        "A320": 100,
+        "ATR72": 12
+      },
+      "cohort_hourly_aircraft_exact": "294096",
+      "cohort_hourly_passenger_exact": "768000",
+      "frozen_cohort_count": 112,
+      "scenario": "E2"
+    },
+    {
+      "all_economic_proxy_counts": {
+        "A320": 128,
+        "ATR72": 16
+      },
+      "case_id": "AIRCRAFT_ONLY_COMPONENT_DIAGNOSTIC",
+      "cohort_economic_proxy_counts": {
+        "A320": 100,
+        "ATR72": 12
+      },
+      "cohort_hourly_aircraft_exact": "294096",
+      "cohort_hourly_passenger_exact": "0",
+      "frozen_cohort_count": 112,
+      "scenario": "E2"
+    },
+    {
+      "all_economic_proxy_counts": {
+        "A320": 144
+      },
+      "case_id": "UNIFORM_A320_ECONOMIC_PROXY_DIAGNOSTIC",
+      "cohort_economic_proxy_counts": {
+        "A320": 112
+      },
+      "cohort_hourly_aircraft_exact": "326592",
+      "cohort_hourly_passenger_exact": "840000",
+      "frozen_cohort_count": 112,
+      "scenario": "E2"
+    },
+    {
+      "all_economic_proxy_counts": {
+        "ATR72": 144
+      },
+      "case_id": "UNIFORM_ATR72_ECONOMIC_PROXY_DIAGNOSTIC",
+      "cohort_economic_proxy_counts": {
+        "ATR72": 112
+      },
+      "cohort_hourly_aircraft_exact": "23296",
+      "cohort_hourly_passenger_exact": "168000",
+      "frozen_cohort_count": 112,
+      "scenario": "E2"
+    },
+    {
+      "all_economic_proxy_counts": {
+        "A320": 128,
+        "ATR72": 16
+      },
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS1",
+      "cohort_economic_proxy_counts": {
+        "A320": 100,
+        "ATR72": 12
+      },
+      "cohort_hourly_aircraft_exact": "294096",
+      "cohort_hourly_passenger_exact": "768000",
+      "frozen_cohort_count": 112,
+      "scenario": "E2"
+    },
+    {
+      "all_economic_proxy_counts": {
+        "A320": 128,
+        "ATR72": 16
+      },
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS2",
+      "cohort_economic_proxy_counts": {
+        "A320": 99,
+        "ATR72": 13
+      },
+      "cohort_hourly_aircraft_exact": "291388",
+      "cohort_hourly_passenger_exact": "762000",
+      "frozen_cohort_count": 112,
+      "scenario": "E2"
+    }
+  ],
+  "checks": 100180,
+  "claims_global_Huang_Eq6_optimum": false,
+  "comparison_sha256": {
+    "results/scientific_review/COST_CASE_ATTRIBUTES_EXPLORATORY.csv": "de3350ca2215d29f2b395f9b65156870d3df29a77dac78b5abd8bde89059a782",
+    "results/scientific_review/SCIENTIFIC_RESULTS_EXPLORATORY.json": "54f52961cdb319dba6562eef133e20ff906bf5f863b1cecd94a15aab0aacb60b",
+    "results/scientific_review/verification/PRE_SCIENTIFIC_MANIFEST.json": "42356962c9ba8ad9cb0723debe628a98b3625c156203caa3ecac3dfbed3ec301"
+  },
+  "executes_an_engine": false,
+  "failure_count": 0,
+  "failures": [],
+  "imports_tsn_sim": false,
+  "interpretation": [
+    "All original flights are scheduled before selecting the original frozen113/112 cost cohort.",
+    "Phase1 values include normal prefix, one pooled120-minute imbalance grid, and normal recovery through720.",
+    "Phase1 enumerates every bounded aggregate vector with sum24 and records all exact ties; the engine selects its lexicographically first vector.",
+    "Conditional phase3 enumerates all bounded two-period splits of that selected vector, enforces sum12 per period and shared cap8, then minimizes exact Cost_ctl+recovery-inclusive L with a lex tie.",
+    "No alternate aggregate totals are searched for J; this is not a global Eq6 optimization.",
+    "Uniform proxies are hypothetical economic coefficients; neither these nor rotations assert a physical fleet or wake category.",
+    "Frozen cohort identities do not imply frozen economic composition inside that cohort: rotations preserve group-period totals but may move a proxy across the original cohort boundary.",
+    "The empty passenger component is the deliberate aircraft-only diagnostic, never missing-cost substitution.",
+    "Component exact-string totals equal the oracle's exact raw-price sums; numeric float exports alone use the stated tolerance."
+  ],
+  "oracle": "INDEPENDENT_STDLIB_RAW_CSV_FRACTION_ALL_SIX_COST_CASES",
+  "phase1_and_conditional_searches": [
+    {
+      "aggregate_proxy_values": [
+        {
+          "Cost_ctl_exact": "3672571/10",
+          "aggregate_total": 0,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "3016531/10",
+          "aggregate_total": 1,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "2485483/10",
+          "aggregate_total": 2,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "6047713/30",
+          "aggregate_total": 3,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1538131/10",
+          "aggregate_total": 4,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "214599/2",
+          "aggregate_total": 5,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "2118641/30",
+          "aggregate_total": 6,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "88055/2",
+          "aggregate_total": 7,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "259007/10",
+          "aggregate_total": 8,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "2062123/90",
+          "aggregate_total": 9,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "205219/10",
+          "aggregate_total": 10,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "5612474/15",
+          "aggregate_total": 0,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "920458/3",
+          "aggregate_total": 1,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "3779594/15",
+          "aggregate_total": 2,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "2988146/15",
+          "aggregate_total": 3,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "2227946/15",
+          "aggregate_total": 4,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "312298/3",
+          "aggregate_total": 5,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1051274/15",
+          "aggregate_total": 6,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "671174/15",
+          "aggregate_total": 7,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "90769/3",
+          "aggregate_total": 8,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "238882/9",
+          "aggregate_total": 9,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "416066/15",
+          "aggregate_total": 10,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "370986",
+          "aggregate_total": 0,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "1518202/5",
+          "aggregate_total": 1,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "248794",
+          "aggregate_total": 2,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "980154/5",
+          "aggregate_total": 3,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "726754/5",
+          "aggregate_total": 4,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "504602/5",
+          "aggregate_total": 5,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "66906",
+          "aggregate_total": 6,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "41566",
+          "aggregate_total": 7,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "26642",
+          "aggregate_total": 8,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "76454/3",
+          "aggregate_total": 9,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "122794/5",
+          "aggregate_total": 10,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "3844673/15",
+          "aggregate_total": 0,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "2894423/15",
+          "aggregate_total": 1,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "2139473/15",
+          "aggregate_total": 2,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "1501703/15",
+          "aggregate_total": 3,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "987518/15",
+          "aggregate_total": 4,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "629573/15",
+          "aggregate_total": 5,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "395213/15",
+          "aggregate_total": 6,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "372893/15",
+          "aggregate_total": 7,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "395213/15",
+          "aggregate_total": 8,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "237629",
+          "aggregate_total": 0,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "176456",
+          "aggregate_total": 1,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "128303",
+          "aggregate_total": 2,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "274771/3",
+          "aggregate_total": 3,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "60214",
+          "aggregate_total": 4,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "190463/5",
+          "aggregate_total": 5,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "70889/3",
+          "aggregate_total": 6,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "25947",
+          "aggregate_total": 7,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "22904",
+          "aggregate_total": 8,
+          "group_id": "G5"
+        }
+      ],
+      "aggregate_vector_count": 6258,
+      "case_id": "REFERENCE_V2_OR_E2",
+      "claims_global_Eq6_optimum": false,
+      "conditional_exact_J_tie_count": 1,
+      "conditional_exact_J_ties_G1_to_G5": [
+        [
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "conditional_feasible_pair_vectors": 362,
+      "conditional_minimum_Cost_ctl_exact": "11788679/30",
+      "conditional_minimum_J_exact": "11790389/30",
+      "conditional_minimum_L": 57,
+      "conditional_selected_pairs_G1_to_G5": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "pair_cartesian_count": 3000,
+      "phase1_exact_tie_count": 2,
+      "phase1_exact_ties_G1_to_G5": [
+        [
+          6,
+          5,
+          6,
+          4,
+          3
+        ],
+        [
+          6,
+          6,
+          5,
+          4,
+          3
+        ]
+      ],
+      "phase1_minimum_Cost_ctl_exact": "11971547/30",
+      "phase1_selected_totals": {
+        "G1": 6,
+        "G2": 5,
+        "G3": 6,
+        "G4": 4,
+        "G5": 3
+      },
+      "scenario": "E1"
+    },
+    {
+      "aggregate_proxy_values": [
+        {
+          "Cost_ctl_exact": "508098/5",
+          "aggregate_total": 0,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "417078/5",
+          "aggregate_total": 1,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "343554/5",
+          "aggregate_total": 2,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "837794/15",
+          "aggregate_total": 3,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "213378/5",
+          "aggregate_total": 4,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "29762",
+          "aggregate_total": 5,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "293758/15",
+          "aggregate_total": 6,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "85530/7",
+          "aggregate_total": 7,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "35816/5",
+          "aggregate_total": 8,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "285374/45",
+          "aggregate_total": 9,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "28422/5",
+          "aggregate_total": 10,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "3117073/30",
+          "aggregate_total": 0,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "510941/6",
+          "aggregate_total": 1,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "2097313/30",
+          "aggregate_total": 2,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1657417/30",
+          "aggregate_total": 3,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1235017/30",
+          "aggregate_total": 4,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "173021/6",
+          "aggregate_total": 5,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "582673/30",
+          "aggregate_total": 6,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "371473/30",
+          "aggregate_total": 7,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "50363/6",
+          "aggregate_total": 8,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "132239/18",
+          "aggregate_total": 9,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "230257/30",
+          "aggregate_total": 10,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "206097/2",
+          "aggregate_total": 0,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "843029/10",
+          "aggregate_total": 1,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "138113/2",
+          "aggregate_total": 2,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "543933/10",
+          "aggregate_total": 3,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "403133/10",
+          "aggregate_total": 4,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "279829/10",
+          "aggregate_total": 5,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "37137/2",
+          "aggregate_total": 6,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "23057/2",
+          "aggregate_total": 7,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "14809/2",
+          "aggregate_total": 8,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "14161/2",
+          "aggregate_total": 9,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "68213/10",
+          "aggregate_total": 10,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "1066673/15",
+          "aggregate_total": 0,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "802673/15",
+          "aggregate_total": 1,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "593348/15",
+          "aggregate_total": 2,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "416828/15",
+          "aggregate_total": 3,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "273893/15",
+          "aggregate_total": 4,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "174698/15",
+          "aggregate_total": 5,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "109088/15",
+          "aggregate_total": 6,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "719876/105",
+          "aggregate_total": 7,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "109088/15",
+          "aggregate_total": 8,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "65404",
+          "aggregate_total": 0,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "48481",
+          "aggregate_total": 1,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "35203",
+          "aggregate_total": 2,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "75721/3",
+          "aggregate_total": 3,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "16614",
+          "aggregate_total": 4,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "52713/5",
+          "aggregate_total": 5,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "19589/3",
+          "aggregate_total": 6,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "50429/7",
+          "aggregate_total": 7,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "6304",
+          "aggregate_total": 8,
+          "group_id": "G5"
+        }
+      ],
+      "aggregate_vector_count": 6258,
+      "case_id": "AIRCRAFT_ONLY_COMPONENT_DIAGNOSTIC",
+      "claims_global_Eq6_optimum": false,
+      "conditional_exact_J_tie_count": 1,
+      "conditional_exact_J_ties_G1_to_G5": [
+        [
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "conditional_feasible_pair_vectors": 362,
+      "conditional_minimum_Cost_ctl_exact": "1628902/15",
+      "conditional_minimum_J_exact": "1629757/15",
+      "conditional_minimum_L": 57,
+      "conditional_selected_pairs_G1_to_G5": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "pair_cartesian_count": 3000,
+      "phase1_exact_tie_count": 2,
+      "phase1_exact_ties_G1_to_G5": [
+        [
+          6,
+          5,
+          6,
+          4,
+          3
+        ],
+        [
+          6,
+          6,
+          5,
+          4,
+          3
+        ]
+      ],
+      "phase1_minimum_Cost_ctl_exact": "1657336/15",
+      "phase1_selected_totals": {
+        "G1": 6,
+        "G2": 5,
+        "G3": 6,
+        "G4": 4,
+        "G5": 3
+      },
+      "scenario": "E1"
+    },
+    {
+      "aggregate_proxy_values": [
+        {
+          "Cost_ctl_exact": "405790",
+          "aggregate_total": 0,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1674806/5",
+          "aggregate_total": 1,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1383158/5",
+          "aggregate_total": 2,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1101926/5",
+          "aggregate_total": 3,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "166222",
+          "aggregate_total": 4,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "581126/5",
+          "aggregate_total": 5,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "383222/5",
+          "aggregate_total": 6,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "237398/5",
+          "aggregate_total": 7,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "143654/5",
+          "aggregate_total": 8,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "126294/5",
+          "aggregate_total": 9,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "112406/5",
+          "aggregate_total": 10,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "401450",
+          "aggregate_total": 0,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1653106/5",
+          "aggregate_total": 1,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1361458/5",
+          "aggregate_total": 2,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1080226/5",
+          "aggregate_total": 3,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "161882",
+          "aggregate_total": 4,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "569842/5",
+          "aggregate_total": 5,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "382354/5",
+          "aggregate_total": 6,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "246946/5",
+          "aggregate_total": 7,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "163618/5",
+          "aggregate_total": 8,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "146258/5",
+          "aggregate_total": 9,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "153202/5",
+          "aggregate_total": 10,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "397110",
+          "aggregate_total": 0,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "1631406/5",
+          "aggregate_total": 1,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "1339758/5",
+          "aggregate_total": 2,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "1058526/5",
+          "aggregate_total": 3,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "157542",
+          "aggregate_total": 4,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "548142/5",
+          "aggregate_total": 5,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "360654/5",
+          "aggregate_total": 6,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "225246/5",
+          "aggregate_total": 7,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "141918/5",
+          "aggregate_total": 8,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "408394/15",
+          "aggregate_total": 9,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "131502/5",
+          "aggregate_total": 10,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "1385328/5",
+          "aggregate_total": 0,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "1046808/5",
+          "aggregate_total": 1,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "773388/5",
+          "aggregate_total": 2,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "539028/5",
+          "aggregate_total": 3,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "356748/5",
+          "aggregate_total": 4,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "226548/5",
+          "aggregate_total": 5,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "148428/5",
+          "aggregate_total": 6,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "140988/5",
+          "aggregate_total": 7,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "148428/5",
+          "aggregate_total": 8,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "1368836/5",
+          "aggregate_total": 0,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "1030316/5",
+          "aggregate_total": 1,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "756896/5",
+          "aggregate_total": 2,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "522536/5",
+          "aggregate_total": 3,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "340256/5",
+          "aggregate_total": 4,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "210056/5",
+          "aggregate_total": 5,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "131936/5",
+          "aggregate_total": 6,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "139376/5",
+          "aggregate_total": 7,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "131936/5",
+          "aggregate_total": 8,
+          "group_id": "G5"
+        }
+      ],
+      "aggregate_vector_count": 6258,
+      "case_id": "UNIFORM_A320_ECONOMIC_PROXY_DIAGNOSTIC",
+      "claims_global_Eq6_optimum": false,
+      "conditional_exact_J_tie_count": 2,
+      "conditional_exact_J_ties_G1_to_G5": [
+        [
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "conditional_feasible_pair_vectors": 264,
+      "conditional_minimum_Cost_ctl_exact": "2187794/5",
+      "conditional_minimum_J_exact": "2187929/5",
+      "conditional_minimum_L": 27,
+      "conditional_selected_pairs_G1_to_G5": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "pair_cartesian_count": 2000,
+      "phase1_exact_tie_count": 1,
+      "phase1_exact_ties_G1_to_G5": [
+        [
+          6,
+          6,
+          6,
+          3,
+          3
+        ]
+      ],
+      "phase1_minimum_Cost_ctl_exact": "2187794/5",
+      "phase1_selected_totals": {
+        "G1": 6,
+        "G2": 6,
+        "G3": 6,
+        "G4": 3,
+        "G5": 3
+      },
+      "scenario": "E1"
+    },
+    {
+      "aggregate_proxy_values": [
+        {
+          "Cost_ctl_exact": "399245/6",
+          "aggregate_total": 0,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1647793/30",
+          "aggregate_total": 1,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1360849/30",
+          "aggregate_total": 2,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1084153/30",
+          "aggregate_total": 3,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "163541/6",
+          "aggregate_total": 4,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "571753/30",
+          "aggregate_total": 5,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "377041/30",
+          "aggregate_total": 6,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "233569/30",
+          "aggregate_total": 7,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "141337/30",
+          "aggregate_total": 8,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "41419/10",
+          "aggregate_total": 9,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "110593/30",
+          "aggregate_total": 10,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "394975/6",
+          "aggregate_total": 0,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1626443/30",
+          "aggregate_total": 1,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1339499/30",
+          "aggregate_total": 2,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1062803/30",
+          "aggregate_total": 3,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "159271/6",
+          "aggregate_total": 4,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "560651/30",
+          "aggregate_total": 5,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "376187/30",
+          "aggregate_total": 6,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "242963/30",
+          "aggregate_total": 7,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "160979/30",
+          "aggregate_total": 8,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "143899/30",
+          "aggregate_total": 9,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "150731/30",
+          "aggregate_total": 10,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "130235/2",
+          "aggregate_total": 0,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "535031/10",
+          "aggregate_total": 1,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "439383/10",
+          "aggregate_total": 2,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "347151/10",
+          "aggregate_total": 3,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "51667/2",
+          "aggregate_total": 4,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "179767/10",
+          "aggregate_total": 5,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "118279/10",
+          "aggregate_total": 6,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "73871/10",
+          "aggregate_total": 7,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "46543/10",
+          "aggregate_total": 8,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "401807/90",
+          "aggregate_total": 9,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "43127/10",
+          "aggregate_total": 10,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "227164/5",
+          "aggregate_total": 0,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "171654/5",
+          "aggregate_total": 1,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "126819/5",
+          "aggregate_total": 2,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "88389/5",
+          "aggregate_total": 3,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "58499/5",
+          "aggregate_total": 4,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "37149/5",
+          "aggregate_total": 5,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "24339/5",
+          "aggregate_total": 6,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "23119/5",
+          "aggregate_total": 7,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "24339/5",
+          "aggregate_total": 8,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "673379/15",
+          "aggregate_total": 0,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "506849/15",
+          "aggregate_total": 1,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "372344/15",
+          "aggregate_total": 2,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "257054/15",
+          "aggregate_total": 3,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "167384/15",
+          "aggregate_total": 4,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "103334/15",
+          "aggregate_total": 5,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "64904/15",
+          "aggregate_total": 6,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "68564/15",
+          "aggregate_total": 7,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "64904/15",
+          "aggregate_total": 8,
+          "group_id": "G5"
+        }
+      ],
+      "aggregate_vector_count": 6258,
+      "case_id": "UNIFORM_ATR72_ECONOMIC_PROXY_DIAGNOSTIC",
+      "claims_global_Eq6_optimum": false,
+      "conditional_exact_J_tie_count": 2,
+      "conditional_exact_J_ties_G1_to_G5": [
+        [
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "conditional_feasible_pair_vectors": 264,
+      "conditional_minimum_Cost_ctl_exact": "2152507/30",
+      "conditional_minimum_J_exact": "2153317/30",
+      "conditional_minimum_L": 27,
+      "conditional_selected_pairs_G1_to_G5": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "pair_cartesian_count": 2000,
+      "phase1_exact_tie_count": 1,
+      "phase1_exact_ties_G1_to_G5": [
+        [
+          6,
+          6,
+          6,
+          3,
+          3
+        ]
+      ],
+      "phase1_minimum_Cost_ctl_exact": "2152507/30",
+      "phase1_selected_totals": {
+        "G1": 6,
+        "G2": 6,
+        "G3": 6,
+        "G4": 3,
+        "G5": 3
+      },
+      "scenario": "E1"
+    },
+    {
+      "aggregate_proxy_values": [
+        {
+          "Cost_ctl_exact": "3668217/10",
+          "aggregate_total": 0,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "3012177/10",
+          "aggregate_total": 1,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "2481129/10",
+          "aggregate_total": 2,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1970913/10",
+          "aggregate_total": 3,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1507653/10",
+          "aggregate_total": 4,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1068641/10",
+          "aggregate_total": 5,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "141533/2",
+          "aggregate_total": 6,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "428457/10",
+          "aggregate_total": 7,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "250299/10",
+          "aggregate_total": 8,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "668507/30",
+          "aggregate_total": 9,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "40173/2",
+          "aggregate_total": 10,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "5599412/15",
+          "aggregate_total": 0,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "4589228/15",
+          "aggregate_total": 1,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "3766532/15",
+          "aggregate_total": 2,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "2975084/15",
+          "aggregate_total": 3,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "2214884/15",
+          "aggregate_total": 4,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1548428/15",
+          "aggregate_total": 5,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1038212/15",
+          "aggregate_total": 6,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "684236/15",
+          "aggregate_total": 7,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "460376/15",
+          "aggregate_total": 8,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "408296/15",
+          "aggregate_total": 9,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "429128/15",
+          "aggregate_total": 10,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "3516107/10",
+          "aggregate_total": 0,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "3016811/10",
+          "aggregate_total": 1,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "2468347/10",
+          "aggregate_total": 2,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "388143/2",
+          "aggregate_total": 3,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "286783/2",
+          "aggregate_total": 4,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "989611/10",
+          "aggregate_total": 5,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "1983233/30",
+          "aggregate_total": 6,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "82199/2",
+          "aggregate_total": 7,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "259889/10",
+          "aggregate_total": 8,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "241059/10",
+          "aggregate_total": 9,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "243411/10",
+          "aggregate_total": 10,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "3833788/15",
+          "aggregate_total": 0,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "2883538/15",
+          "aggregate_total": 1,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "2128588/15",
+          "aggregate_total": 2,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "1490818/15",
+          "aggregate_total": 3,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "1009288/15",
+          "aggregate_total": 4,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "651343/15",
+          "aggregate_total": 5,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "416983/15",
+          "aggregate_total": 6,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "394663/15",
+          "aggregate_total": 7,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "416983/15",
+          "aggregate_total": 8,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "237629",
+          "aggregate_total": 0,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "176456",
+          "aggregate_total": 1,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "128303",
+          "aggregate_total": 2,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "85785",
+          "aggregate_total": 3,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "55860",
+          "aggregate_total": 4,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "173047/5",
+          "aggregate_total": 5,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "22904",
+          "aggregate_total": 6,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "23148",
+          "aggregate_total": 7,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "22904",
+          "aggregate_total": 8,
+          "group_id": "G5"
+        }
+      ],
+      "aggregate_vector_count": 6258,
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS1",
+      "claims_global_Eq6_optimum": false,
+      "conditional_exact_J_tie_count": 1,
+      "conditional_exact_J_ties_G1_to_G5": [
+        [
+          [
+            1,
+            5
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "conditional_feasible_pair_vectors": 264,
+      "conditional_minimum_Cost_ctl_exact": "5816671/15",
+      "conditional_minimum_J_exact": "5817466/15",
+      "conditional_minimum_L": 53,
+      "conditional_selected_pairs_G1_to_G5": [
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "pair_cartesian_count": 2000,
+      "phase1_exact_tie_count": 1,
+      "phase1_exact_ties_G1_to_G5": [
+        [
+          6,
+          6,
+          6,
+          3,
+          3
+        ]
+      ],
+      "phase1_minimum_Cost_ctl_exact": "5868919/15",
+      "phase1_selected_totals": {
+        "G1": 6,
+        "G2": 6,
+        "G3": 6,
+        "G4": 3,
+        "G5": 3
+      },
+      "scenario": "E1"
+    },
+    {
+      "aggregate_proxy_values": [
+        {
+          "Cost_ctl_exact": "3663863/10",
+          "aggregate_total": 0,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "3007823/10",
+          "aggregate_total": 1,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "495355/2",
+          "aggregate_total": 2,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1966559/10",
+          "aggregate_total": 3,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "295435/2",
+          "aggregate_total": 4,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1046871/10",
+          "aggregate_total": 5,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "2075101/30",
+          "aggregate_total": 6,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "86811/2",
+          "aggregate_total": 7,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "259007/10",
+          "aggregate_total": 8,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "2105663/90",
+          "aggregate_total": 9,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "196511/10",
+          "aggregate_total": 10,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1117270/3",
+          "aggregate_total": 0,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "4576166/15",
+          "aggregate_total": 1,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "750694/3",
+          "aggregate_total": 2,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "2962022/15",
+          "aggregate_total": 3,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "2201822/15",
+          "aggregate_total": 4,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1535366/15",
+          "aggregate_total": 5,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "347522/5",
+          "aggregate_total": 6,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "693566/15",
+          "aggregate_total": 7,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "466907/15",
+          "aggregate_total": 8,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1298906/45",
+          "aggregate_total": 9,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "88438/3",
+          "aggregate_total": 10,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "370986",
+          "aggregate_total": 0,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "1518202/5",
+          "aggregate_total": 1,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "248794",
+          "aggregate_total": 2,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "980154/5",
+          "aggregate_total": 3,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "726754/5",
+          "aggregate_total": 4,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "504602/5",
+          "aggregate_total": 5,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "325822/5",
+          "aggregate_total": 6,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "202854/5",
+          "aggregate_total": 7,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "128856/5",
+          "aggregate_total": 8,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "1085854/45",
+          "aggregate_total": 9,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "122794/5",
+          "aggregate_total": 10,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "236138",
+          "aggregate_total": 0,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "190204",
+          "aggregate_total": 1,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "139874",
+          "aggregate_total": 2,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "97356",
+          "aggregate_total": 3,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "63077",
+          "aggregate_total": 4,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "39214",
+          "aggregate_total": 5,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "25767",
+          "aggregate_total": 6,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "24279",
+          "aggregate_total": 7,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "25767",
+          "aggregate_total": 8,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "237629",
+          "aggregate_total": 0,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "176456",
+          "aggregate_total": 1,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "134834",
+          "aggregate_total": 2,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "279125/3",
+          "aggregate_total": 3,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "60214",
+          "aggregate_total": 4,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "186109/5",
+          "aggregate_total": 5,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "66535/3",
+          "aggregate_total": 6,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "24081",
+          "aggregate_total": 7,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "22904",
+          "aggregate_total": 8,
+          "group_id": "G5"
+        }
+      ],
+      "aggregate_vector_count": 6258,
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS2",
+      "claims_global_Eq6_optimum": false,
+      "conditional_exact_J_tie_count": 1,
+      "conditional_exact_J_ties_G1_to_G5": [
+        [
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "conditional_feasible_pair_vectors": 362,
+      "conditional_minimum_Cost_ctl_exact": "2318449/6",
+      "conditional_minimum_J_exact": "2318827/6",
+      "conditional_minimum_L": 63,
+      "conditional_selected_pairs_G1_to_G5": [
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "pair_cartesian_count": 3000,
+      "phase1_exact_tie_count": 1,
+      "phase1_exact_ties_G1_to_G5": [
+        [
+          6,
+          5,
+          6,
+          4,
+          3
+        ]
+      ],
+      "phase1_minimum_Cost_ctl_exact": "2356865/6",
+      "phase1_selected_totals": {
+        "G1": 6,
+        "G2": 5,
+        "G3": 6,
+        "G4": 4,
+        "G5": 3
+      },
+      "scenario": "E1"
+    },
+    {
+      "aggregate_proxy_values": [
+        {
+          "Cost_ctl_exact": "3165568/5",
+          "aggregate_total": 0,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "2775052/5",
+          "aggregate_total": 1,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "2447032/5",
+          "aggregate_total": 2,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "2129428/5",
+          "aggregate_total": 3,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "364448",
+          "aggregate_total": 4,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1525468/5",
+          "aggregate_total": 5,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1239112/5",
+          "aggregate_total": 6,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "963172/5",
+          "aggregate_total": 7,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "697648/5",
+          "aggregate_total": 8,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "3991568/45",
+          "aggregate_total": 9,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "197848/5",
+          "aggregate_total": 10,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "3140837/5",
+          "aggregate_total": 0,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "2750321/5",
+          "aggregate_total": 1,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "2422301/5",
+          "aggregate_total": 2,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "2104697/5",
+          "aggregate_total": 3,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1810571/5",
+          "aggregate_total": 4,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1518153/5",
+          "aggregate_total": 5,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1231797/5",
+          "aggregate_total": 6,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "953369/5",
+          "aggregate_total": 7,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "683802/5",
+          "aggregate_total": 8,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1270843/15",
+          "aggregate_total": 9,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "173117/5",
+          "aggregate_total": 10,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "3116106/5",
+          "aggregate_total": 0,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "545118",
+          "aggregate_total": 1,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "479514",
+          "aggregate_total": 2,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "2079966/5",
+          "aggregate_total": 3,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "1772778/5",
+          "aggregate_total": 4,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "1484714/5",
+          "aggregate_total": 5,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "3603782/15",
+          "aggregate_total": 6,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "924906/5",
+          "aggregate_total": 7,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "656894/5",
+          "aggregate_total": 8,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "3581242/45",
+          "aggregate_total": 9,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "148386/5",
+          "aggregate_total": 10,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "1688512/15",
+          "aggregate_total": 0,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "1135267/15",
+          "aggregate_total": 1,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "816382/15",
+          "aggregate_total": 2,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "575617/15",
+          "aggregate_total": 3,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "412972/15",
+          "aggregate_total": 4,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "381724/15",
+          "aggregate_total": 5,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "360892/15",
+          "aggregate_total": 6,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "346012/15",
+          "aggregate_total": 7,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "412972/15",
+          "aggregate_total": 8,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "448231/15",
+          "aggregate_total": 0,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "448231/15",
+          "aggregate_total": 1,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "252931/15",
+          "aggregate_total": 2,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "200851/15",
+          "aggregate_total": 3,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "252931/15",
+          "aggregate_total": 4,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "159187/15",
+          "aggregate_total": 5,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "148771/15",
+          "aggregate_total": 6,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "141331/15",
+          "aggregate_total": 7,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "174811/15",
+          "aggregate_total": 8,
+          "group_id": "G5"
+        }
+      ],
+      "aggregate_vector_count": 6258,
+      "case_id": "REFERENCE_V2_OR_E2",
+      "claims_global_Eq6_optimum": false,
+      "conditional_exact_J_tie_count": 1,
+      "conditional_exact_J_ties_G1_to_G5": [
+        [
+          [
+            5,
+            3
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "conditional_feasible_pair_vectors": 7,
+      "conditional_minimum_Cost_ctl_exact": "1643824/3",
+      "conditional_minimum_J_exact": "1643959/3",
+      "conditional_minimum_L": 45,
+      "conditional_selected_pairs_G1_to_G5": [
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pair_cartesian_count": 27,
+      "phase1_exact_tie_count": 1,
+      "phase1_exact_ties_G1_to_G5": [
+        [
+          8,
+          8,
+          8,
+          0,
+          0
+        ]
+      ],
+      "phase1_minimum_Cost_ctl_exact": "1650355/3",
+      "phase1_selected_totals": {
+        "G1": 8,
+        "G2": 8,
+        "G3": 8,
+        "G4": 0,
+        "G5": 0
+      },
+      "scenario": "E2"
+    },
+    {
+      "aggregate_proxy_values": [
+        {
+          "Cost_ctl_exact": "877568/5",
+          "aggregate_total": 0,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "769052/5",
+          "aggregate_total": 1,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "678032/5",
+          "aggregate_total": 2,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "589928/5",
+          "aggregate_total": 3,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "100948",
+          "aggregate_total": 4,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "422468/5",
+          "aggregate_total": 5,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "343112/5",
+          "aggregate_total": 6,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "266672/5",
+          "aggregate_total": 7,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "193148/5",
+          "aggregate_total": 8,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1105568/45",
+          "aggregate_total": 9,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "54848/5",
+          "aggregate_total": 10,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "870712/5",
+          "aggregate_total": 0,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "762196/5",
+          "aggregate_total": 1,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "671176/5",
+          "aggregate_total": 2,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "583072/5",
+          "aggregate_total": 3,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "501946/5",
+          "aggregate_total": 4,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "421028/5",
+          "aggregate_total": 5,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "341672/5",
+          "aggregate_total": 6,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1851208/35",
+          "aggregate_total": 7,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "189677/5",
+          "aggregate_total": 8,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "352468/15",
+          "aggregate_total": 9,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "47992/5",
+          "aggregate_total": 10,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "863856/5",
+          "aggregate_total": 0,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "151068",
+          "aggregate_total": 1,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "132864",
+          "aggregate_total": 2,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "576216/5",
+          "aggregate_total": 3,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "491028/5",
+          "aggregate_total": 4,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "411464/5",
+          "aggregate_total": 5,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "999032/15",
+          "aggregate_total": 6,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "1795092/35",
+          "aggregate_total": 7,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "182144/5",
+          "aggregate_total": 8,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "992992/45",
+          "aggregate_total": 9,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "41136/5",
+          "aggregate_total": 10,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "466762/15",
+          "aggregate_total": 0,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "312892/15",
+          "aggregate_total": 1,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "224632/15",
+          "aggregate_total": 2,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "158242/15",
+          "aggregate_total": 3,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "113722/15",
+          "aggregate_total": 4,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "104974/15",
+          "aggregate_total": 5,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "99142/15",
+          "aggregate_total": 6,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "664834/105",
+          "aggregate_total": 7,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "113722/15",
+          "aggregate_total": 8,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "124606/15",
+          "aggregate_total": 0,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "124606/15",
+          "aggregate_total": 1,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "69931/15",
+          "aggregate_total": 2,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "55351/15",
+          "aggregate_total": 3,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "69931/15",
+          "aggregate_total": 4,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "43687/15",
+          "aggregate_total": 5,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "40771/15",
+          "aggregate_total": 6,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "270817/105",
+          "aggregate_total": 7,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "48061/15",
+          "aggregate_total": 8,
+          "group_id": "G5"
+        }
+      ],
+      "aggregate_vector_count": 6258,
+      "case_id": "AIRCRAFT_ONLY_COMPONENT_DIAGNOSTIC",
+      "claims_global_Eq6_optimum": false,
+      "conditional_exact_J_tie_count": 1,
+      "conditional_exact_J_ties_G1_to_G5": [
+        [
+          [
+            5,
+            3
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "conditional_feasible_pair_vectors": 7,
+      "conditional_minimum_Cost_ctl_exact": "455224/3",
+      "conditional_minimum_J_exact": "455359/3",
+      "conditional_minimum_L": 45,
+      "conditional_selected_pairs_G1_to_G5": [
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pair_cartesian_count": 27,
+      "phase1_exact_tie_count": 1,
+      "phase1_exact_ties_G1_to_G5": [
+        [
+          8,
+          8,
+          8,
+          0,
+          0
+        ]
+      ],
+      "phase1_minimum_Cost_ctl_exact": "457255/3",
+      "phase1_selected_totals": {
+        "G1": 8,
+        "G2": 8,
+        "G3": 8,
+        "G4": 0,
+        "G5": 0
+      },
+      "scenario": "E2"
+    },
+    {
+      "aggregate_proxy_values": [
+        {
+          "Cost_ctl_exact": "3444224/5",
+          "aggregate_total": 0,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "3027584/5",
+          "aggregate_total": 1,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "534688",
+          "aggregate_total": 2,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "2329712/5",
+          "aggregate_total": 3,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "399280",
+          "aggregate_total": 4,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1673504/5",
+          "aggregate_total": 5,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1361024/5",
+          "aggregate_total": 6,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "211792",
+          "aggregate_total": 7,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "767312/5",
+          "aggregate_total": 8,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "97216",
+          "aggregate_total": 9,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "215264/5",
+          "aggregate_total": 10,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "3417316/5",
+          "aggregate_total": 0,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "3000676/5",
+          "aggregate_total": 1,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "2646532/5",
+          "aggregate_total": 2,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "2302804/5",
+          "aggregate_total": 3,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1969492/5",
+          "aggregate_total": 4,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1646596/5",
+          "aggregate_total": 5,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1334116/5",
+          "aggregate_total": 6,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1032052/5",
+          "aggregate_total": 7,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "740404/5",
+          "aggregate_total": 8,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "459172/5",
+          "aggregate_total": 9,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "188356/5",
+          "aggregate_total": 10,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "3390408/5",
+          "aggregate_total": 0,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "2973768/5",
+          "aggregate_total": 1,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "2619624/5",
+          "aggregate_total": 2,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "2275896/5",
+          "aggregate_total": 3,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "1942584/5",
+          "aggregate_total": 4,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "1619688/5",
+          "aggregate_total": 5,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "1307208/5",
+          "aggregate_total": 6,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "1005144/5",
+          "aggregate_total": 7,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "713496/5",
+          "aggregate_total": 8,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "432264/5",
+          "aggregate_total": 9,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "161448/5",
+          "aggregate_total": 10,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "626696/5",
+          "aggregate_total": 0,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "431396/5",
+          "aggregate_total": 1,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "314216/5",
+          "aggregate_total": 2,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "223076/5",
+          "aggregate_total": 3,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "157976/5",
+          "aggregate_total": 4,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "29512",
+          "aggregate_total": 5,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "140616/5",
+          "aggregate_total": 6,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "135656/5",
+          "aggregate_total": 7,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "157976/5",
+          "aggregate_total": 8,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "158844/5",
+          "aggregate_total": 0,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "158844/5",
+          "aggregate_total": 1,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "93744/5",
+          "aggregate_total": 2,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "76384/5",
+          "aggregate_total": 3,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "93744/5",
+          "aggregate_total": 4,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "62496/5",
+          "aggregate_total": 5,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "59024/5",
+          "aggregate_total": 6,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "56544/5",
+          "aggregate_total": 7,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "67704/5",
+          "aggregate_total": 8,
+          "group_id": "G5"
+        }
+      ],
+      "aggregate_vector_count": 6258,
+      "case_id": "UNIFORM_A320_ECONOMIC_PROXY_DIAGNOSTIC",
+      "claims_global_Eq6_optimum": false,
+      "conditional_exact_J_tie_count": 1,
+      "conditional_exact_J_ties_G1_to_G5": [
+        [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "conditional_feasible_pair_vectors": 7,
+      "conditional_minimum_Cost_ctl_exact": "3006752/5",
+      "conditional_minimum_J_exact": "3006927/5",
+      "conditional_minimum_L": 35,
+      "conditional_selected_pairs_G1_to_G5": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pair_cartesian_count": 27,
+      "phase1_exact_tie_count": 1,
+      "phase1_exact_ties_G1_to_G5": [
+        [
+          8,
+          8,
+          8,
+          0,
+          0
+        ]
+      ],
+      "phase1_minimum_Cost_ctl_exact": "3006752/5",
+      "phase1_selected_totals": {
+        "G1": 8,
+        "G2": 8,
+        "G3": 8,
+        "G4": 0,
+        "G5": 0
+      },
+      "scenario": "E2"
+    },
+    {
+      "aggregate_proxy_values": [
+        {
+          "Cost_ctl_exact": "1694336/15",
+          "aggregate_total": 0,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1489376/15",
+          "aggregate_total": 1,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "263032/3",
+          "aggregate_total": 2,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1146068/15",
+          "aggregate_total": 3,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "196420/3",
+          "aggregate_total": 4,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "823256/15",
+          "aggregate_total": 5,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "669536/15",
+          "aggregate_total": 6,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "104188/3",
+          "aggregate_total": 7,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "377468/15",
+          "aggregate_total": 8,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "47824/3",
+          "aggregate_total": 9,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "105896/15",
+          "aggregate_total": 10,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1681099/15",
+          "aggregate_total": 0,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1476139/15",
+          "aggregate_total": 1,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1301923/15",
+          "aggregate_total": 2,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1132831/15",
+          "aggregate_total": 3,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "968863/15",
+          "aggregate_total": 4,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "810019/15",
+          "aggregate_total": 5,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "656299/15",
+          "aggregate_total": 6,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "507703/15",
+          "aggregate_total": 7,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "364231/15",
+          "aggregate_total": 8,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "225883/15",
+          "aggregate_total": 9,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "92659/15",
+          "aggregate_total": 10,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "555954/5",
+          "aggregate_total": 0,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "487634/5",
+          "aggregate_total": 1,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "429562/5",
+          "aggregate_total": 2,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "373198/5",
+          "aggregate_total": 3,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "318542/5",
+          "aggregate_total": 4,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "265594/5",
+          "aggregate_total": 5,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "214354/5",
+          "aggregate_total": 6,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "164822/5",
+          "aggregate_total": 7,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "116998/5",
+          "aggregate_total": 8,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "70882/5",
+          "aggregate_total": 9,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "26474/5",
+          "aggregate_total": 10,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "308294/15",
+          "aggregate_total": 0,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "212219/15",
+          "aggregate_total": 1,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "154574/15",
+          "aggregate_total": 2,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "109739/15",
+          "aggregate_total": 3,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "77714/15",
+          "aggregate_total": 4,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "14518/3",
+          "aggregate_total": 5,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "23058/5",
+          "aggregate_total": 6,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "66734/15",
+          "aggregate_total": 7,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "77714/15",
+          "aggregate_total": 8,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "26047/5",
+          "aggregate_total": 0,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "26047/5",
+          "aggregate_total": 1,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "15372/5",
+          "aggregate_total": 2,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "37576/15",
+          "aggregate_total": 3,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "15372/5",
+          "aggregate_total": 4,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "10248/5",
+          "aggregate_total": 5,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "29036/15",
+          "aggregate_total": 6,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "9272/5",
+          "aggregate_total": 7,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "11102/5",
+          "aggregate_total": 8,
+          "group_id": "G5"
+        }
+      ],
+      "aggregate_vector_count": 6258,
+      "case_id": "UNIFORM_ATR72_ECONOMIC_PROXY_DIAGNOSTIC",
+      "claims_global_Eq6_optimum": false,
+      "conditional_exact_J_tie_count": 1,
+      "conditional_exact_J_ties_G1_to_G5": [
+        [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "conditional_feasible_pair_vectors": 7,
+      "conditional_minimum_Cost_ctl_exact": "1479128/15",
+      "conditional_minimum_J_exact": "1479653/15",
+      "conditional_minimum_L": 35,
+      "conditional_selected_pairs_G1_to_G5": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pair_cartesian_count": 27,
+      "phase1_exact_tie_count": 1,
+      "phase1_exact_ties_G1_to_G5": [
+        [
+          8,
+          8,
+          8,
+          0,
+          0
+        ]
+      ],
+      "phase1_minimum_Cost_ctl_exact": "1479128/15",
+      "phase1_selected_totals": {
+        "G1": 8,
+        "G2": 8,
+        "G3": 8,
+        "G4": 0,
+        "G5": 0
+      },
+      "scenario": "E2"
+    },
+    {
+      "aggregate_proxy_values": [
+        {
+          "Cost_ctl_exact": "3165568/5",
+          "aggregate_total": 0,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "2775052/5",
+          "aggregate_total": 1,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "2447032/5",
+          "aggregate_total": 2,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "2129428/5",
+          "aggregate_total": 3,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "364448",
+          "aggregate_total": 4,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1525468/5",
+          "aggregate_total": 5,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1239112/5",
+          "aggregate_total": 6,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "963172/5",
+          "aggregate_total": 7,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "697648/5",
+          "aggregate_total": 8,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "88508",
+          "aggregate_total": 9,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "197848/5",
+          "aggregate_total": 10,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "3140837/5",
+          "aggregate_total": 0,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "2750321/5",
+          "aggregate_total": 1,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "2422301/5",
+          "aggregate_total": 2,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "2104697/5",
+          "aggregate_total": 3,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1797509/5",
+          "aggregate_total": 4,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "301889",
+          "aggregate_total": 5,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "735595/3",
+          "aggregate_total": 6,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "949637/5",
+          "aggregate_total": 7,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "136325",
+          "aggregate_total": 8,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "3803821/45",
+          "aggregate_total": 9,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "173117/5",
+          "aggregate_total": 10,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "3116106/5",
+          "aggregate_total": 0,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "545118",
+          "aggregate_total": 1,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "479514",
+          "aggregate_total": 2,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "2079966/5",
+          "aggregate_total": 3,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "1772778/5",
+          "aggregate_total": 4,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "1476006/5",
+          "aggregate_total": 5,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "3586366/15",
+          "aggregate_total": 6,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "921174/5",
+          "aggregate_total": 7,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "654717/5",
+          "aggregate_total": 8,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "3572534/45",
+          "aggregate_total": 9,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "148386/5",
+          "aggregate_total": 10,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "1655857/15",
+          "aggregate_total": 0,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "1102612/15",
+          "aggregate_total": 1,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "783727/15",
+          "aggregate_total": 2,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "542962/15",
+          "aggregate_total": 3,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "412972/15",
+          "aggregate_total": 4,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "368662/15",
+          "aggregate_total": 5,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "127554/5",
+          "aggregate_total": 6,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "355342/15",
+          "aggregate_total": 7,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "412972/15",
+          "aggregate_total": 8,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "448231/15",
+          "aggregate_total": 0,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "448231/15",
+          "aggregate_total": 1,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "252931/15",
+          "aggregate_total": 2,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "200851/15",
+          "aggregate_total": 3,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "252931/15",
+          "aggregate_total": 4,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "159187/15",
+          "aggregate_total": 5,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "148771/15",
+          "aggregate_total": 6,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "141331/15",
+          "aggregate_total": 7,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "174811/15",
+          "aggregate_total": 8,
+          "group_id": "G5"
+        }
+      ],
+      "aggregate_vector_count": 6258,
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS1",
+      "claims_global_Eq6_optimum": false,
+      "conditional_exact_J_tie_count": 1,
+      "conditional_exact_J_ties_G1_to_G5": [
+        [
+          [
+            5,
+            3
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "conditional_feasible_pair_vectors": 7,
+      "conditional_minimum_Cost_ctl_exact": "8179934/15",
+      "conditional_minimum_J_exact": "8180609/15",
+      "conditional_minimum_L": 45,
+      "conditional_selected_pairs_G1_to_G5": [
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pair_cartesian_count": 27,
+      "phase1_exact_tie_count": 1,
+      "phase1_exact_ties_G1_to_G5": [
+        [
+          8,
+          8,
+          8,
+          0,
+          0
+        ]
+      ],
+      "phase1_minimum_Cost_ctl_exact": "8206058/15",
+      "phase1_selected_totals": {
+        "G1": 8,
+        "G2": 8,
+        "G3": 8,
+        "G4": 0,
+        "G5": 0
+      },
+      "scenario": "E2"
+    },
+    {
+      "aggregate_proxy_values": [
+        {
+          "Cost_ctl_exact": "3165568/5",
+          "aggregate_total": 0,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "2775052/5",
+          "aggregate_total": 1,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "2447032/5",
+          "aggregate_total": 2,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "2129428/5",
+          "aggregate_total": 3,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "364448",
+          "aggregate_total": 4,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1525468/5",
+          "aggregate_total": 5,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "1239112/5",
+          "aggregate_total": 6,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "963172/5",
+          "aggregate_total": 7,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "697648/5",
+          "aggregate_total": 8,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "88508",
+          "aggregate_total": 9,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "197848/5",
+          "aggregate_total": 10,
+          "group_id": "G1"
+        },
+        {
+          "Cost_ctl_exact": "3140837/5",
+          "aggregate_total": 0,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "2750321/5",
+          "aggregate_total": 1,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "2422301/5",
+          "aggregate_total": 2,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "2104697/5",
+          "aggregate_total": 3,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1797509/5",
+          "aggregate_total": 4,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "1500737/5",
+          "aggregate_total": 5,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "3660559/15",
+          "aggregate_total": 6,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "189181",
+          "aggregate_total": 7,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "679448/5",
+          "aggregate_total": 8,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "3795113/45",
+          "aggregate_total": 9,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "173117/5",
+          "aggregate_total": 10,
+          "group_id": "G2"
+        },
+        {
+          "Cost_ctl_exact": "3024672/5",
+          "aggregate_total": 0,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "2721236/5",
+          "aggregate_total": 1,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "2428048/5",
+          "aggregate_total": 2,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "6348748/15",
+          "aggregate_total": 3,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "361522",
+          "aggregate_total": 4,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "1506484/5",
+          "aggregate_total": 5,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "3642968/15",
+          "aggregate_total": 6,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "931748/5",
+          "aggregate_total": 7,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "659071/5",
+          "aggregate_total": 8,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "713636/9",
+          "aggregate_total": 9,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "144032/5",
+          "aggregate_total": 10,
+          "group_id": "G3"
+        },
+        {
+          "Cost_ctl_exact": "1688512/15",
+          "aggregate_total": 0,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "1135267/15",
+          "aggregate_total": 1,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "816382/15",
+          "aggregate_total": 2,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "575617/15",
+          "aggregate_total": 3,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "412972/15",
+          "aggregate_total": 4,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "381724/15",
+          "aggregate_total": 5,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "360892/15",
+          "aggregate_total": 6,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "346012/15",
+          "aggregate_total": 7,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "412972/15",
+          "aggregate_total": 8,
+          "group_id": "G4"
+        },
+        {
+          "Cost_ctl_exact": "448231/15",
+          "aggregate_total": 0,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "448231/15",
+          "aggregate_total": 1,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "252931/15",
+          "aggregate_total": 2,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "200851/15",
+          "aggregate_total": 3,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "252931/15",
+          "aggregate_total": 4,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "159187/15",
+          "aggregate_total": 5,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "148771/15",
+          "aggregate_total": 6,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "141331/15",
+          "aggregate_total": 7,
+          "group_id": "G5"
+        },
+        {
+          "Cost_ctl_exact": "174811/15",
+          "aggregate_total": 8,
+          "group_id": "G5"
+        }
+      ],
+      "aggregate_vector_count": 6258,
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS2",
+      "claims_global_Eq6_optimum": false,
+      "conditional_exact_J_tie_count": 1,
+      "conditional_exact_J_ties_G1_to_G5": [
+        [
+          [
+            5,
+            3
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "conditional_feasible_pair_vectors": 7,
+      "conditional_minimum_Cost_ctl_exact": "8225651/15",
+      "conditional_minimum_J_exact": "8226326/15",
+      "conditional_minimum_L": 45,
+      "conditional_selected_pairs_G1_to_G5": [
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pair_cartesian_count": 27,
+      "phase1_exact_tie_count": 1,
+      "phase1_exact_ties_G1_to_G5": [
+        [
+          8,
+          8,
+          8,
+          0,
+          0
+        ]
+      ],
+      "phase1_minimum_Cost_ctl_exact": "8245244/15",
+      "phase1_selected_totals": {
+        "G1": 8,
+        "G2": 8,
+        "G3": 8,
+        "G4": 0,
+        "G5": 0
+      },
+      "scenario": "E2"
+    }
+  ],
+  "preservation_after": {
+    "all_preserved": true,
+    "changed_paths": [],
+    "protected_count": 185
+  },
+  "preservation_before": {
+    "all_preserved": true,
+    "changed_paths": [],
+    "protected_count": 185
+  },
+  "reported_schedule_checks": [
+    {
+      "Cost_all_exact": "6373094/15",
+      "Cost_ctl_exact": "11788679/30",
+      "J_exact": "11790389/30",
+      "L": 57,
+      "case_id": "REFERENCE_V2_OR_E2",
+      "frozen_cohort_count": 113,
+      "method": "EMIT_HUANG_THREE_STAGE_RESTRICTED",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "2220113/5",
+      "Cost_ctl_exact": "12363169/30",
+      "J_exact": "12363919/30",
+      "L": 25,
+      "case_id": "REFERENCE_V2_OR_E2",
+      "frozen_cohort_count": 113,
+      "method": "RATE_HUANG_INTEGERIZED",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "2220113/5",
+      "Cost_ctl_exact": "12363169/30",
+      "J_exact": "12363919/30",
+      "L": 25,
+      "case_id": "REFERENCE_V2_OR_E2",
+      "frozen_cohort_count": 113,
+      "method": "NEED_SECTOR_SHARE_TSN_STAR",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "15782501/15",
+      "Cost_ctl_exact": "30607493/30",
+      "J_exact": "30609473/30",
+      "L": 66,
+      "case_id": "REFERENCE_V2_OR_E2",
+      "frozen_cohort_count": 113,
+      "method": "NEED_PAPER_LITERAL_ROUNDING_DIAGNOSTIC",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "1761344/15",
+      "Cost_ctl_exact": "1628902/15",
+      "J_exact": "1629757/15",
+      "L": 57,
+      "case_id": "AIRCRAFT_ONLY_COMPONENT_DIAGNOSTIC",
+      "frozen_cohort_count": 113,
+      "method": "EMIT_HUANG_THREE_STAGE_RESTRICTED",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "615113/5",
+      "Cost_ctl_exact": "1712897/15",
+      "J_exact": "1713272/15",
+      "L": 25,
+      "case_id": "AIRCRAFT_ONLY_COMPONENT_DIAGNOSTIC",
+      "frozen_cohort_count": 113,
+      "method": "RATE_HUANG_INTEGERIZED",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "615113/5",
+      "Cost_ctl_exact": "1712897/15",
+      "J_exact": "1713272/15",
+      "L": 25,
+      "case_id": "AIRCRAFT_ONLY_COMPONENT_DIAGNOSTIC",
+      "frozen_cohort_count": 113,
+      "method": "NEED_SECTOR_SHARE_TSN_STAR",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "4369001/15",
+      "Cost_ctl_exact": "4236559/15",
+      "J_exact": "4237549/15",
+      "L": 66,
+      "case_id": "AIRCRAFT_ONLY_COMPONENT_DIAGNOSTIC",
+      "frozen_cohort_count": 113,
+      "method": "NEED_PAPER_LITERAL_ROUNDING_DIAGNOSTIC",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "2364432/5",
+      "Cost_ctl_exact": "2187794/5",
+      "J_exact": "2187929/5",
+      "L": 27,
+      "case_id": "UNIFORM_A320_ECONOMIC_PROXY_DIAGNOSTIC",
+      "frozen_cohort_count": 113,
+      "method": "EMIT_HUANG_THREE_STAGE_RESTRICTED",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "2426928/5",
+      "Cost_ctl_exact": "450058",
+      "J_exact": "450083",
+      "L": 25,
+      "case_id": "UNIFORM_A320_ECONOMIC_PROXY_DIAGNOSTIC",
+      "frozen_cohort_count": 113,
+      "method": "RATE_HUANG_INTEGERIZED",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "2426928/5",
+      "Cost_ctl_exact": "450058",
+      "J_exact": "450083",
+      "L": 25,
+      "case_id": "UNIFORM_A320_ECONOMIC_PROXY_DIAGNOSTIC",
+      "frozen_cohort_count": 113,
+      "method": "NEED_SECTOR_SHARE_TSN_STAR",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "5791296/5",
+      "Cost_ctl_exact": "5614658/5",
+      "J_exact": "5614988/5",
+      "L": 66,
+      "case_id": "UNIFORM_A320_ECONOMIC_PROXY_DIAGNOSTIC",
+      "frozen_cohort_count": 113,
+      "method": "NEED_PAPER_LITERAL_ROUNDING_DIAGNOSTIC",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "387716/5",
+      "Cost_ctl_exact": "2152507/30",
+      "J_exact": "2153317/30",
+      "L": 27,
+      "case_id": "UNIFORM_ATR72_ECONOMIC_PROXY_DIAGNOSTIC",
+      "frozen_cohort_count": 113,
+      "method": "EMIT_HUANG_THREE_STAGE_RESTRICTED",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "397964/5",
+      "Cost_ctl_exact": "442799/6",
+      "J_exact": "442949/6",
+      "L": 25,
+      "case_id": "UNIFORM_ATR72_ECONOMIC_PROXY_DIAGNOSTIC",
+      "frozen_cohort_count": 113,
+      "method": "RATE_HUANG_INTEGERIZED",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "397964/5",
+      "Cost_ctl_exact": "442799/6",
+      "J_exact": "442949/6",
+      "L": 25,
+      "case_id": "UNIFORM_ATR72_ECONOMIC_PROXY_DIAGNOSTIC",
+      "frozen_cohort_count": 113,
+      "method": "NEED_SECTOR_SHARE_TSN_STAR",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "949648/5",
+      "Cost_ctl_exact": "5524099/30",
+      "J_exact": "5526079/30",
+      "L": 66,
+      "case_id": "UNIFORM_ATR72_ECONOMIC_PROXY_DIAGNOSTIC",
+      "frozen_cohort_count": 113,
+      "method": "NEED_PAPER_LITERAL_ROUNDING_DIAGNOSTIC",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "2094484/5",
+      "Cost_ctl_exact": "5816671/15",
+      "J_exact": "5817466/15",
+      "L": 53,
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS1",
+      "frozen_cohort_count": 113,
+      "method": "EMIT_HUANG_THREE_STAGE_RESTRICTED",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "6564551/15",
+      "Cost_ctl_exact": "406518",
+      "J_exact": "406543",
+      "L": 25,
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS1",
+      "frozen_cohort_count": 113,
+      "method": "RATE_HUANG_INTEGERIZED",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "6564551/15",
+      "Cost_ctl_exact": "406518",
+      "J_exact": "406543",
+      "L": 25,
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS1",
+      "frozen_cohort_count": 113,
+      "method": "NEED_SECTOR_SHARE_TSN_STAR",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "3142132/3",
+      "Cost_ctl_exact": "5081293/5",
+      "J_exact": "5081623/5",
+      "L": 66,
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS1",
+      "frozen_cohort_count": 113,
+      "method": "NEED_PAPER_LITERAL_ROUNDING_DIAGNOSTIC",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "6296647/15",
+      "Cost_ctl_exact": "2318449/6",
+      "J_exact": "2318827/6",
+      "L": 63,
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS2",
+      "frozen_cohort_count": 113,
+      "method": "EMIT_HUANG_THREE_STAGE_RESTRICTED",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "6610268/15",
+      "Cost_ctl_exact": "12219487/30",
+      "J_exact": "12220237/30",
+      "L": 25,
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS2",
+      "frozen_cohort_count": 113,
+      "method": "RATE_HUANG_INTEGERIZED",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "6610268/15",
+      "Cost_ctl_exact": "12219487/30",
+      "J_exact": "12220237/30",
+      "L": 25,
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS2",
+      "frozen_cohort_count": 113,
+      "method": "NEED_SECTOR_SHARE_TSN_STAR",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "15821687/15",
+      "Cost_ctl_exact": "6128465/6",
+      "J_exact": "6128861/6",
+      "L": 66,
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS2",
+      "frozen_cohort_count": 113,
+      "method": "NEED_PAPER_LITERAL_ROUNDING_DIAGNOSTIC",
+      "scenario": "E1",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "1765043/3",
+      "Cost_ctl_exact": "1643824/3",
+      "J_exact": "1643959/3",
+      "L": 45,
+      "case_id": "REFERENCE_V2_OR_E2",
+      "frozen_cohort_count": 112,
+      "method": "EMIT_HUANG_THREE_STAGE_RESTRICTED",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "14003059/15",
+      "Cost_ctl_exact": "13396964/15",
+      "J_exact": "13397339/15",
+      "L": 25,
+      "case_id": "REFERENCE_V2_OR_E2",
+      "frozen_cohort_count": 112,
+      "method": "RATE_HUANG_INTEGERIZED",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "737835",
+      "Cost_ctl_exact": "2092286/3",
+      "J_exact": "2092367/3",
+      "L": 27,
+      "case_id": "REFERENCE_V2_OR_E2",
+      "frozen_cohort_count": 112,
+      "method": "NEED_SECTOR_SHARE_TSN_STAR",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "24543547/15",
+      "Cost_ctl_exact": "23937452/15",
+      "J_exact": "23938652/15",
+      "L": 80,
+      "case_id": "REFERENCE_V2_OR_E2",
+      "frozen_cohort_count": 112,
+      "method": "NEED_PAPER_LITERAL_ROUNDING_DIAGNOSTIC",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "488768/3",
+      "Cost_ctl_exact": "455224/3",
+      "J_exact": "455359/3",
+      "L": 45,
+      "case_id": "AIRCRAFT_ONLY_COMPONENT_DIAGNOSTIC",
+      "frozen_cohort_count": 112,
+      "method": "EMIT_HUANG_THREE_STAGE_RESTRICTED",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "3878809/15",
+      "Cost_ctl_exact": "3711089/15",
+      "J_exact": "3711464/15",
+      "L": 25,
+      "case_id": "AIRCRAFT_ONLY_COMPONENT_DIAGNOSTIC",
+      "frozen_cohort_count": 112,
+      "method": "RATE_HUANG_INTEGERIZED",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "204385",
+      "Cost_ctl_exact": "579611/3",
+      "J_exact": "579692/3",
+      "L": 27,
+      "case_id": "AIRCRAFT_ONLY_COMPONENT_DIAGNOSTIC",
+      "frozen_cohort_count": 112,
+      "method": "NEED_SECTOR_SHARE_TSN_STAR",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "6799672/15",
+      "Cost_ctl_exact": "6631952/15",
+      "J_exact": "6633152/15",
+      "L": 80,
+      "case_id": "AIRCRAFT_ONLY_COMPONENT_DIAGNOSTIC",
+      "frozen_cohort_count": 112,
+      "method": "NEED_PAPER_LITERAL_ROUNDING_DIAGNOSTIC",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "3229828/5",
+      "Cost_ctl_exact": "3006752/5",
+      "J_exact": "3006927/5",
+      "L": 35,
+      "case_id": "UNIFORM_A320_ECONOMIC_PROXY_DIAGNOSTIC",
+      "frozen_cohort_count": 112,
+      "method": "EMIT_HUANG_THREE_STAGE_RESTRICTED",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "1022504",
+      "Cost_ctl_exact": "4889444/5",
+      "J_exact": "4889569/5",
+      "L": 25,
+      "case_id": "UNIFORM_A320_ECONOMIC_PROXY_DIAGNOSTIC",
+      "frozen_cohort_count": 112,
+      "method": "RATE_HUANG_INTEGERIZED",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "4039672/5",
+      "Cost_ctl_exact": "3816596/5",
+      "J_exact": "3816731/5",
+      "L": 27,
+      "case_id": "UNIFORM_A320_ECONOMIC_PROXY_DIAGNOSTIC",
+      "frozen_cohort_count": 112,
+      "method": "NEED_SECTOR_SHARE_TSN_STAR",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "8948212/5",
+      "Cost_ctl_exact": "8725136/5",
+      "J_exact": "8725536/5",
+      "L": 80,
+      "case_id": "UNIFORM_A320_ECONOMIC_PROXY_DIAGNOSTIC",
+      "frozen_cohort_count": 112,
+      "method": "NEED_PAPER_LITERAL_ROUNDING_DIAGNOSTIC",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "1588867/15",
+      "Cost_ctl_exact": "1479128/15",
+      "J_exact": "1479653/15",
+      "L": 35,
+      "case_id": "UNIFORM_ATR72_ECONOMIC_PROXY_DIAGNOSTIC",
+      "frozen_cohort_count": 112,
+      "method": "EMIT_HUANG_THREE_STAGE_RESTRICTED",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "503006/3",
+      "Cost_ctl_exact": "2405291/15",
+      "J_exact": "2405666/15",
+      "L": 25,
+      "case_id": "UNIFORM_ATR72_ECONOMIC_PROXY_DIAGNOSTIC",
+      "frozen_cohort_count": 112,
+      "method": "RATE_HUANG_INTEGERIZED",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "1987258/15",
+      "Cost_ctl_exact": "1877519/15",
+      "J_exact": "1877924/15",
+      "L": 27,
+      "case_id": "UNIFORM_ATR72_ECONOMIC_PROXY_DIAGNOSTIC",
+      "frozen_cohort_count": 112,
+      "method": "NEED_SECTOR_SHARE_TSN_STAR",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "4401943/15",
+      "Cost_ctl_exact": "4292204/15",
+      "J_exact": "4293404/15",
+      "L": 80,
+      "case_id": "UNIFORM_ATR72_ECONOMIC_PROXY_DIAGNOSTIC",
+      "frozen_cohort_count": 112,
+      "method": "NEED_PAPER_LITERAL_ROUNDING_DIAGNOSTIC",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "8786029/15",
+      "Cost_ctl_exact": "8179934/15",
+      "J_exact": "8180609/15",
+      "L": 45,
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS1",
+      "frozen_cohort_count": 112,
+      "method": "EMIT_HUANG_THREE_STAGE_RESTRICTED",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "4661881/5",
+      "Cost_ctl_exact": "13379548/15",
+      "J_exact": "13379923/15",
+      "L": 25,
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS1",
+      "frozen_cohort_count": 112,
+      "method": "RATE_HUANG_INTEGERIZED",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "11000038/15",
+      "Cost_ctl_exact": "10393943/15",
+      "J_exact": "10394348/15",
+      "L": 27,
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS1",
+      "frozen_cohort_count": 112,
+      "method": "NEED_SECTOR_SHARE_TSN_STAR",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "24510892/15",
+      "Cost_ctl_exact": "23904797/15",
+      "J_exact": "23905997/15",
+      "L": 80,
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS1",
+      "frozen_cohort_count": 112,
+      "method": "NEED_PAPER_LITERAL_ROUNDING_DIAGNOSTIC",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "8844808/15",
+      "Cost_ctl_exact": "8225651/15",
+      "J_exact": "8226326/15",
+      "L": 45,
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS2",
+      "frozen_cohort_count": 112,
+      "method": "EMIT_HUANG_THREE_STAGE_RESTRICTED",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "2817157/3",
+      "Cost_ctl_exact": "4488876/5",
+      "J_exact": "4489001/5",
+      "L": 25,
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS2",
+      "frozen_cohort_count": 112,
+      "method": "RATE_HUANG_INTEGERIZED",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "11084941/15",
+      "Cost_ctl_exact": "10465784/15",
+      "J_exact": "10466189/15",
+      "L": 27,
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS2",
+      "frozen_cohort_count": 112,
+      "method": "NEED_SECTOR_SHARE_TSN_STAR",
+      "scenario": "E2",
+      "scheduled_count": 144
+    },
+    {
+      "Cost_all_exact": "24648043/15",
+      "Cost_ctl_exact": "24028886/15",
+      "J_exact": "24030086/15",
+      "L": 80,
+      "case_id": "ATR_WITHIN_GROUP_PERIOD_ROTATION_PLUS2",
+      "frozen_cohort_count": 112,
+      "method": "NEED_PAPER_LITERAL_ROUNDING_DIAGNOSTIC",
+      "scenario": "E2",
+      "scheduled_count": 144
+    }
+  ],
+  "rerun": "python -B results/scientific_review/verification/cost_case_oracle.py",
+  "research_status": "EXPLORATORY_NOT_FINAL",
+  "script_sha256": "e98d0932ec2d7f262789605b5e41bd53f346d4d324e77a7bfd08ef7ea98e2f0c",
+  "source_sha256": {
+    "E1": {
+      "data/control_cohort_TSNR3_FIXED113_REVIEW.csv": "078dddca92b091f688c91acc7b65b8f3dd35cc9c8a76a7751c3d27ff5d828f37",
+      "data/flights_E1_timing_provisional_144.csv": "7e71b2ef30e2bffb1cc97473bcc19f0cf9c5605b9ea774051927a3ea07406bf6",
+      "data/research_cost_BALANCED_A320_ATR72_144_V2_REVIEW.csv": "e006df37fd539f7fe126fb0f0d49c1066c17031335bf08b7a00ba748058fc9c4",
+      "results/step03_exploratory/STEP03_EXPLORATORY_COMPARISON.json": "61117508e23819dfc5c83f7bd70011603db7eae3d9b7cd5ef10405fc05c094fa"
+    },
+    "E2": {
+      "data/e2/control_cohort_E2_EXPLORATORY.csv": "b6dc963e11cb359a3ea7a919dac27c735e96cf3c12e08cbf41caaa4cee43fa94",
+      "data/e2/costs_E2_EXPLORATORY.csv": "34e7a144f3b1cef7ecda25b06de5010230206bda29502eba8410882a9f5ca124",
+      "data/e2/flights_E2_EXPLORATORY.csv": "d916988417d9fa70a612f169193b34cbaa285c59de0ccf27cef413546e6e2189",
+      "results/e2_exploratory/E2_RESULTS_EXPLORATORY.json": "399d5a53fb7609624f855d884285c21eb69dbd77f56eb2e3843b5ffe2257dd6f"
+    }
+  },
+  "verification": "PASS",
+  "verified_counts": {
+    "aggregate_proxy_values": 612,
+    "attribute_rows_CSV": 1728,
+    "attribute_rows_JSON": 1728,
+    "conditional_EMIT_allocations": 12,
+    "flight_schedule_rows": 6912,
+    "reported_method_schedules": 48,
+    "scenario_cost_cases": 12,
+    "scope_component_rows": 96,
+    "sum24_aggregate_vectors": 75096
+  },
+  "writes_only": "adjacent guarded cost_case_oracle.json"
+}

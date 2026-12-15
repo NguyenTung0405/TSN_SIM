@@ -1,0 +1,116 @@
+# TSN_SIM — GHI NHẬN QUYẾT ĐỊNH NGHIÊN CỨU VÀ HOÀN THIỆN NGHIỆM THU V1
+
+Tiếp tục dự án TSN_SIM tại trạng thái `READY_FOR_RESEARCHER_SIGNOFF / EXPLORATORY_NOT_FINAL`.
+
+Người nghiên cứu đã đọc kết quả kiểm toán và **đồng ý phương án nghiệm thu gộp** sau:
+
+1. C01: Xác nhận phạm vi nghiên cứu E-MIT trên mô hình phân khu tổng hợp có tham chiếu TSN ARR; không tái hiện hoạt động khai thác thực tế.
+2. C03, C05, C06, C09, C10, C11: Đồng ý chấp nhận có điều kiện theo `C01_C11_DECISION_MATRIX.md`, với toàn bộ giới hạn bắt buộc được giữ nguyên.
+3. C02, C04, C07, C08: Chưa nghiệm thu cuối cùng; yêu cầu hoàn thiện giải trình trước khi quyết định.
+4. C12: Cho phép chuẩn bị và sử dụng bản báo cáo **thăm dò để trao đổi với GVHD**, không đồng nghĩa phê duyệt kết luận nghiên cứu chính thức.
+
+Đây là xác nhận của người nghiên cứu được truyền đạt trong yêu cầu này. Không tạo chữ ký, ngày ký, xác nhận GVHD hoặc tự suy diễn phê duyệt bổ sung.
+
+## A. Ghi nhận quyết định
+
+Đọc toàn bộ hồ sơ trong `docs/acceptance_v1/`, đặc biệt:
+
+- `FINAL_ACCEPTANCE_SUMMARY_V1.md`
+- `C01_C11_DECISION_MATRIX.md`
+- `RESEARCHER_SIGNOFF_SHEET.md`
+- `RESEARCH_CONTRACT_V1_ACCEPTANCE_PROPOSAL.md`
+- `CLAIMS_AND_EVIDENCE_MATRIX.md`
+
+Tạo một bản ghi quyết định mới, thể hiện chính xác phạm vi đã được người nghiên cứu đồng ý.
+
+Tách rõ:
+- Xác nhận nguyên tắc.
+- Chấp nhận có điều kiện.
+- Cần giải trình thêm.
+- Cho phép trình GVHD dưới dạng DRAFT.
+- Chưa được phê duyệt phát hành kết luận chính thức.
+
+Giữ nguyên các bản hồ sơ cũ để phục vụ truy vết.
+
+## B. Hoàn thiện bốn mục cần giải trình
+
+### C02 — Kịch bản và dữ liệu
+
+Viết rõ cơ sở lựa chọn 5 nhóm, năng lực 23/12, nhu cầu E1/E2 và lịch midpoint/stagger.
+
+Phân biệt cơ sở từ Huang, tham chiếu TSN và giả định thiết kế riêng.
+
+Giải thích vì sao hai benchmark xác định đủ để nghiên cứu cơ chế trong phạm vi hẹp, nhưng chưa đủ để kết luận tính đại diện khai thác hoặc độ bền vững thống kê.
+
+### C04 — Chi phí kinh tế
+
+Lập bảng truy vết từng hệ số từ Huang và từng giả định TSN.
+
+Giải thích cơ cấu 128 A320/16 ATR72, giả định hành khách 150/30, ánh xạ M/L và đơn vị `paper_cost_units`.
+
+Sử dụng phân tích độ nhạy hiện có để làm rõ mức phụ thuộc của kết quả vào cơ cấu chi phí.
+
+Không khẳng định số tiền tiết kiệm thực tế.
+
+### C07 — Phương pháp đối chứng
+
+Giải thích lý do sử dụng Rate-based integerized và Need-based* TSN làm hai đối chứng chính.
+
+Đối chiếu trực tiếp công thức Need-based trong Huang với bản chuyển thể TSN.
+
+Công bố đầy đủ Hamilton, tie-breaking, dữ liệu thông tin mỗi phương pháp sử dụng và hiện tượng Rate/Need* trùng kết quả ở E1.
+
+Giữ Need literal là chẩn đoán, không coi là đối chứng sử dụng đủ năng lực.
+
+### C08 — Hàm mục tiêu và tính ổn định
+
+Giải thích công thức L hiện hành, bao gồm bước từ kỳ suy giảm cuối sang kỳ phục hồi đầu.
+
+Đối chiếu bất nhất giữa Eq. (12) và Table 7 của Huang; phân biệt nội dung nguồn in, phép suy luận đại số và quy ước đã chọn cho TSN_SIM.
+
+Nêu rõ chưa xác định chắc chắn ý định tác giả.
+
+Giải thích alpha=beta=1, sự khác đơn vị giữa Cost và L, cùng kết quả nhạy beta hiện có.
+
+Không đổi công thức, trọng số hay chạy tối ưu lại.
+
+## C. Hoàn thiện hồ sơ hai cấp
+
+Tạo tài liệu mới trong `docs/acceptance_v1/`, gồm:
+
+1. `RESEARCHER_DECISION_RECORD_V1.md` — ghi nhận quyết định thực tế từ yêu cầu này.
+2. `C02_C04_C07_C08_RATIONALE_ADDENDUM.md` — bản giải trình khoa học chi tiết.
+3. `LEVEL1_ACCEPTANCE_UPDATED.md` — trạng thái cấp 1 sau ghi nhận quyết định, phân biệt mục đã chấp nhận có điều kiện và mục còn chờ.
+4. `LEVEL2_SUPERVISOR_DRAFT_RELEASE.md` — bản tiếng Việt có thể trình GVHD ở trạng thái thăm dò.
+5. `REMAINING_SIGNOFF_ACTIONS.md` — danh sách ngắn những quyết định thật sự còn cần người nghiên cứu/GVHD xác nhận.
+
+Không tự chuyển C02/C04/C07/C08 thành APPROVED chỉ vì đã viết xong giải trình.
+
+Không tự chuyển C12 thành FINAL.
+
+## D. Ràng buộc bảo toàn
+
+- Không thao tác hoặc sửa S06.
+- Không sửa mã nguồn E-MIT, scheduler, các baseline hoặc cohort.
+- Không thay dữ liệu E1/E2 đã khóa.
+- Không thay đổi kết quả đã công bố.
+- Không triển khai E3, GUI hoặc tính năng mới.
+- Không sửa hồ sơ lịch sử; chỉ tạo tài liệu bổ sung có truy vết.
+- Giữ nhãn EXPLORATORY_NOT_FINAL cho các kết quả nghiên cứu hiện hành.
+
+Kiểm tra tính nhất quán của tài liệu mới với nguồn, thực hiện kiểm tra bảo toàn SHA256. Không cần tạo thêm vòng thí nghiệm khoa học chỉ để hoàn tất thủ tục.
+
+## E. Báo cáo cuối bằng tiếng Việt
+
+Cho biết:
+
+1. Những quyết định nào đã được ghi nhận theo xác nhận người nghiên cứu.
+2. Kết quả giải trình C02/C04/C07/C08.
+3. Những vấn đề nào vẫn thiếu cơ sở hoặc cần người nghiên cứu quyết định.
+4. Trạng thái nghiệm thu cấp 1.
+5. Trạng thái phát hành cấp 2.
+6. Các tệp mới được tạo.
+7. Xác nhận bảo toàn nguồn và dữ liệu.
+8. Những việc cuối cùng cần thực hiện để khóa benchmark và chuẩn bị bản báo cáo chính thức.
+
+Mục tiêu là hoàn thiện hồ sơ giải trình, giảm tối đa những mục còn chờ quyết định, nhưng tuyệt đối không tự tạo phê duyệt khoa học hoặc chữ ký thay người nghiên cứu.

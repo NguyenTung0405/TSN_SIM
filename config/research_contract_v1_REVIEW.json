@@ -1,0 +1,75 @@
+{
+  "contract_version": "TSN_R1_R6_DUAL_COST_v1_REVIEW",
+  "status": "USER_APPROVED_PRINCIPLES_DETAIL_ASSUMPTIONS_UNDER_REVIEW",
+  "scope": "TSN_SIM_INDEPENDENT_NO_S06",
+  "paper": "Huang et al 2019, 10.1155/2019/6059608",
+  "source_math": {
+    "time_control": "Eqs 1-4 Section 2.2",
+    "cost": "Eqs 9-11",
+    "L": "Eq 12",
+    "J": "Eqs 6 and 14"
+  },
+  "decisions": {
+    "R1": "USER_APPROVED_SAME_144_E1_REQUEST_TIMES",
+    "R2": "USER_SELECTED_B_MIXED_COST;_128_A320_16_ATR72_ID_MAPPING_INHERITED_PROPOSAL_REVIEW",
+    "R3": "USER_APPROVED_DUAL_COST;_FROZEN_113_POLICY_TSN_ADAPTATION_REVIEW",
+    "R4": "USER_APPROVED_EQ12_WITH_FIRST_RECOVERY_NO_ONSET",
+    "R5": "USER_APPROVED_HUANG_ORIENTED_ALPHA1_BETA1",
+    "R6": "USER_APPROVED_DOCUMENT_ALL_TSN_ADAPTATIONS"
+  },
+  "control_cohort": {
+    "policy": "TSN_FROZEN_ONSET_AND_NORMAL_BASELINE_CARRY_IN_V1",
+    "onset_min": 120,
+    "definition": "requested_min>=120 OR normal_capacity_reference_scheduled_min>=120; normal reference uses same 144 a_f and group caps 5/5/5/4/4 in all 12 periods; frozen BEFORE optimization",
+    "metric_name": "Cost_ctl_proxy_TSN_not_literal_Huang_Fctl",
+    "reference_scope_warning": "Includes all requests after onset up to demand cutoff (480 min); not proven identical to paper time-dependent F_ctl or recovered T_fc."
+  },
+  "aircraft_proxy": {
+    "cost_inputs_csv": "data/research_cost_MIXED_A320_ATR72_144_V1_REVIEW.csv",
+    "physical_types": {
+      "A320": {
+        "paper_economic_proxy": "M",
+        "cost_per_hour": 2916,
+        "passengers": 150,
+        "pax_cost_each_per_hour": 50
+      },
+      "ATR72": {
+        "paper_economic_proxy": "L_NOT_WAKE",
+        "cost_per_hour": 208,
+        "passengers": 30,
+        "pax_cost_each_per_hour": 50
+      }
+    },
+    "counts": {
+      "A320": 128,
+      "ATR72": 16
+    },
+    "unit": "PAPER_COST_UNIT_PER_HOUR_NOT_VND_OR_USD",
+    "provenance": "Huang Table 3, Eq 11 plus TSN synthetic counts and assignment. No actual operational frequencies."
+  },
+  "weights": {
+    "alpha": 1,
+    "beta": 1,
+    "sensitivity_beta_trial_only": [
+      0,
+      1,
+      100,
+      1000
+    ]
+  },
+  "stability": {
+    "convention": "IMBALANCE_PLUS_FIRST_RECOVERY",
+    "formula_zero_based": "sum_g[(q[g,3]-q[g,2])**2+(K[g]-q[g,3])**2]",
+    "source": "Huang Eq12, T_imb=2; q at first restored period equals K"
+  },
+  "flight_delay_proxy": "abstract admission delay in minutes, NOT CTOT ground delay",
+  "quota": {
+    "max_cap_operator": "<= (TSN interpretation vs printed <)",
+    "G4_G5_budget": "4+4=8 fixed, no borrowing"
+  },
+  "censored_policy": "No complete Cost or TD if any unfinished. Report identities and unfinished counts.",
+  "claim_limit": "ENGINEERING_EXPLORATION_ONLY_NOT_COMPARATIVE_RESEARCH_RESULT",
+  "input_immutability": "Original four v0.3 input hashes must match docs/STEP01_INPUT_HASH_LOCK.json",
+  "baseline": "Same E1 a_f, all normal capacities 23; E0 slot-aligned fixture is NOT baseline",
+  "stage3": "Huang restricted three-stage optimum conditional on Stage1 totals; not global Eq6 optimum"
+}

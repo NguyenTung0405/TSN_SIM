@@ -1,0 +1,40 @@
+{
+ "alpha": 1,
+ "beta": 1,
+ "capacity": 10,
+ "code_sha256": "137d03e78f0e03cf43339385d0db778085f9f67b74539f6bec2bbe049e3cb31f",
+ "emit_J": 762083.3333333334,
+ "emit_gap_pct": 0.0,
+ "global_min_J": 762083.3333333334,
+ "global_min_plans": [
+  [
+   [
+    5,
+    2,
+    3,
+    0,
+    0
+   ],
+   [
+    1,
+    5,
+    4,
+    0,
+    0
+   ]
+  ]
+ ],
+ "groups": [
+  "G1",
+  "G2",
+  "G3",
+  "G4",
+  "G5"
+ ],
+ "need_star_J": 818778.4666666667,
+ "plans_complete": 291600,
+ "plans_enumerated": 291600,
+ "rate_J": 1125546.3333333333,
+ "scenario": "E2",
+ "seconds": 273.0
+}

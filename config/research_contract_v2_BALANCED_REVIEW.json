@@ -1,0 +1,144 @@
+{
+  "contract_version": "TSN_R1_R6_DUAL_COST_v2_BALANCED_REVIEW",
+  "status": "USER_APPROVED_BALANCED_R2_FIXED113_TSN_PROVISIONAL_BASELINE_RULES",
+  "scope": "TSN_SIM_INDEPENDENT_NO_S06",
+  "paper": "Huang et al 2019, 10.1155/2019/6059608",
+  "source_math": {
+    "time_control": "Eqs 1-4 Section 2.2",
+    "cost": "Eqs 9-11",
+    "L": "Eq 12",
+    "J": "Eqs 6 and 14"
+  },
+  "decisions": {
+    "R1": "USER_APPROVED_SAME_144_E1_REQUEST_TIMES",
+    "R2": "USER_APPROVED_B_MIXED_COST_BALANCED_128_A320_16_ATR72_WITH_4_3_3_3_3_BY_GROUP",
+    "R3": "USER_APPROVED_FIXED113_AS_EXPLICIT_TSN_FCTL_PROXY_NOT_LITERAL_HUANG",
+    "R4": "USER_APPROVED_EQ12_WITH_FIRST_RECOVERY_NO_ONSET",
+    "R5": "USER_APPROVED_HUANG_ORIENTED_ALPHA1_BETA1",
+    "R6": "USER_APPROVED_DOCUMENT_ALL_TSN_ADAPTATIONS"
+  },
+  "control_cohort": {
+    "policy": "TSN_FROZEN_ONSET_AND_NORMAL_BASELINE_CARRY_IN_V1",
+    "onset_min": 120,
+    "definition": "requested_min>=120 OR normal_capacity_reference_scheduled_min>=120; normal reference uses same 144 a_f and group caps 5/5/5/4/4 in all 12 periods; frozen BEFORE optimization",
+    "metric_name": "Cost_ctl_proxy_TSN_not_literal_Huang_Fctl",
+    "reference_scope_warning": "Includes all requests after onset up to demand cutoff (480 min); not proven identical to paper time-dependent F_ctl or recovered T_fc."
+  },
+  "aircraft_proxy": {
+    "cost_inputs_csv": "data/research_cost_BALANCED_A320_ATR72_144_V2_REVIEW.csv",
+    "physical_types": {
+      "A320": {
+        "paper_economic_proxy": "M",
+        "cost_per_hour": 2916,
+        "passengers": 150,
+        "pax_cost_each_per_hour": 50
+      },
+      "ATR72": {
+        "paper_economic_proxy": "L_NOT_WAKE",
+        "cost_per_hour": 208,
+        "passengers": 30,
+        "pax_cost_each_per_hour": 50
+      }
+    },
+    "counts": {
+      "A320": 128,
+      "ATR72": 16
+    },
+    "unit": "PAPER_COST_UNIT_PER_HOUR_NOT_VND_OR_USD",
+    "provenance": "Huang Table 3 Eq11 ECONOMIC COST PROXY, combined with user-approved TSN group distribution and explicit synthetic flight-ID rotation; NOT ICAO wake H/M/L",
+    "counts_by_group": {
+      "G1": {
+        "A320": 28,
+        "ATR72": 4
+      },
+      "G2": {
+        "A320": 29,
+        "ATR72": 3
+      },
+      "G3": {
+        "A320": 29,
+        "ATR72": 3
+      },
+      "G4": {
+        "A320": 21,
+        "ATR72": 3
+      },
+      "G5": {
+        "A320": 21,
+        "ATR72": 3
+      }
+    },
+    "assignment": {
+      "ATR72_groups_by_period_zero_based": [
+        [
+          "G1",
+          "G2"
+        ],
+        [
+          "G3",
+          "G4"
+        ],
+        [
+          "G5",
+          "G1"
+        ],
+        [
+          "G2",
+          "G3"
+        ],
+        [
+          "G4",
+          "G5"
+        ],
+        [
+          "G1",
+          "G2"
+        ],
+        [
+          "G3",
+          "G4"
+        ],
+        [
+          "G5",
+          "G1"
+        ]
+      ],
+      "flights_per_demand_period": {
+        "ATR72": 2,
+        "A320": 16
+      },
+      "selection_rule": "Within each chosen group-period, sort flights by (requested_min, flight_id), choose index (previous_selected_occurrences_of_group + group_index_0based) mod group_period_demand; implementation-detail synthetic, not an airline schedule."
+    }
+  },
+  "weights": {
+    "alpha": 1,
+    "beta": 1,
+    "sensitivity_beta_trial_only": [
+      0,
+      1,
+      100,
+      1000
+    ]
+  },
+  "stability": {
+    "convention": "IMBALANCE_PLUS_FIRST_RECOVERY",
+    "formula_zero_based": "sum_g[(q[g,3]-q[g,2])**2+(K[g]-q[g,3])**2]",
+    "source": "Huang Eq12, T_imb=2; q at first restored period equals K"
+  },
+  "flight_delay_proxy": "abstract admission delay in minutes, NOT CTOT ground delay",
+  "quota": {
+    "max_cap_operator": "<= (TSN interpretation vs printed <)",
+    "G4_G5_budget": "4+4=8 fixed, no borrowing"
+  },
+  "censored_policy": "No complete Cost or TD if any unfinished. Report identities and unfinished counts.",
+  "claim_limit": "EXPLORATORY_BASELINE_METHOD_AMBIGUITY_REQUIRES_APPROVAL_NOT_FINAL_RESEARCH_RESULT",
+  "input_immutability": "Original four v0.3 input hashes must match docs/STEP01_INPUT_HASH_LOCK.json",
+  "baseline": "Same E1 a_f, all normal capacities 23; E0 slot-aligned fixture is NOT baseline",
+  "stage3": "Huang restricted three-stage optimum conditional on Stage1 totals; not global Eq6 optimum",
+  "baseline_definitions": {
+    "rate_based": "Huang Section 6.2(i): lambda=C_reduced/C_normal; targets=lambda*K_i, integerized with deterministic largest remainder, respect group and sector caps.",
+    "need_paper_literal_diagnostic": "Huang Section 6.2(ii), as printed: q_raw_i=beta_i*K_i, beta_i=group period new demand/total new demand; nearest-integer rounding half-up; unused sector capacity allowed and flagged as a methodological interpretation.",
+    "need_based_tsn_star": "Explicit TSN adaptation: q_raw_i=C_reduced*beta_i with beta=new demand share per reduced period, bounded by K_i and integerized by deterministic largest remainder. NOT IDENTICAL to printed Need-based equation.",
+    "integerization": "Largest remainder descending fractional part and lexicographic group order; integer allocations do not exceed sector/group/shared caps; same rule across both periods."
+  }
+}
